@@ -3,10 +3,16 @@ use std::{fs, path::PathBuf, process::ExitCode};
 use zoned::planning;
 use zoned::{VERSION, artifacts, compile, json, parse};
 #[derive(Parser)]
-#[command(version)]
+#[command(
+    version,
+    about,
+    after_help = "Exit codes   0 success, 1 input or operation error, 2 usage error, 3 blocking policy result"
+)]
 struct Cli {
+    /// Resolve project files and relative command paths from this directory
     #[arg(short = 'C', long, default_value = ".", global = true)]
     project: PathBuf,
+    /// Emit machine-readable command results
     #[arg(long, global = true)]
     json: bool,
     #[command(subcommand)]
@@ -14,32 +20,35 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Command {
+    /// Validate Zoned.toml without generating a settlement
     Check,
+    /// Compare against accepted state and issue a review token
     Plan,
+    /// Accept a reviewed local plan after validation, keeping a backup
     Apply {
+        /// Token from zoned plan for this source and accepted state
         #[arg(long)]
         plan: String,
     },
-    Diff {
-        before: PathBuf,
-        after: PathBuf,
-    },
-    Inspect {
-        kind: String,
-        id: String,
-    },
+    /// Compare two compiled city.json files
+    Diff { before: PathBuf, after: PathBuf },
+    /// Show a compiled entity by kind and ID, including its parent links
+    Inspect { kind: String, id: String },
+    /// Write disposable artifacts to .zoned/build without accepting state
     Build,
+    /// Write a themed survey sheet to .zoned/build/map-THEME.svg
     Render {
         #[arg(long,default_value="svg",value_parser=["svg"])]
         format: String,
         #[arg(long,default_value="dark",value_parser=["dark","light"])]
         theme: String,
     },
+    /// Report walking policies and exit 3 on blocking results
     Validate,
+    /// Print the compiler version
     Version,
-    Init {
-        directory: PathBuf,
-    },
+    /// Create a new directory with a starter Zoned.toml
+    Init { directory: PathBuf },
 }
 fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Error>> {
     let root = &cli.project;

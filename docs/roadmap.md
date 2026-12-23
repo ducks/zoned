@@ -1,4 +1,4 @@
-# Implementation plan
+# Implementation plan and milestone record
 Work in order. Each checkpoint requires a build, observable example or test, and documentation.
 
 - [x] M0 Establish the workspace, research choices, check CI and package paths.
@@ -19,3 +19,16 @@ Work in order. Each checkpoint requires a build, observable example or test, and
 - [ ] Evaluate configuration composition, Nix-based configuration, constraint solving and optimization.
 - [ ] Research agent-based populations, economic models, infrastructure capacity, temporal city evolution and interconnected municipalities.
 - [ ] Explore public development proposals, Git-based municipal governance, public participation and collaborative worldbuilding.
+
+## Verification record
+
+| Milestone | Local verification | Boundary |
+| --- | --- | --- |
+| M0 | make check build and locked development shell | License pending |
+| M1 | cargo run -- -C examples/minimal build and SVG inspection | Local coordinates only |
+| M2 | cargo test --test compiler | Rectangular cells |
+| M3 | cargo test --test routing and both Alder Bay validations | One walking mode |
+| M4 | cargo test --test cli including stale acceptance and recovery | Local cooperating writers |
+| M5 | Clean local clone, nix develop, make check placeville, nix build, make bench, make dist, both sheets inspected, Docker offline check | x86_64 Linux only |
+
+For the next checkpoint, reproduce the Placeville manifest on another platform before extending the determinism claim. See performance.md for baseline timings and examples/placeville/README.md for the grocery experiment.
