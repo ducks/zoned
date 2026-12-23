@@ -1,5 +1,6 @@
 use clap::{Parser, Subcommand};
 use std::{fs, path::PathBuf, process::ExitCode};
+use zoned::planning;
 use zoned::{VERSION, artifacts, compile, json, parse};
 #[derive(Parser)]
 #[command(version)]
@@ -14,14 +15,35 @@ struct Cli {
 #[derive(Subcommand)]
 enum Command {
     Check,
+    Plan,
+    Apply {
+        #[arg(long)]
+        plan: String,
+    },
+    Diff {
+        before: PathBuf,
+        after: PathBuf,
+    },
+    Inspect {
+        kind: String,
+        id: String,
+    },
     Build,
     Validate,
     Version,
-    Init { directory: PathBuf },
+    Init {
+        directory: PathBuf,
+    },
 }
 fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Error>> {
     let root = &cli.project;
     match &cli.command {
+        Command::Diff { before, after } => {
+            return Ok(json(&planning::diff(
+                Some(&fs::read_to_string(root.join(before))?),
+                &fs::read_to_string(root.join(after))?,
+            )?));
+        }
         Command::Version => return Ok(VERSION.into()),
         Command::Init { directory } => {
             let d = root.join(directory);
@@ -40,10 +62,48 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         return Ok("configuration valid".into());
     }
     let c = compile(input)?;
-    if matches!(cli.command, Command::Validate) {
+    if let Command::Inspect { kind, id } = &cli.command {
+        let e = c
+            .entities
+            .get(&zoned::Id(id.clone()))
+            .ok_or("unknown entity id")?;
+        let v = serde_json::to_value(e)?;
+        if v["type"] != kind.as_str() {
+            return Err("wrong entity kind".into());
+        }
+        return Ok(json(&v));
+    }
+    if matches!(cli.command, Command::Plan) {
+        let p = planning::plan(root, &c)?;
+        if cli.json {
+            return Ok(json(&p));
+        }
+        let ch = p.changes;
+        let results = ch
+            .accessibility
+            .iter()
+            .map(|(id, r)| format!("\n{id} {}", r["trend"]))
+            .collect::<String>();
+        return Ok(format!(
+            "+{} -{} ~{}{}\nPlan {}",
+            ch.added.len(),
+            ch.removed.len(),
+            ch.modified.len(),
+            results,
+            p.token
+        ));
+    }
+    if matches!(cli.command, Command::Validate | Command::Apply { .. }) {
         let reports = zoned::policy::evaluate(&c);
         if reports.iter().any(|r| r.blocks()) {
             *code = ExitCode::from(3);
+        } else if let Command::Apply { plan } = &cli.command {
+            planning::apply(root, plan)?;
+            return Ok(if cli.json {
+                "{\"accepted\":true}".into()
+            } else {
+                "Accepted local state".into()
+            });
         }
         return Ok(if cli.json {
             json(&reports)
@@ -69,7 +129,16 @@ fn main() -> ExitCode {
     let mut code = ExitCode::SUCCESS;
     match run(&cli, &mut code) {
         Ok(msg) => {
-            if cli.json && matches!(cli.command, Command::Validate) {
+            if cli.json
+                && matches!(
+                    cli.command,
+                    Command::Validate
+                        | Command::Apply { .. }
+                        | Command::Plan
+                        | Command::Diff { .. }
+                        | Command::Inspect { .. }
+                )
+            {
                 print!("{msg}")
             } else if cli.json {
                 print!("{}", json(&serde_json::json!({"message":msg})))

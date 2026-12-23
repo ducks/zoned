@@ -2,6 +2,7 @@
 mod config;
 pub mod generation;
 pub mod network;
+pub mod planning;
 pub mod policy;
 pub mod render;
 pub use config::*;
@@ -83,8 +84,23 @@ pub fn json(value: &impl Serialize) -> String {
     s.push('\n');
     s
 }
+pub fn snapshot(city: &City) -> String {
+    #[derive(Serialize)]
+    struct Snapshot<'a> {
+        #[serde(flatten)]
+        city: &'a City,
+        reports: Vec<policy::Report>,
+    }
+    json(&Snapshot {
+        city,
+        reports: policy::evaluate(city),
+    })
+}
 pub fn artifacts(city: &City) -> BTreeMap<&'static str, String> {
-    let mut files = BTreeMap::from([("city.json", json(city)), ("map.svg", render::svg(city))]);
+    let mut files = BTreeMap::from([
+        ("city.json", snapshot(city)),
+        ("map.svg", render::svg(city)),
+    ]);
     files.insert("report.json", json(&policy::evaluate(city)));
     let hashes: BTreeMap<_, _> = files
         .iter()
