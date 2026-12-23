@@ -1,5 +1,6 @@
 //! Offline spatial compiler. Start with [parse] and [compile].
 mod config;
+pub mod generation;
 pub mod render;
 pub use config::*;
 use serde::Serialize;
@@ -20,6 +21,22 @@ pub type Result<T> = std::result::Result<T, Error>;
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum Entity {
     Street(Street),
+    District(District),
+    Block {
+        district: Id,
+        bounds: Rect,
+    },
+    Parcel {
+        block: Id,
+        bounds: Rect,
+        reserved_by: Option<Id>,
+    },
+    Building {
+        parcel: Id,
+        bounds: Rect,
+        door: Point,
+        frontage: Point,
+    },
     Plaza(Plaza),
 }
 #[derive(Serialize, Debug)]
@@ -38,6 +55,7 @@ pub fn compile(input: Config) -> Result<City> {
     for p in input.plazas {
         entities.insert(p.id.clone(), Entity::Plaza(p));
     }
+    generation::generate(input.districts, input.city.seed, &mut entities);
     Ok(City {
         algorithm: ALGORITHM,
         coordinates: "local-east-north-mm",

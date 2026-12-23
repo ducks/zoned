@@ -1,0 +1,22 @@
+schema_version = 1
+[city]
+id = "alder"
+name = "Alder Bay"
+seed = 9
+[boundary]
+min = [-300,-200]
+max = [300,200]
+[[districts]]
+id = "east"
+name = "East Wharf"
+min = [40,-120]
+max = [240,120]
+columns = 2
+rows = 3
+[[districts]]
+id = "west"
+name = "West Wharf"
+min = [-240,-120]
+max = [-40,120]
+columns = 2
+rows = 3

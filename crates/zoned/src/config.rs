@@ -93,6 +93,8 @@ pub struct Config {
     #[serde(default)]
     pub(crate) streets: Vec<Street>,
     #[serde(default)]
+    pub(crate) districts: Vec<District>,
+    #[serde(default)]
     pub(crate) plazas: Vec<Plaza>,
 }
 fn valid(id: &Id) -> bool {
@@ -152,5 +154,66 @@ pub fn parse(source: &str) -> Result<Config> {
             return Err(Error::Invalid(format!("{} extends outside boundary", p.id)));
         }
     }
+    c.districts.sort_by_key(|d| d.id.clone());
+    let mut cells = 0;
+    for d in &mut c.districts {
+        register(&d.id, &d.name)?;
+        let mut area = d.area();
+        area.normalize()?;
+        d.min = area.min;
+        d.max = area.max;
+        if !c.boundary.contains(d.min)
+            || !c.boundary.contains(d.max)
+            || !(1..=64).contains(&d.columns)
+            || !(1..=64).contains(&d.rows)
+            || (d.max.0 - d.min.0) / d.columns < 42000
+            || (d.max.1 - d.min.1) / d.rows < 32000
+        {
+            return Err(Error::Invalid(format!(
+                "{} needs 1..64 rows and columns inside boundary and cells at least 42 × 32 m",
+                d.id
+            )));
+        }
+        cells += d.columns * d.rows;
+    }
+    if cells > 4096
+        || c.streets.len()
+            + c.districts
+                .iter()
+                .map(|d| (d.columns + d.rows + 2) as usize)
+                .sum::<usize>()
+            > 1024
+    {
+        return Err(Error::Invalid(
+            "limit of 4096 cells and 1024 centerlines".into(),
+        ));
+    }
+    for (i, d) in c.districts.iter().enumerate() {
+        if c.districts[..i].iter().any(|o| d.area().touches(o.area())) {
+            return Err(Error::Invalid(format!(
+                "{} districts must be disjoint with a gap",
+                d.id
+            )));
+        }
+    }
     Ok(c)
+}
+
+#[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct District {
+    pub id: Id,
+    pub name: String,
+    pub min: Point,
+    pub max: Point,
+    pub columns: i64,
+    pub rows: i64,
+}
+impl District {
+    pub fn area(&self) -> Rect {
+        Rect {
+            min: self.min,
+            max: self.max,
+        }
+    }
 }
