@@ -1,0 +1,42 @@
+schema_version = 1
+[city]
+id = "alder"
+name = "Alder Bay"
+seed = 9
+[boundary]
+min = [-300,-200]
+max = [300,200]
+[[districts]]
+id = "east"
+name = "East Wharf"
+min = [40,-120]
+max = [240,120]
+columns = 2
+rows = 3
+[[districts]]
+id = "west"
+name = "West Wharf"
+min = [-240,-120]
+max = [-40,120]
+columns = 2
+rows = 3
+
+[[streets]]
+id = "pier"
+name = "Pier Walk"
+from = [40,0]
+to = [240,0]
+
+[[businesses]]
+id = "market"
+name = "Pier Market"
+street = "missing"
+at = [140,0]
+services = ["grocery"]
+
+[[policies]]
+id = "food"
+version = 1
+kind = "maximum_walk_time"
+destination = "grocery"
+minutes = 10

@@ -31,12 +31,13 @@ fn city(s: &str) -> City {
 }
 #[test]
 fn locality() {
-    let base = city(GRID);
+    let grid = GRID.split("[[streets]]").next().unwrap();
+    let base = city(grid);
     let west = city(GRID.split("[[districts]]\nid = \"west\"").next().unwrap());
     for (id, e) in west.entities {
         assert_eq!(base.entities[&id], e);
     }
-    let other = city(&GRID.replace("seed = 9", "seed = 10"));
+    let other = city(&grid.replace("seed = 9", "seed = 10"));
     assert_eq!(
         base.entities.keys().collect::<Vec<_>>(),
         other.entities.keys().collect::<Vec<_>>()
@@ -48,7 +49,7 @@ fn locality() {
 proptest::proptest! {
  #[test]
  fn lots(seed in 0..1000000, width in 124..299, rows in 1usize..=7){
- let src=GRID.replace("seed = 9",&format!("seed = {seed}")).replace("[240,120]",&format!("[{width},120]")).replace("rows = 3",&format!("rows = {rows}"));
+ let src=GRID.split("[[streets]]").next().unwrap().replace("seed = 9",&format!("seed = {seed}")).replace("[240,120]",&format!("[{width},120]")).replace("rows = 3",&format!("rows = {rows}"));
  let c=city(&src);
  let mut prior:Vec<Rect>=vec![];
  for e in c.entities.values(){

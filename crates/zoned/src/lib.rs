@@ -1,6 +1,8 @@
 //! Offline spatial compiler. Start with [parse] and [compile].
 mod config;
 pub mod generation;
+pub mod network;
+pub mod policy;
 pub mod render;
 pub use config::*;
 use serde::Serialize;
@@ -21,6 +23,7 @@ pub type Result<T> = std::result::Result<T, Error>;
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum Entity {
     Street(Street),
+    Business(Business),
     District(District),
     Block {
         district: Id,
@@ -41,6 +44,9 @@ pub enum Entity {
 }
 #[derive(Serialize, Debug)]
 pub struct City {
+    pub walking_mm_s: i64,
+    pub policies: Vec<Policy>,
+    pub edges: Vec<network::Edge>,
     pub algorithm: u32,
     pub coordinates: &'static str,
     pub city: Municipality,
@@ -56,7 +62,14 @@ pub fn compile(input: Config) -> Result<City> {
         entities.insert(p.id.clone(), Entity::Plaza(p));
     }
     generation::generate(input.districts, input.city.seed, &mut entities);
+    for b in input.businesses {
+        entities.insert(b.id.clone(), Entity::Business(b));
+    }
+    let edges = network::construct(&entities)?;
     Ok(City {
+        edges,
+        walking_mm_s: input.walking_mm_s,
+        policies: input.policies,
         algorithm: ALGORITHM,
         coordinates: "local-east-north-mm",
         city: input.city,
@@ -72,6 +85,7 @@ pub fn json(value: &impl Serialize) -> String {
 }
 pub fn artifacts(city: &City) -> BTreeMap<&'static str, String> {
     let mut files = BTreeMap::from([("city.json", json(city)), ("map.svg", render::svg(city))]);
+    files.insert("report.json", json(&policy::evaluate(city)));
     let hashes: BTreeMap<_, _> = files
         .iter()
         .map(|(k, v)| (*k, blake3::hash(v.as_bytes()).to_string()))

@@ -7,3 +7,6 @@ See examples/minimal/Zoned.toml. Unknown keys fail. Use globally unique ASCII ID
 - Each streets entry requires id, name and distinct from and to pairs. kind defaults to pedestrian. transit_boulevard and railway are also accepted. level defaults to 0 and is a signed 16-bit grade identifier.
 - Each plazas entry requires id, name, center pair and positive radius in meters. The disk must fit inside the boundary.
 - Each districts entry requires id, name, min and max pairs and integer columns and rows (1–64 each). Leave a gap between districts. Cells need at least 42 m width and 32 m height. Total limits are 4096 cells and 1024 street segments before splitting.
+- Optional top-level walking_mm_s is a speed in millimeters per second (1–10000, default 1300). Put it before any table.
+- Each businesses entry requires id, name, street (authored walkable street ID) and at (entrance point on that segment). Optional address is a display string. services is an optional array of distinct IDs. The same service can occur at several businesses.
+- Each policies entry requires id, version = 1, kind = "maximum_walk_time", destination (service ID) and minutes (1–65535). severity defaults to "error" and also accepts "warning". A service without providers is meaningful.

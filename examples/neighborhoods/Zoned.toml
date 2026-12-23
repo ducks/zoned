@@ -20,3 +20,23 @@ min = [-240,-120]
 max = [-40,120]
 columns = 2
 rows = 3
+
+[[streets]]
+id = "pier"
+name = "Pier Walk"
+from = [40,0]
+to = [240,0]
+
+[[businesses]]
+id = "market"
+name = "Pier Market"
+street = "pier"
+at = [140,0]
+services = ["grocery"]
+
+[[policies]]
+id = "food"
+version = 1
+kind = "maximum_walk_time"
+destination = "grocery"
+minutes = 10

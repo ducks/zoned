@@ -88,6 +88,12 @@ pub struct Plaza {
 #[serde(deny_unknown_fields)]
 pub struct Config {
     schema_version: u32,
+    #[serde(default = "speed")]
+    pub(crate) walking_mm_s: i64,
+    #[serde(default)]
+    pub(crate) businesses: Vec<Business>,
+    #[serde(default)]
+    pub(crate) policies: Vec<Policy>,
     pub(crate) city: Municipality,
     pub(crate) boundary: Rect,
     #[serde(default)]
@@ -196,6 +202,47 @@ pub fn parse(source: &str) -> Result<Config> {
             )));
         }
     }
+    if !(1..=10000).contains(&c.walking_mm_s) {
+        return Err(Error::Invalid("walking_mm_s must be 1..10000".into()));
+    }
+    c.businesses.sort_by_key(|b| b.id.clone());
+    for b in &mut c.businesses {
+        register(&b.id, &b.name)?;
+        b.at.normalize()?;
+        b.services.sort();
+        if b.services.iter().any(|i| !valid(i)) || b.services.windows(2).any(|p| p[0] == p[1]) {
+            return Err(Error::Invalid(format!(
+                "{} requires distinct valid service names",
+                b.id
+            )));
+        }
+        if !c
+            .streets
+            .iter()
+            .any(|s| s.id == b.street && s.kind != Kind::Railway && crate::network::on(s, b.at))
+        {
+            return Err(Error::Invalid(format!(
+                "{} entrance must lie on authored walkable street {}",
+                b.id, b.street
+            )));
+        }
+    }
+    c.policies.sort_by_key(|p| p.id.clone());
+    for p in &c.policies {
+        register(&p.id, "policy")?;
+        if p.version != 1 || !valid(&p.destination) || p.minutes == 0 {
+            return Err(Error::Invalid(format!(
+                "{} requires version 1, destination and positive minutes",
+                p.id
+            )));
+        }
+    }
+    crate::network::split(
+        &c.streets
+            .iter()
+            .filter(|s| s.kind != Kind::Railway)
+            .collect::<Vec<_>>(),
+    )?;
     Ok(c)
 }
 
@@ -216,4 +263,42 @@ impl District {
             max: self.max,
         }
     }
+}
+
+#[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct Business {
+    pub id: Id,
+    pub name: String,
+    pub street: Id,
+    pub at: Point,
+    pub address: Option<String>,
+    #[serde(default)]
+    pub services: Vec<Id>,
+}
+#[derive(Debug, Serialize, Deserialize, Clone, Copy, PartialEq, Default)]
+#[serde(rename_all = "snake_case")]
+pub enum Severity {
+    Warning,
+    #[default]
+    Error,
+}
+#[derive(Debug, Serialize, Deserialize, Clone, Copy, PartialEq)]
+#[serde(rename_all = "snake_case")]
+pub enum Rule {
+    MaximumWalkTime,
+}
+#[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
+#[serde(deny_unknown_fields)]
+pub struct Policy {
+    pub id: Id,
+    pub version: u16,
+    pub kind: Rule,
+    pub destination: Id,
+    pub minutes: u16,
+    #[serde(default)]
+    pub severity: Severity,
+}
+fn speed() -> i64 {
+    1300
 }
