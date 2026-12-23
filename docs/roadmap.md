@@ -2,7 +2,7 @@
 Work in order. Each checkpoint requires a build, observable example or test, and documentation.
 
 - [x] M0 Establish the workspace, research choices, check CI and package paths.
-- [ ] M1 Normalize typed TOML and compile authored geometry to local JSON and SVG.
+- [x] M1 Normalize typed TOML and compile authored geometry to local JSON and SVG.
 - [ ] M2 Generate independent rectangular districts and test land reservations.
 - [ ] M3 Split walking edges, evaluate services and verify positive and negative cases.
 - [ ] M4 Compare semantic IDs and safely accept a reviewed local proposal.

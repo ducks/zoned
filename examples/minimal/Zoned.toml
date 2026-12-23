@@ -1,0 +1,27 @@
+schema_version = 1
+[city]
+id = "ford"
+name = "Ford"
+seed = 42
+[boundary]
+min = [-300, -200]
+max = [300, 200]
+
+[[streets]]
+id = "high"
+name = "High Street"
+from = [0, -180]
+to = [0, 180]
+
+[[streets]]
+id = "mill"
+name = "Mill Road"
+from = [-240, -60]
+to = [240, 60]
+kind = "transit_boulevard"
+
+[[plazas]]
+id = "square"
+name = "Market Cross"
+center = [0, 0]
+radius = 18
