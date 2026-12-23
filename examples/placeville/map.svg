@@ -1,0 +1,1291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" fill="#F2EFE5" font-family="Inter, DejaVu Sans, sans-serif">
+<title>Placeville · Municipal survey</title>
+<style>.mono{font-family:DejaVu Sans Mono,monospace;font-size:16px;letter-spacing:1.5px}.label{font-size:16px;font-weight:700;paint-order:stroke;stroke:#14242B;stroke-width:5;stroke-linejoin:round}</style>
+<defs><clipPath id="extent"><rect x="44.479" y="130.000" width="1151.042" height="850.000"/></clipPath></defs>
+<rect width="1600" height="1040" fill="#14242B"/>
+<g id="heading">
+<text x="43" y="86" font-size="68" font-weight="700" letter-spacing="-3">Placeville</text>
+<text x="1194" y="62" text-anchor="end" class="mono">MUNICIPAL SURVEY   /   01</text>
+<text x="1194" y="88" opacity=".75" text-anchor="end" class="mono">LOCAL GRID   ·   METERS</text>
+<path d="M1238 49H1556" stroke="#C74530" stroke-width="6"/>
+<text x="1238" y="89" class="mono">ZONED   /   FIELD INDEX</text></g>
+<g clip-path="url(#extent)"><rect x="44.479" y="130.000" width="1151.042" height="850.000" fill="#233E4B"/>
+<g id="blocks">
+<rect id="block-downtown:block:0:0" x="138.333" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:1" x="138.333" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:2" x="138.333" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:3" x="138.333" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:4" x="138.333" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:5" x="138.333" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:6" x="138.333" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:7" x="138.333" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:0:8" x="138.333" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:0" x="1023.750" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:1" x="1023.750" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:2" x="1023.750" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:3" x="1023.750" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:4" x="1023.750" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:5" x="1023.750" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:6" x="1023.750" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:7" x="1023.750" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:10:8" x="1023.750" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:0" x="226.875" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:1" x="226.875" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:2" x="226.875" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:3" x="226.875" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:4" x="226.875" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:5" x="226.875" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:6" x="226.875" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:7" x="226.875" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:1:8" x="226.875" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:0" x="315.417" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:1" x="315.417" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:2" x="315.417" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:3" x="315.417" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:4" x="315.417" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:5" x="315.417" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:6" x="315.417" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:7" x="315.417" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:2:8" x="315.417" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:0" x="403.958" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:1" x="403.958" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:2" x="403.958" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:3" x="403.958" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:4" x="403.958" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:5" x="403.958" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:6" x="403.958" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:7" x="403.958" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:3:8" x="403.958" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:0" x="492.500" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:1" x="492.500" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:2" x="492.500" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:3" x="492.500" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:4" x="492.500" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:5" x="492.500" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:6" x="492.500" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:7" x="492.500" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:4:8" x="492.500" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:0" x="581.042" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:1" x="581.042" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:2" x="581.042" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:3" x="581.042" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:4" x="581.042" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:5" x="581.042" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:6" x="581.042" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:7" x="581.042" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:5:8" x="581.042" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:0" x="669.583" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:1" x="669.583" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:2" x="669.583" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:3" x="669.583" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:4" x="669.583" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:5" x="669.583" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:6" x="669.583" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:7" x="669.583" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:6:8" x="669.583" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:0" x="758.125" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:1" x="758.125" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:2" x="758.125" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:3" x="758.125" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:4" x="758.125" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:5" x="758.125" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:6" x="758.125" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:7" x="758.125" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:7:8" x="758.125" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:0" x="846.667" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:1" x="846.667" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:2" x="846.667" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:3" x="846.667" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:4" x="846.667" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:5" x="846.667" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:6" x="846.667" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:7" x="846.667" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:8:8" x="846.667" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:0" x="935.208" y="808.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:1" x="935.208" y="737.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:2" x="935.208" y="666.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:3" x="935.208" y="595.729" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:4" x="935.208" y="524.896" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:5" x="935.208" y="454.062" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:6" x="935.208" y="383.229" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:7" x="935.208" y="312.396" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-downtown:block:9:8" x="935.208" y="241.562" width="77.917" height="60.208" fill="#14242B" opacity=".32"/>
+</g>
+<g id="parcels">
+<rect id="lot-downtown:block:0:0:lot:0:0" x="138.333" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:0:lot:0:1" x="138.333" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:0:lot:1:0" x="164.305" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:0:lot:1:1" x="164.305" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:0:lot:2:0" x="190.277" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:0:lot:2:1" x="190.277" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:0:0" x="138.333" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:0:1" x="138.333" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:1:0" x="164.305" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:1:1" x="164.305" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:2:0" x="190.277" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:1:lot:2:1" x="190.277" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:0:0" x="138.333" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:0:1" x="138.333" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:1:0" x="164.305" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:1:1" x="164.305" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:2:0" x="190.277" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:2:lot:2:1" x="190.277" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:0:0" x="138.333" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:0:1" x="138.333" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:1:0" x="164.305" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:1:1" x="164.305" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:2:0" x="190.277" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:3:lot:2:1" x="190.277" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:0:0" x="138.333" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:0:1" x="138.333" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:1:0" x="164.305" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:1:1" x="164.305" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:2:0" x="190.277" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:4:lot:2:1" x="190.277" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:0:0" x="138.333" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:0:1" x="138.333" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:1:0" x="164.305" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:1:1" x="164.305" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:2:0" x="190.277" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:5:lot:2:1" x="190.277" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:0:0" x="138.333" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:0:1" x="138.333" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:1:0" x="164.305" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:1:1" x="164.305" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:2:0" x="190.277" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:6:lot:2:1" x="190.277" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:0:0" x="138.333" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:0:1" x="138.333" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:1:0" x="164.305" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:1:1" x="164.305" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:2:0" x="190.277" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:7:lot:2:1" x="190.277" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:0:0" x="138.333" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:0:1" x="138.333" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:1:0" x="164.305" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:1:1" x="164.305" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:2:0" x="190.277" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:0:8:lot:2:1" x="190.277" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:0:0" x="1023.750" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:0:1" x="1023.750" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:1:0" x="1049.722" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:1:1" x="1049.722" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:2:0" x="1075.694" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:0:lot:2:1" x="1075.694" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:0:0" x="1023.750" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:0:1" x="1023.750" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:1:0" x="1049.722" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:1:1" x="1049.722" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:2:0" x="1075.694" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:1:lot:2:1" x="1075.694" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:0:0" x="1023.750" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:0:1" x="1023.750" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:1:0" x="1049.722" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:1:1" x="1049.722" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:2:0" x="1075.694" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:2:lot:2:1" x="1075.694" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:0:0" x="1023.750" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:0:1" x="1023.750" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:1:0" x="1049.722" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:1:1" x="1049.722" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:2:0" x="1075.694" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:3:lot:2:1" x="1075.694" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:0:0" x="1023.750" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:0:1" x="1023.750" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:1:0" x="1049.722" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:1:1" x="1049.722" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:2:0" x="1075.694" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:4:lot:2:1" x="1075.694" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:0:0" x="1023.750" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:0:1" x="1023.750" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:1:0" x="1049.722" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:1:1" x="1049.722" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:2:0" x="1075.694" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:5:lot:2:1" x="1075.694" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:0:0" x="1023.750" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:0:1" x="1023.750" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:1:0" x="1049.722" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:1:1" x="1049.722" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:2:0" x="1075.694" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:6:lot:2:1" x="1075.694" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:0:0" x="1023.750" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:0:1" x="1023.750" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:1:0" x="1049.722" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:1:1" x="1049.722" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:2:0" x="1075.694" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:7:lot:2:1" x="1075.694" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:0:0" x="1023.750" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:0:1" x="1023.750" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:1:0" x="1049.722" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:1:1" x="1049.722" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:2:0" x="1075.694" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:10:8:lot:2:1" x="1075.694" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:0:0" x="226.875" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:0:1" x="226.875" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:1:0" x="252.847" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:1:1" x="252.847" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:2:0" x="278.819" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:0:lot:2:1" x="278.819" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:0:0" x="226.875" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:0:1" x="226.875" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:1:0" x="252.847" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:1:1" x="252.847" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:2:0" x="278.819" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:1:lot:2:1" x="278.819" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:0:0" x="226.875" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:0:1" x="226.875" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:1:0" x="252.847" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:1:1" x="252.847" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:2:0" x="278.819" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:2:lot:2:1" x="278.819" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:0:0" x="226.875" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:0:1" x="226.875" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:1:0" x="252.847" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:1:1" x="252.847" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:2:0" x="278.819" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:3:lot:2:1" x="278.819" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:0:0" x="226.875" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:0:1" x="226.875" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:1:0" x="252.847" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:1:1" x="252.847" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:2:0" x="278.819" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:4:lot:2:1" x="278.819" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:0:0" x="226.875" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:0:1" x="226.875" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:1:0" x="252.847" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:1:1" x="252.847" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:2:0" x="278.819" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:5:lot:2:1" x="278.819" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:0:0" x="226.875" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:0:1" x="226.875" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:1:0" x="252.847" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:1:1" x="252.847" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:2:0" x="278.819" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:6:lot:2:1" x="278.819" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:0:0" x="226.875" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:0:1" x="226.875" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:1:0" x="252.847" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:1:1" x="252.847" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:2:0" x="278.819" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:7:lot:2:1" x="278.819" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:0:0" x="226.875" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:0:1" x="226.875" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:1:0" x="252.847" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:1:1" x="252.847" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:2:0" x="278.819" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:1:8:lot:2:1" x="278.819" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:0:0" x="315.417" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:0:1" x="315.417" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:1:0" x="341.389" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:1:1" x="341.389" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:2:0" x="367.361" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:0:lot:2:1" x="367.361" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:0:0" x="315.417" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:0:1" x="315.417" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:1:0" x="341.389" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:1:1" x="341.389" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:2:0" x="367.361" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:1:lot:2:1" x="367.361" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:0:0" x="315.417" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:0:1" x="315.417" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:1:0" x="341.389" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:1:1" x="341.389" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:2:0" x="367.361" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:2:lot:2:1" x="367.361" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:0:0" x="315.417" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:0:1" x="315.417" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:1:0" x="341.389" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:1:1" x="341.389" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:2:0" x="367.361" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:3:lot:2:1" x="367.361" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:0:0" x="315.417" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:0:1" x="315.417" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:1:0" x="341.389" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:1:1" x="341.389" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:2:0" x="367.361" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:4:lot:2:1" x="367.361" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:0:0" x="315.417" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:0:1" x="315.417" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:1:0" x="341.389" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:1:1" x="341.389" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:2:0" x="367.361" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:5:lot:2:1" x="367.361" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:0:0" x="315.417" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:0:1" x="315.417" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:1:0" x="341.389" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:1:1" x="341.389" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:2:0" x="367.361" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:6:lot:2:1" x="367.361" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:0:0" x="315.417" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:0:1" x="315.417" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:1:0" x="341.389" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:1:1" x="341.389" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:2:0" x="367.361" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:7:lot:2:1" x="367.361" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:0:0" x="315.417" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:0:1" x="315.417" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:1:0" x="341.389" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:1:1" x="341.389" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:2:0" x="367.361" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:2:8:lot:2:1" x="367.361" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:0:0" x="403.958" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:0:1" x="403.958" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:1:0" x="429.930" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:1:1" x="429.930" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:2:0" x="455.902" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:0:lot:2:1" x="455.902" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:0:0" x="403.958" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:0:1" x="403.958" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:1:0" x="429.930" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:1:1" x="429.930" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:2:0" x="455.902" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:1:lot:2:1" x="455.902" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:0:0" x="403.958" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:0:1" x="403.958" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:1:0" x="429.930" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:1:1" x="429.930" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:2:0" x="455.902" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:2:lot:2:1" x="455.902" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:0:0" x="403.958" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:0:1" x="403.958" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:1:0" x="429.930" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:1:1" x="429.930" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:2:0" x="455.902" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:3:lot:2:1" x="455.902" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:0:0" x="403.958" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:0:1" x="403.958" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:1:0" x="429.930" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:1:1" x="429.930" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:2:0" x="455.902" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:4:lot:2:1" x="455.902" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:0:0" x="403.958" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:0:1" x="403.958" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:1:0" x="429.930" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:1:1" x="429.930" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:2:0" x="455.902" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:5:lot:2:1" x="455.902" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:0:0" x="403.958" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:0:1" x="403.958" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:1:0" x="429.930" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:1:1" x="429.930" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:2:0" x="455.902" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:6:lot:2:1" x="455.902" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:0:0" x="403.958" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:0:1" x="403.958" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:1:0" x="429.930" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:1:1" x="429.930" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:2:0" x="455.902" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:7:lot:2:1" x="455.902" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:0:0" x="403.958" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:0:1" x="403.958" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:1:0" x="429.930" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:1:1" x="429.930" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:2:0" x="455.902" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:3:8:lot:2:1" x="455.902" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:0:0" x="492.500" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:0:1" x="492.500" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:1:0" x="518.472" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:1:1" x="518.472" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:2:0" x="544.444" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:0:lot:2:1" x="544.444" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:0:0" x="492.500" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:0:1" x="492.500" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:1:0" x="518.472" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:1:1" x="518.472" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:2:0" x="544.444" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:1:lot:2:1" x="544.444" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:0:0" x="492.500" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:0:1" x="492.500" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:1:0" x="518.472" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:1:1" x="518.472" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:2:0" x="544.444" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:2:lot:2:1" x="544.444" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:0:0" x="492.500" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:0:1" x="492.500" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:1:0" x="518.472" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:1:1" x="518.472" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:2:0" x="544.444" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:3:lot:2:1" x="544.444" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:0:0" x="492.500" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:0:1" x="492.500" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:1:0" x="518.472" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:1:1" x="518.472" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:2:0" x="544.444" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:4:lot:2:1" x="544.444" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:0:0" x="492.500" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:0:1" x="492.500" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:1:0" x="518.472" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:1:1" x="518.472" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:2:0" x="544.444" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:5:lot:2:1" x="544.444" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:0:0" x="492.500" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:0:1" x="492.500" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:1:0" x="518.472" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:1:1" x="518.472" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:2:0" x="544.444" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:6:lot:2:1" x="544.444" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:0:0" x="492.500" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:0:1" x="492.500" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:1:0" x="518.472" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:1:1" x="518.472" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:2:0" x="544.444" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:7:lot:2:1" x="544.444" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:0:0" x="492.500" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:0:1" x="492.500" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:1:0" x="518.472" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:1:1" x="518.472" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:2:0" x="544.444" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:4:8:lot:2:1" x="544.444" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:0:0" x="581.042" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:0:1" x="581.042" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:1:0" x="607.014" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:1:1" x="607.014" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:2:0" x="632.986" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:0:lot:2:1" x="632.986" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:0:0" x="581.042" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:0:1" x="581.042" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:1:0" x="607.014" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:1:1" x="607.014" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:2:0" x="632.986" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:1:lot:2:1" x="632.986" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:0:0" x="581.042" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:0:1" x="581.042" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:1:0" x="607.014" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:1:1" x="607.014" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:2:0" x="632.986" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:2:lot:2:1" x="632.986" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:0:0" x="581.042" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:0:1" x="581.042" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:1:0" x="607.014" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:1:1" x="607.014" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:2:0" x="632.986" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:3:lot:2:1" x="632.986" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:0:0" x="581.042" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:0:1" x="581.042" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:1:0" x="607.014" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:1:1" x="607.014" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:2:0" x="632.986" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:4:lot:2:1" x="632.986" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:0:0" x="581.042" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:0:1" x="581.042" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:1:0" x="607.014" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:1:1" x="607.014" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:2:0" x="632.986" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:5:lot:2:1" x="632.986" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:0:0" x="581.042" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:0:1" x="581.042" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:1:0" x="607.014" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:1:1" x="607.014" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:2:0" x="632.986" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:6:lot:2:1" x="632.986" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:0:0" x="581.042" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:0:1" x="581.042" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:1:0" x="607.014" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:1:1" x="607.014" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:2:0" x="632.986" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:7:lot:2:1" x="632.986" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:0:0" x="581.042" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:0:1" x="581.042" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:1:0" x="607.014" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:1:1" x="607.014" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:2:0" x="632.986" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:5:8:lot:2:1" x="632.986" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:0:0" x="669.583" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:0:1" x="669.583" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:1:0" x="695.555" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:1:1" x="695.555" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:2:0" x="721.527" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:0:lot:2:1" x="721.527" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:0:0" x="669.583" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:0:1" x="669.583" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:1:0" x="695.555" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:1:1" x="695.555" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:2:0" x="721.527" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:1:lot:2:1" x="721.527" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:0:0" x="669.583" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:0:1" x="669.583" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:1:0" x="695.555" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:1:1" x="695.555" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:2:0" x="721.527" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:2:lot:2:1" x="721.527" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:0:0" x="669.583" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:0:1" x="669.583" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:1:0" x="695.555" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:1:1" x="695.555" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:2:0" x="721.527" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:3:lot:2:1" x="721.527" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:0:0" x="669.583" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:0:1" x="669.583" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:1:0" x="695.555" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:1:1" x="695.555" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:2:0" x="721.527" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:4:lot:2:1" x="721.527" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:0:0" x="669.583" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:0:1" x="669.583" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:1:0" x="695.555" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:1:1" x="695.555" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:2:0" x="721.527" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:5:lot:2:1" x="721.527" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:0:0" x="669.583" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:0:1" x="669.583" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:1:0" x="695.555" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:1:1" x="695.555" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:2:0" x="721.527" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:6:lot:2:1" x="721.527" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:0:0" x="669.583" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:0:1" x="669.583" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:1:0" x="695.555" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:1:1" x="695.555" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:2:0" x="721.527" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:7:lot:2:1" x="721.527" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:0:0" x="669.583" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:0:1" x="669.583" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:1:0" x="695.555" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:1:1" x="695.555" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:2:0" x="721.527" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:6:8:lot:2:1" x="721.527" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:0:0" x="758.125" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:0:1" x="758.125" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:1:0" x="784.097" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:1:1" x="784.097" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:2:0" x="810.069" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:0:lot:2:1" x="810.069" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:0:0" x="758.125" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:0:1" x="758.125" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:1:0" x="784.097" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:1:1" x="784.097" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:2:0" x="810.069" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:1:lot:2:1" x="810.069" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:0:0" x="758.125" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:0:1" x="758.125" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:1:0" x="784.097" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:1:1" x="784.097" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:2:0" x="810.069" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:2:lot:2:1" x="810.069" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:0:0" x="758.125" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:0:1" x="758.125" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:1:0" x="784.097" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:1:1" x="784.097" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:2:0" x="810.069" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:3:lot:2:1" x="810.069" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:0:0" x="758.125" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:0:1" x="758.125" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:1:0" x="784.097" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:1:1" x="784.097" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:2:0" x="810.069" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:4:lot:2:1" x="810.069" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:0:0" x="758.125" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:0:1" x="758.125" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:1:0" x="784.097" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:1:1" x="784.097" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:2:0" x="810.069" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:5:lot:2:1" x="810.069" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:0:0" x="758.125" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:0:1" x="758.125" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:1:0" x="784.097" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:1:1" x="784.097" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:2:0" x="810.069" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:6:lot:2:1" x="810.069" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:0:0" x="758.125" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:0:1" x="758.125" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:1:0" x="784.097" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:1:1" x="784.097" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:2:0" x="810.069" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:7:lot:2:1" x="810.069" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:0:0" x="758.125" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:0:1" x="758.125" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:1:0" x="784.097" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:1:1" x="784.097" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:2:0" x="810.069" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:7:8:lot:2:1" x="810.069" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:0:0" x="846.667" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:0:1" x="846.667" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:1:0" x="872.639" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:1:1" x="872.639" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:2:0" x="898.611" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:0:lot:2:1" x="898.611" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:0:0" x="846.667" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:0:1" x="846.667" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:1:0" x="872.639" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:1:1" x="872.639" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:2:0" x="898.611" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:1:lot:2:1" x="898.611" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:0:0" x="846.667" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:0:1" x="846.667" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:1:0" x="872.639" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:1:1" x="872.639" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:2:0" x="898.611" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:2:lot:2:1" x="898.611" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:0:0" x="846.667" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:0:1" x="846.667" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:1:0" x="872.639" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:1:1" x="872.639" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:2:0" x="898.611" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:3:lot:2:1" x="898.611" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:0:0" x="846.667" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:0:1" x="846.667" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:1:0" x="872.639" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:1:1" x="872.639" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:2:0" x="898.611" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:4:lot:2:1" x="898.611" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:0:0" x="846.667" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:0:1" x="846.667" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:1:0" x="872.639" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:1:1" x="872.639" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:2:0" x="898.611" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:5:lot:2:1" x="898.611" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:0:0" x="846.667" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:0:1" x="846.667" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:1:0" x="872.639" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:1:1" x="872.639" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:2:0" x="898.611" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:6:lot:2:1" x="898.611" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:0:0" x="846.667" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:0:1" x="846.667" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:1:0" x="872.639" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:1:1" x="872.639" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:2:0" x="898.611" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:7:lot:2:1" x="898.611" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:0:0" x="846.667" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:0:1" x="846.667" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:1:0" x="872.639" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:1:1" x="872.639" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:2:0" x="898.611" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:8:8:lot:2:1" x="898.611" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:0:0" x="935.208" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:0:1" x="935.208" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:1:0" x="961.180" y="838.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:1:1" x="961.180" y="808.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:2:0" x="987.152" y="838.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:0:lot:2:1" x="987.152" y="808.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:0:0" x="935.208" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:0:1" x="935.208" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:1:0" x="961.180" y="767.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:1:1" x="961.180" y="737.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:2:0" x="987.152" y="767.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:1:lot:2:1" x="987.152" y="737.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:0:0" x="935.208" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:0:1" x="935.208" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:1:0" x="961.180" y="696.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:1:1" x="961.180" y="666.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:2:0" x="987.152" y="696.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:2:lot:2:1" x="987.152" y="666.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:0:0" x="935.208" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:0:1" x="935.208" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:1:0" x="961.180" y="625.833" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:1:1" x="961.180" y="595.729" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:2:0" x="987.152" y="625.833" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:3:lot:2:1" x="987.152" y="595.729" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:0:0" x="935.208" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:0:1" x="935.208" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:1:0" x="961.180" y="555.000" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:1:1" x="961.180" y="524.896" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:2:0" x="987.152" y="555.000" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:4:lot:2:1" x="987.152" y="524.896" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:0:0" x="935.208" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:0:1" x="935.208" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:1:0" x="961.180" y="484.167" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:1:1" x="961.180" y="454.062" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:2:0" x="987.152" y="484.167" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:5:lot:2:1" x="987.152" y="454.062" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:0:0" x="935.208" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:0:1" x="935.208" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:1:0" x="961.180" y="413.333" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:1:1" x="961.180" y="383.229" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:2:0" x="987.152" y="413.333" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:6:lot:2:1" x="987.152" y="383.229" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:0:0" x="935.208" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:0:1" x="935.208" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:1:0" x="961.180" y="342.500" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:1:1" x="961.180" y="312.396" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:2:0" x="987.152" y="342.500" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:7:lot:2:1" x="987.152" y="312.396" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:0:0" x="935.208" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:0:1" x="935.208" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:1:0" x="961.180" y="271.667" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:1:1" x="961.180" y="241.562" width="25.972" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:2:0" x="987.152" y="271.667" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-downtown:block:9:8:lot:2:1" x="987.152" y="241.562" width="25.973" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+</g>
+<g id="buildings">
+<rect id="home-downtown:block:0:0:lot:0:0:home" x="141.497" y="844.999" width="19.645" height="20.765" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:0:lot:0:1:home" x="141.021" y="809.867" width="20.597" height="24.012" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:0:lot:1:0:home" x="168.825" y="845.959" width="16.932" height="19.601" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:0:lot:1:1:home" x="170.183" y="811.204" width="14.217" height="22.524" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:0:lot:2:0:home" x="192.588" y="843.930" width="21.351" height="23.108" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:0:lot:2:1:home" x="195.237" y="809.584" width="16.053" height="19.656" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:0:0:home" x="143.363" y="772.385" width="15.914" height="23.723" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:0:1:home" x="141.280" y="740.203" width="20.079" height="20.756" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:1:0:home" x="169.200" y="771.775" width="16.183" height="23.722" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:1:1:home" x="167.514" y="740.380" width="19.554" height="18.616" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:2:0:home" x="194.818" y="777.122" width="16.890" height="18.756" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:1:lot:2:1:home" x="193.229" y="740.335" width="20.069" height="16.927" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:2:lot:0:0:home" x="141.740" y="702.224" width="19.158" height="22.369" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:2:lot:1:0:home" x="167.217" y="700.720" width="20.148" height="23.253" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:2:lot:2:0:home" x="194.326" y="704.956" width="17.875" height="18.273" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:3:lot:0:0:home" x="143.099" y="629.307" width="16.441" height="24.479" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:3:lot:0:1:home" x="142.096" y="597.881" width="18.446" height="22.899" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:3:lot:1:0:home" x="167.939" y="631.473" width="18.704" height="21.755" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:3:lot:1:1:home" x="168.206" y="598.288" width="18.170" height="21.957" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:3:lot:2:1:home" x="195.338" y="597.934" width="15.851" height="19.175" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:0:0:home" x="141.143" y="565.052" width="20.353" height="18.157" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:0:1:home" x="143.036" y="526.764" width="16.567" height="21.589" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:1:0:home" x="166.754" y="560.848" width="21.074" height="22.494" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:1:1:home" x="170.207" y="527.579" width="14.168" height="23.781" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:2:0:home" x="195.368" y="565.201" width="15.791" height="17.787" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:4:lot:2:1:home" x="193.677" y="527.171" width="19.173" height="17.760" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:0:0:home" x="142.168" y="493.699" width="18.302" height="17.854" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:0:1:home" x="141.639" y="456.294" width="19.360" height="25.065" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:1:0:home" x="170.182" y="492.781" width="14.219" height="18.143" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:1:1:home" x="170.170" y="457.409" width="14.242" height="21.333" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:2:0:home" x="195.991" y="490.964" width="14.546" height="20.438" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:5:lot:2:1:home" x="195.841" y="457.347" width="14.845" height="23.358" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:0:0:home" x="142.326" y="421.376" width="17.987" height="20.423" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:0:1:home" x="143.579" y="386.080" width="15.482" height="20.498" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:1:0:home" x="169.624" y="422.999" width="15.335" height="18.686" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:1:1:home" x="168.953" y="385.921" width="16.677" height="19.963" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:2:0:home" x="195.086" y="424.081" width="16.355" height="16.178" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:6:lot:2:1:home" x="193.998" y="386.797" width="18.532" height="18.260" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:0:0:home" x="142.156" y="350.188" width="18.327" height="19.485" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:0:1:home" x="144.215" y="315.105" width="14.208" height="18.700" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:1:0:home" x="170.210" y="352.932" width="14.162" height="16.857" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:1:1:home" x="170.004" y="314.724" width="14.575" height="18.068" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:2:0:home" x="194.061" y="347.225" width="18.406" height="23.316" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:7:lot:2:1:home" x="195.295" y="313.998" width="15.938" height="23.066" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:0:0:home" x="143.888" y="278.153" width="14.862" height="20.758" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:0:1:home" x="142.798" y="244.449" width="17.043" height="19.374" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:1:0:home" x="169.237" y="278.747" width="16.108" height="21.146" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:1:1:home" x="167.276" y="244.183" width="20.031" height="22.439" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:2:0:home" x="194.077" y="274.970" width="18.374" height="23.923" fill="#D4D1C8"/>
+<rect id="home-downtown:block:0:8:lot:2:1:home" x="195.143" y="244.839" width="16.242" height="21.992" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:0:0:home" x="1029.442" y="847.502" width="14.587" height="17.890" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:0:1:home" x="1028.750" y="811.709" width="15.972" height="19.037" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:1:0:home" x="1054.622" y="848.007" width="16.172" height="18.262" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:1:1:home" x="1054.472" y="811.426" width="16.471" height="17.043" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:2:0:home" x="1080.008" y="843.563" width="17.345" height="22.917" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:0:lot:2:1:home" x="1078.411" y="810.248" width="20.538" height="17.954" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:0:0:home" x="1029.201" y="776.502" width="15.071" height="17.684" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:0:1:home" x="1028.517" y="739.946" width="16.438" height="24.973" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:1:0:home" x="1055.427" y="775.845" width="14.562" height="19.422" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:1:1:home" x="1055.747" y="740.681" width="13.921" height="19.299" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:2:0:home" x="1078.763" y="776.305" width="19.835" height="19.678" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:1:lot:2:1:home" x="1078.733" y="739.512" width="19.894" height="22.186" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:0:0:home" x="1028.083" y="699.913" width="17.305" height="24.006" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:0:1:home" x="1026.590" y="668.085" width="20.291" height="24.556" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:1:0:home" x="1055.589" y="703.508" width="14.238" height="20.651" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:1:1:home" x="1053.782" y="669.449" width="17.851" height="20.651" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:2:0:home" x="1078.046" y="698.234" width="21.269" height="26.970" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:2:lot:2:1:home" x="1080.737" y="670.051" width="15.886" height="22.983" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:0:0:home" x="1027.292" y="635.216" width="18.889" height="17.180" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:0:1:home" x="1027.622" y="598.589" width="18.228" height="23.623" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:1:0:home" x="1053.970" y="630.097" width="17.475" height="22.645" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:1:1:home" x="1054.205" y="598.828" width="17.006" height="17.840" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:2:0:home" x="1079.729" y="630.101" width="17.903" height="24.057" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:3:lot:2:1:home" x="1080.033" y="599.227" width="17.294" height="17.188" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:0:0:home" x="1026.202" y="563.077" width="21.068" height="19.832" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:0:1:home" x="1029.803" y="527.889" width="13.867" height="16.582" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:1:0:home" x="1054.274" y="562.924" width="16.868" height="18.859" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:1:1:home" x="1054.991" y="527.711" width="15.434" height="21.659" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:2:0:home" x="1080.588" y="562.116" width="16.184" height="19.960" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:4:lot:2:1:home" x="1081.131" y="527.021" width="15.098" height="25.208" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:5:lot:0:0:home" x="1027.514" y="490.545" width="18.444" height="20.804" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:5:lot:1:0:home" x="1055.037" y="490.897" width="15.342" height="20.514" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:5:lot:1:1:home" x="1054.697" y="456.745" width="16.022" height="19.761" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:5:lot:2:0:home" x="1078.638" y="494.648" width="20.085" height="17.179" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:5:lot:2:1:home" x="1080.757" y="455.461" width="15.847" height="26.180" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:6:lot:0:1:home" x="1029.147" y="386.062" width="15.179" height="24.224" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:6:lot:1:1:home" x="1053.506" y="385.992" width="18.403" height="21.784" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:6:lot:2:1:home" x="1079.806" y="385.620" width="17.749" height="20.987" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:0:0:home" x="1027.243" y="350.867" width="18.986" height="19.417" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:0:1:home" x="1028.009" y="314.158" width="17.454" height="19.205" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:1:0:home" x="1053.900" y="348.410" width="17.615" height="21.883" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:1:1:home" x="1054.593" y="313.768" width="16.231" height="23.016" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:2:0:home" x="1078.963" y="348.645" width="19.435" height="21.108" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:7:lot:2:1:home" x="1078.446" y="314.105" width="20.469" height="22.985" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:0:0:home" x="1026.868" y="276.989" width="19.737" height="22.745" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:0:1:home" x="1028.723" y="243.572" width="16.025" height="22.433" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:1:0:home" x="1051.541" y="274.937" width="22.333" height="25.169" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:1:1:home" x="1055.173" y="245.131" width="15.069" height="16.336" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:2:0:home" x="1078.325" y="276.847" width="20.710" height="23.348" fill="#D4D1C8"/>
+<rect id="home-downtown:block:10:8:lot:2:1:home" x="1078.230" y="244.006" width="20.901" height="24.208" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:0:0:home" x="232.667" y="846.186" width="14.387" height="18.905" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:0:1:home" x="230.736" y="810.682" width="18.249" height="20.033" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:1:0:home" x="257.589" y="844.806" width="16.487" height="21.197" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:1:1:home" x="256.701" y="810.868" width="18.263" height="19.459" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:2:0:home" x="283.921" y="843.169" width="15.769" height="22.489" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:0:lot:2:1:home" x="283.628" y="810.053" width="16.354" height="26.357" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:0:0:home" x="230.019" y="775.764" width="19.684" height="20.433" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:0:1:home" x="230.598" y="740.300" width="18.526" height="20.105" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:1:0:home" x="257.560" y="776.676" width="16.546" height="17.343" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:1:1:home" x="256.693" y="739.485" width="18.279" height="21.616" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:2:0:home" x="282.456" y="773.922" width="18.698" height="21.274" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:1:lot:2:1:home" x="283.155" y="738.733" width="17.301" height="26.573" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:0:0:home" x="231.614" y="701.749" width="16.494" height="22.959" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:0:1:home" x="231.408" y="668.298" width="16.905" height="23.771" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:1:0:home" x="256.014" y="706.265" width="19.638" height="17.707" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:1:1:home" x="257.957" y="669.369" width="15.752" height="23.848" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:2:0:home" x="284.807" y="705.914" width="13.997" height="17.590" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:2:lot:2:1:home" x="282.561" y="669.263" width="18.489" height="18.003" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:3:lot:0:1:home" x="232.095" y="598.695" width="15.531" height="18.854" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:3:lot:1:1:home" x="258.727" y="598.509" width="14.212" height="20.709" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:3:lot:2:1:home" x="282.280" y="599.058" width="19.051" height="16.442" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:0:0:home" x="232.405" y="557.971" width="14.911" height="25.070" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:0:1:home" x="230.438" y="527.844" width="18.846" height="18.943" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:1:0:home" x="254.992" y="562.102" width="21.681" height="21.656" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:1:1:home" x="258.290" y="527.145" width="15.087" height="21.478" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:2:0:home" x="280.342" y="561.115" width="22.927" height="22.582" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:4:lot:2:1:home" x="283.093" y="528.269" width="17.425" height="23.037" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:0:0:home" x="232.281" y="491.769" width="15.159" height="19.970" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:0:1:home" x="232.844" y="457.285" width="14.035" height="20.731" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:1:0:home" x="256.857" y="486.561" width="17.952" height="26.231" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:1:1:home" x="255.748" y="455.718" width="20.169" height="25.855" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:2:0:home" x="280.305" y="487.379" width="23.001" height="25.449" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:5:lot:2:1:home" x="280.778" y="455.869" width="22.054" height="22.552" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:6:lot:0:0:home" x="231.786" y="415.575" width="16.149" height="26.189" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:6:lot:0:1:home" x="231.365" y="384.557" width="16.992" height="25.664" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:6:lot:1:0:home" x="255.700" y="418.072" width="20.266" height="23.409" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:7:lot:0:0:home" x="231.360" y="346.715" width="17.003" height="23.366" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:7:lot:0:1:home" x="231.245" y="315.902" width="17.231" height="18.734" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:7:lot:1:1:home" x="256.305" y="314.840" width="19.055" height="17.179" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:0:0:home" x="232.692" y="277.136" width="14.338" height="21.908" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:0:1:home" x="231.459" y="244.192" width="16.804" height="18.696" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:1:0:home" x="256.682" y="277.928" width="18.302" height="21.718" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:1:1:home" x="255.570" y="243.050" width="20.525" height="20.585" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:2:0:home" x="283.572" y="282.180" width="16.467" height="17.058" fill="#D4D1C8"/>
+<rect id="home-downtown:block:1:8:lot:2:1:home" x="282.514" y="244.254" width="18.583" height="24.134" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:0:0:home" x="320.045" y="844.565" width="16.716" height="20.986" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:0:1:home" x="321.481" y="811.718" width="13.843" height="18.618" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:1:0:home" x="345.446" y="846.193" width="17.858" height="19.809" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:1:1:home" x="346.249" y="810.142" width="16.252" height="20.629" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:2:0:home" x="371.549" y="844.265" width="17.597" height="21.614" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:0:lot:2:1:home" x="372.128" y="811.603" width="16.439" height="23.300" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:0:0:home" x="317.255" y="773.632" width="22.296" height="22.645" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:0:1:home" x="320.924" y="739.831" width="14.957" height="21.733" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:1:0:home" x="346.060" y="771.409" width="16.629" height="23.734" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:1:1:home" x="343.649" y="738.724" width="21.451" height="27.414" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:2:0:home" x="372.745" y="773.893" width="15.204" height="20.728" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:1:lot:2:1:home" x="373.378" y="740.619" width="13.938" height="23.097" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:0:0:home" x="318.925" y="704.335" width="18.956" height="20.567" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:0:1:home" x="319.892" y="668.944" width="17.020" height="24.581" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:1:0:home" x="344.800" y="702.981" width="19.149" height="22.444" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:1:1:home" x="345.771" y="669.245" width="17.206" height="19.946" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:2:0:home" x="370.599" y="704.835" width="19.495" height="18.908" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:2:lot:2:1:home" x="373.100" y="669.104" width="14.494" height="22.614" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:3:lot:2:0:home" x="373.282" y="629.642" width="14.129" height="23.364" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:0:0:home" x="320.266" y="559.345" width="16.273" height="23.121" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:0:1:home" x="321.231" y="527.782" width="14.343" height="18.188" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:1:0:home" x="346.163" y="565.184" width="16.424" height="16.812" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:1:1:home" x="344.524" y="526.242" width="19.701" height="21.691" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:2:0:home" x="373.264" y="565.512" width="14.165" height="16.033" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:4:lot:2:1:home" x="370.937" y="527.189" width="18.820" height="20.447" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:0:0:home" x="318.042" y="489.590" width="20.721" height="22.910" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:0:1:home" x="320.839" y="457.161" width="15.127" height="23.817" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:1:0:home" x="345.431" y="490.449" width="17.888" height="21.343" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:1:1:home" x="346.923" y="456.790" width="14.902" height="20.521" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:2:0:home" x="371.005" y="488.186" width="18.684" height="23.464" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:5:lot:2:1:home" x="373.011" y="456.320" width="14.671" height="24.469" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:6:lot:1:0:home" x="346.973" y="417.486" width="14.803" height="23.464" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:6:lot:2:0:home" x="370.356" y="419.553" width="19.982" height="21.184" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:6:lot:2:1:home" x="371.696" y="384.681" width="17.303" height="24.480" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:7:lot:1:1:home" x="347.575" y="315.955" width="13.599" height="18.217" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:7:lot:2:0:home" x="370.865" y="348.838" width="18.964" height="21.030" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:7:lot:2:1:home" x="369.034" y="314.069" width="22.626" height="23.680" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:0:0:home" x="318.159" y="276.405" width="20.488" height="23.205" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:0:1:home" x="318.384" y="243.147" width="20.038" height="21.885" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:1:0:home" x="345.534" y="277.340" width="17.681" height="21.067" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:1:1:home" x="344.038" y="243.298" width="20.674" height="18.611" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:2:0:home" x="373.337" y="281.337" width="14.020" height="17.016" fill="#D4D1C8"/>
+<rect id="home-downtown:block:2:8:lot:2:1:home" x="372.622" y="243.838" width="15.451" height="21.433" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:0:0:home" x="408.196" y="845.155" width="17.497" height="19.740" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:0:1:home" x="409.096" y="811.629" width="15.698" height="19.168" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:1:0:home" x="433.134" y="842.318" width="19.565" height="23.065" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:1:1:home" x="435.690" y="810.947" width="14.453" height="17.298" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:2:0:home" x="460.598" y="840.948" width="16.580" height="25.063" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:0:lot:2:1:home" x="458.915" y="810.974" width="19.947" height="18.923" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:0:0:home" x="407.630" y="774.548" width="18.628" height="20.462" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:0:1:home" x="409.363" y="739.609" width="15.163" height="22.082" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:1:0:home" x="435.613" y="774.832" width="14.607" height="19.877" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:1:1:home" x="432.335" y="738.990" width="21.162" height="26.345" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:2:0:home" x="460.967" y="770.695" width="15.844" height="24.111" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:1:lot:2:1:home" x="459.361" y="740.380" width="19.056" height="23.714" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:0:0:home" x="406.834" y="706.364" width="20.220" height="18.105" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:0:1:home" x="409.026" y="669.635" width="15.837" height="16.712" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:1:0:home" x="434.105" y="698.956" width="17.622" height="25.557" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:1:1:home" x="433.571" y="668.838" width="18.690" height="21.817" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:2:0:home" x="461.034" y="702.949" width="15.709" height="21.343" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:2:lot:2:1:home" x="461.003" y="670.078" width="15.771" height="17.970" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:3:lot:0:0:home" x="408.757" y="632.192" width="16.374" height="21.621" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:3:lot:1:0:home" x="433.324" y="629.291" width="19.184" height="23.486" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:3:lot:2:0:home" x="457.563" y="633.978" width="22.651" height="20.383" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:4:lot:0:0:home" x="409.837" y="561.593" width="14.214" height="20.899" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:4:lot:0:1:home" x="405.891" y="526.383" width="22.106" height="26.519" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:4:lot:1:0:home" x="435.355" y="562.738" width="15.122" height="20.259" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:4:lot:1:1:home" x="433.666" y="526.968" width="18.501" height="17.913" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:4:lot:2:1:home" x="458.009" y="526.490" width="21.760" height="24.528" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:0:0:home" x="407.426" y="487.819" width="19.037" height="23.592" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:0:1:home" x="407.470" y="456.143" width="18.949" height="25.554" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:1:0:home" x="432.865" y="487.545" width="20.102" height="23.866" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:1:1:home" x="432.929" y="456.922" width="19.974" height="19.021" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:2:0:home" x="457.820" y="487.496" width="22.137" height="25.394" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:5:lot:2:1:home" x="462.128" y="457.595" width="13.520" height="20.274" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:0:0:home" x="408.249" y="420.066" width="17.390" height="21.902" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:0:1:home" x="408.435" y="386.532" width="17.019" height="17.566" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:1:0:home" x="431.726" y="421.520" width="22.381" height="20.527" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:1:1:home" x="433.333" y="385.770" width="19.167" height="23.552" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:2:0:home" x="458.527" y="415.717" width="20.724" height="26.074" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:6:lot:2:1:home" x="458.254" y="385.124" width="21.269" height="22.269" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:0:0:home" x="407.201" y="347.738" width="19.487" height="22.812" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:0:1:home" x="409.745" y="315.955" width="14.400" height="16.952" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:1:0:home" x="432.074" y="345.924" width="21.685" height="25.228" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:1:1:home" x="434.727" y="315.929" width="16.379" height="19.756" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:2:0:home" x="460.213" y="353.026" width="17.351" height="16.842" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:7:lot:2:1:home" x="460.016" y="315.893" width="17.746" height="18.633" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:0:0:home" x="407.570" y="279.407" width="18.749" height="20.310" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:0:1:home" x="409.358" y="244.298" width="15.172" height="19.399" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:1:0:home" x="434.163" y="279.258" width="17.507" height="21.025" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:1:1:home" x="435.583" y="243.785" width="14.667" height="20.689" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:2:0:home" x="461.386" y="279.591" width="15.006" height="19.523" fill="#D4D1C8"/>
+<rect id="home-downtown:block:3:8:lot:2:1:home" x="459.909" y="243.201" width="17.960" height="25.286" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:0:0:home" x="496.876" y="844.041" width="17.220" height="22.413" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:0:1:home" x="497.753" y="811.771" width="15.466" height="16.460" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:1:0:home" x="523.069" y="843.633" width="16.778" height="21.572" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:1:1:home" x="520.025" y="809.726" width="22.866" height="22.876" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:2:0:home" x="547.090" y="845.521" width="20.680" height="21.482" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:0:lot:2:1:home" x="547.510" y="809.911" width="19.840" height="20.857" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:0:0:home" x="494.814" y="775.546" width="21.343" height="20.102" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:0:1:home" x="494.266" y="738.919" width="22.439" height="24.218" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:1:0:home" x="521.842" y="772.359" width="19.232" height="22.854" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:1:1:home" x="524.373" y="740.610" width="14.169" height="18.912" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:2:0:home" x="548.929" y="772.198" width="17.002" height="22.289" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:1:lot:2:1:home" x="546.578" y="738.883" width="21.705" height="25.196" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:0:0:home" x="497.321" y="706.506" width="16.330" height="18.839" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:0:1:home" x="497.361" y="669.440" width="16.250" height="19.419" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:1:0:home" x="523.123" y="702.693" width="16.670" height="22.298" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:1:1:home" x="521.179" y="668.856" width="20.558" height="22.615" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:2:0:home" x="548.684" y="703.785" width="17.492" height="20.427" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:2:lot:2:1:home" x="550.328" y="669.582" width="14.204" height="22.653" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:0:0:home" x="497.546" y="629.570" width="15.880" height="22.861" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:0:1:home" x="494.813" y="597.270" width="21.347" height="25.909" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:1:0:home" x="521.274" y="633.076" width="20.367" height="20.825" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:1:1:home" x="521.805" y="597.172" width="19.307" height="20.448" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:2:0:home" x="547.460" y="629.508" width="19.941" height="23.579" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:3:lot:2:1:home" x="548.687" y="598.430" width="17.487" height="22.882" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:4:lot:0:1:home" x="495.316" y="526.374" width="20.341" height="19.343" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:4:lot:1:1:home" x="520.746" y="526.923" width="21.424" height="22.566" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:4:lot:2:1:home" x="547.646" y="527.835" width="19.568" height="16.776" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:0:0:home" x="496.018" y="488.449" width="18.936" height="23.183" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:0:1:home" x="496.710" y="457.418" width="17.552" height="20.790" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:1:0:home" x="520.819" y="486.006" width="21.277" height="26.627" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:1:1:home" x="523.637" y="456.604" width="15.643" height="24.272" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:2:0:home" x="550.590" y="494.998" width="13.681" height="15.705" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:5:lot:2:1:home" x="548.841" y="456.072" width="17.179" height="23.313" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:0:0:home" x="496.993" y="421.830" width="16.987" height="18.314" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:0:1:home" x="497.005" y="386.753" width="16.962" height="17.235" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:1:0:home" x="520.295" y="419.557" width="22.326" height="22.358" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:1:1:home" x="524.151" y="385.815" width="14.614" height="24.310" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:2:0:home" x="550.193" y="417.345" width="14.475" height="23.445" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:6:lot:2:1:home" x="549.350" y="385.514" width="16.161" height="19.823" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:0:0:home" x="496.171" y="348.029" width="18.630" height="21.317" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:0:1:home" x="497.183" y="315.424" width="16.606" height="18.277" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:1:0:home" x="522.060" y="352.302" width="18.797" height="18.213" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:1:1:home" x="522.424" y="313.892" width="18.069" height="20.435" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:2:0:home" x="548.534" y="347.186" width="17.793" height="23.364" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:7:lot:2:1:home" x="547.592" y="314.282" width="19.676" height="23.568" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:0:0:home" x="495.168" y="280.933" width="20.636" height="18.712" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:0:1:home" x="495.983" y="244.520" width="19.005" height="17.024" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:1:0:home" x="520.978" y="279.751" width="20.960" height="20.630" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:1:1:home" x="524.265" y="245.007" width="14.385" height="18.195" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:2:0:home" x="548.786" y="274.143" width="17.289" height="25.813" fill="#D4D1C8"/>
+<rect id="home-downtown:block:4:8:lot:2:1:home" x="549.863" y="244.608" width="15.135" height="20.201" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:0:lot:0:0:home" x="585.765" y="844.393" width="16.525" height="22.167" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:0:lot:0:1:home" x="586.812" y="811.399" width="14.431" height="19.101" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:0:lot:2:0:home" x="638.083" y="844.135" width="15.778" height="20.850" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:0:lot:2:1:home" x="638.221" y="811.231" width="15.502" height="23.168" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:1:lot:0:0:home" x="585.746" y="775.095" width="16.563" height="20.313" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:1:lot:0:1:home" x="584.764" y="738.945" width="18.527" height="19.883" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:1:lot:2:0:home" x="636.517" y="770.344" width="18.911" height="25.126" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:1:lot:2:1:home" x="637.926" y="740.034" width="16.092" height="20.110" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:2:lot:0:0:home" x="585.641" y="703.195" width="16.774" height="22.000" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:2:lot:0:1:home" x="585.633" y="667.891" width="16.788" height="24.600" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:2:lot:2:0:home" x="636.268" y="706.785" width="19.408" height="17.267" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:2:lot:2:1:home" x="637.993" y="668.271" width="15.959" height="25.820" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:3:lot:0:0:home" x="584.463" y="631.025" width="19.129" height="22.921" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:3:lot:0:1:home" x="586.947" y="598.917" width="14.160" height="18.776" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:3:lot:2:0:home" x="636.578" y="628.377" width="18.789" height="25.674" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:3:lot:2:1:home" x="637.651" y="597.376" width="16.642" height="24.800" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:5:lot:0:0:home" x="584.927" y="488.778" width="18.202" height="23.058" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:5:lot:0:1:home" x="583.453" y="455.647" width="21.150" height="23.534" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:5:lot:2:0:home" x="637.410" y="488.952" width="17.124" height="23.344" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:5:lot:2:1:home" x="636.596" y="455.904" width="18.751" height="24.737" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:6:lot:0:0:home" x="585.284" y="418.538" width="17.488" height="23.572" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:6:lot:0:1:home" x="585.851" y="384.938" width="16.353" height="26.153" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:6:lot:2:0:home" x="636.376" y="420.968" width="19.192" height="21.026" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:6:lot:2:1:home" x="638.034" y="385.823" width="15.876" height="17.939" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:7:lot:0:0:home" x="586.247" y="349.780" width="15.561" height="20.460" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:7:lot:0:1:home" x="586.648" y="315.026" width="14.759" height="16.988" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:7:lot:2:0:home" x="634.636" y="346.930" width="22.672" height="24.240" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:7:lot:2:1:home" x="637.697" y="314.477" width="16.550" height="23.835" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:8:lot:0:0:home" x="584.407" y="278.214" width="19.241" height="20.697" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:8:lot:0:1:home" x="584.891" y="244.440" width="18.272" height="20.058" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:8:lot:2:0:home" x="637.432" y="274.681" width="17.080" height="24.947" fill="#D4D1C8"/>
+<rect id="home-downtown:block:5:8:lot:2:1:home" x="638.144" y="244.024" width="15.656" height="21.215" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:0:0:home" x="674.723" y="846.636" width="15.692" height="19.190" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:0:1:home" x="673.267" y="811.319" width="18.605" height="21.921" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:1:0:home" x="699.717" y="846.510" width="17.649" height="19.262" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:1:1:home" x="701.025" y="811.310" width="15.032" height="17.089" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:2:0:home" x="725.605" y="848.969" width="17.818" height="16.272" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:0:lot:2:1:home" x="727.008" y="811.532" width="15.011" height="19.358" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:0:0:home" x="673.863" y="769.812" width="17.412" height="25.774" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:0:1:home" x="671.068" y="738.751" width="23.002" height="18.800" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:1:0:home" x="701.241" y="773.253" width="14.600" height="21.296" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:1:1:home" x="700.111" y="739.122" width="16.861" height="21.022" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:2:0:home" x="727.111" y="775.075" width="14.806" height="20.369" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:1:lot:2:1:home" x="727.252" y="739.972" width="14.523" height="19.307" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:0:0:home" x="672.920" y="705.862" width="19.299" height="18.873" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:0:1:home" x="672.715" y="669.121" width="19.708" height="18.615" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:1:0:home" x="700.567" y="702.595" width="15.949" height="20.598" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:1:1:home" x="700.482" y="668.767" width="16.119" height="18.565" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:2:0:home" x="726.414" y="706.057" width="16.200" height="17.836" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:2:lot:2:1:home" x="725.357" y="668.794" width="18.312" height="25.321" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:0:0:home" x="675.110" y="635.576" width="14.918" height="17.174" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:0:1:home" x="674.152" y="597.712" width="16.834" height="24.341" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:1:0:home" x="699.269" y="632.965" width="18.545" height="19.785" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:1:1:home" x="697.813" y="597.987" width="21.456" height="17.977" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:2:0:home" x="726.727" y="630.061" width="15.573" height="22.370" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:3:lot:2:1:home" x="725.608" y="598.766" width="17.811" height="20.516" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:4:lot:0:0:home" x="674.229" y="560.453" width="16.680" height="22.747" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:4:lot:1:0:home" x="699.217" y="564.522" width="18.648" height="17.359" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:4:lot:2:0:home" x="724.229" y="558.082" width="20.568" height="24.569" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:0:0:home" x="675.274" y="488.899" width="14.591" height="22.715" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:0:1:home" x="675.009" y="457.002" width="15.120" height="18.805" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:1:0:home" x="698.431" y="487.338" width="20.220" height="24.223" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:1:1:home" x="700.375" y="457.029" width="16.333" height="18.945" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:2:0:home" x="726.009" y="492.096" width="17.009" height="19.297" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:5:lot:2:1:home" x="725.702" y="457.498" width="17.623" height="19.981" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:0:0:home" x="674.321" y="417.436" width="16.496" height="23.867" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:0:1:home" x="672.040" y="385.089" width="21.058" height="18.074" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:1:0:home" x="697.904" y="423.390" width="21.274" height="18.055" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:1:1:home" x="698.717" y="385.345" width="19.648" height="18.920" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:2:0:home" x="726.056" y="417.253" width="16.915" height="24.626" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:6:lot:2:1:home" x="725.947" y="385.407" width="17.133" height="22.466" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:0:0:home" x="673.661" y="350.138" width="17.817" height="19.517" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:0:1:home" x="674.492" y="314.485" width="16.154" height="22.944" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:1:0:home" x="698.443" y="350.222" width="20.195" height="20.904" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:1:1:home" x="699.649" y="314.813" width="17.784" height="24.607" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:2:0:home" x="725.829" y="346.426" width="17.368" height="23.318" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:7:lot:2:1:home" x="725.774" y="314.884" width="17.480" height="17.307" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:0:0:home" x="672.882" y="278.948" width="19.376" height="20.007" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:0:1:home" x="672.972" y="243.422" width="19.195" height="24.110" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:1:0:home" x="700.029" y="274.761" width="17.024" height="24.849" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:1:1:home" x="701.026" y="244.219" width="15.030" height="24.141" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:2:0:home" x="725.323" y="278.410" width="18.381" height="20.572" fill="#D4D1C8"/>
+<rect id="home-downtown:block:6:8:lot:2:1:home" x="725.342" y="243.599" width="18.342" height="24.469" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:0:0:home" x="762.561" y="843.377" width="17.100" height="22.104" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:0:1:home" x="761.522" y="810.487" width="19.177" height="22.774" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:1:0:home" x="786.341" y="848.728" width="21.483" height="17.505" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:1:1:home" x="786.729" y="810.691" width="20.707" height="24.175" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:2:0:home" x="815.936" y="845.586" width="14.239" height="19.753" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:0:lot:2:1:home" x="815.134" y="810.080" width="15.842" height="25.480" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:0:0:home" x="761.422" y="776.413" width="19.377" height="19.198" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:0:1:home" x="760.577" y="739.220" width="21.068" height="22.389" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:1:0:home" x="788.818" y="772.580" width="16.530" height="21.704" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:1:1:home" x="786.681" y="739.167" width="20.805" height="25.766" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:2:0:home" x="814.168" y="774.110" width="17.774" height="21.582" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:1:lot:2:1:home" x="813.877" y="738.963" width="18.356" height="24.037" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:0:0:home" x="762.815" y="704.306" width="16.592" height="20.304" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:0:1:home" x="762.405" y="668.785" width="17.412" height="19.662" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:1:0:home" x="786.642" y="701.807" width="20.883" height="22.954" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:1:1:home" x="786.685" y="668.732" width="20.796" height="22.449" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:2:0:home" x="813.134" y="698.739" width="19.842" height="26.464" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:2:lot:2:1:home" x="812.566" y="668.537" width="20.979" height="20.696" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:0:0:home" x="761.342" y="635.105" width="19.538" height="18.212" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:0:1:home" x="760.694" y="598.031" width="20.835" height="19.412" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:1:0:home" x="789.861" y="631.253" width="14.444" height="21.524" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:1:1:home" x="788.402" y="598.129" width="17.362" height="17.303" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:2:0:home" x="812.861" y="632.122" width="20.389" height="21.602" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:3:lot:2:1:home" x="813.439" y="598.403" width="19.233" height="24.323" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:4:lot:0:0:home" x="763.677" y="564.154" width="14.869" height="18.719" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:4:lot:1:0:home" x="788.080" y="560.286" width="18.007" height="22.286" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:4:lot:1:1:home" x="787.816" y="527.499" width="18.534" height="24.244" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:4:lot:2:0:home" x="814.649" y="562.507" width="16.812" height="19.109" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:4:lot:2:1:home" x="814.530" y="527.357" width="17.051" height="20.428" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:5:lot:0:1:home" x="761.961" y="456.090" width="18.301" height="22.370" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:5:lot:1:1:home" x="789.229" y="456.524" width="15.708" height="21.782" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:5:lot:2:1:home" x="815.049" y="456.249" width="16.012" height="25.698" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:0:0:home" x="761.295" y="416.058" width="19.632" height="25.875" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:0:1:home" x="761.335" y="385.106" width="19.553" height="19.038" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:1:0:home" x="789.577" y="417.808" width="15.012" height="22.769" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:1:1:home" x="789.375" y="385.044" width="15.416" height="21.510" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:2:0:home" x="815.272" y="419.129" width="15.566" height="21.316" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:6:lot:2:1:home" x="813.121" y="384.991" width="19.869" height="21.929" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:0:0:home" x="760.682" y="348.585" width="20.858" height="21.867" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:0:1:home" x="763.694" y="315.477" width="14.833" height="17.179" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:1:0:home" x="786.626" y="346.545" width="20.914" height="23.881" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:1:1:home" x="787.745" y="315.805" width="18.676" height="20.900" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:2:0:home" x="813.407" y="348.514" width="19.297" height="21.089" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:7:lot:2:1:home" x="815.129" y="315.459" width="15.852" height="16.335" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:0:0:home" x="761.031" y="276.895" width="20.160" height="22.459" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:0:1:home" x="761.997" y="243.227" width="18.228" height="25.671" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:1:0:home" x="785.791" y="277.014" width="22.584" height="23.278" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:1:1:home" x="788.068" y="243.688" width="18.030" height="24.497" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:2:0:home" x="813.488" y="278.269" width="19.134" height="21.014" fill="#D4D1C8"/>
+<rect id="home-downtown:block:7:8:lot:2:1:home" x="813.725" y="245.148" width="18.661" height="16.598" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:0:0:home" x="849.727" y="842.173" width="19.852" height="24.804" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:0:1:home" x="852.940" y="811.487" width="13.426" height="16.247" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:1:0:home" x="875.310" y="840.952" width="20.629" height="25.025" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:1:1:home" x="877.857" y="810.080" width="15.535" height="19.473" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:2:0:home" x="903.577" y="846.501" width="16.040" height="19.572" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:0:lot:2:1:home" x="904.113" y="810.894" width="14.967" height="18.673" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:1:lot:0:0:home" x="852.855" y="772.049" width="13.596" height="22.075" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:1:lot:0:1:home" x="852.321" y="739.946" width="14.663" height="23.223" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:1:lot:1:0:home" x="876.843" y="773.644" width="17.562" height="21.366" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:1:lot:1:1:home" x="874.528" y="738.928" width="22.193" height="26.432" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:1:lot:2:0:home" x="903.273" y="771.642" width="16.648" height="22.394" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:2:lot:0:0:home" x="849.687" y="705.416" width="19.932" height="19.229" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:2:lot:0:1:home" x="849.818" y="667.961" width="19.670" height="23.210" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:2:lot:1:0:home" x="878.742" y="701.273" width="13.766" height="21.957" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:2:lot:1:1:home" x="875.750" y="668.050" width="19.749" height="19.466" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:2:lot:2:1:home" x="902.876" y="669.750" width="17.443" height="17.085" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:0:0:home" x="849.642" y="632.578" width="20.022" height="20.615" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:0:1:home" x="851.675" y="598.943" width="15.954" height="17.964" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:1:0:home" x="877.976" y="635.468" width="15.297" height="18.087" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:1:1:home" x="875.892" y="598.403" width="19.464" height="20.765" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:2:0:home" x="903.710" y="633.738" width="15.775" height="19.853" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:3:lot:2:1:home" x="903.134" y="597.969" width="16.926" height="22.518" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:0:0:home" x="851.062" y="562.966" width="17.182" height="19.517" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:0:1:home" x="850.951" y="527.995" width="17.403" height="19.962" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:1:0:home" x="876.178" y="563.618" width="18.894" height="18.405" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:1:1:home" x="878.696" y="528.225" width="13.858" height="23.387" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:2:0:home" x="903.172" y="563.739" width="16.849" height="18.452" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:4:lot:2:1:home" x="903.660" y="526.782" width="15.874" height="20.111" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:5:lot:0:1:home" x="852.007" y="457.038" width="15.292" height="19.384" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:0:0:home" x="852.229" y="421.307" width="14.848" height="19.076" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:0:1:home" x="850.905" y="386.629" width="17.495" height="20.217" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:1:0:home" x="875.682" y="416.284" width="19.886" height="24.417" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:1:1:home" x="876.264" y="385.549" width="18.720" height="21.645" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:2:0:home" x="901.800" y="416.533" width="19.594" height="24.230" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:6:lot:2:1:home" x="902.768" y="385.859" width="17.659" height="19.379" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:0:0:home" x="851.273" y="351.988" width="16.760" height="18.137" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:0:1:home" x="848.925" y="314.450" width="21.455" height="22.909" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:1:0:home" x="875.479" y="352.608" width="20.291" height="18.128" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:1:1:home" x="875.668" y="314.804" width="19.914" height="21.274" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:2:0:home" x="903.053" y="349.223" width="17.089" height="21.655" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:7:lot:2:1:home" x="904.161" y="315.300" width="14.871" height="23.871" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:0:0:home" x="850.263" y="278.775" width="18.779" height="20.756" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:0:1:home" x="852.272" y="244.298" width="14.761" height="17.520" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:1:0:home" x="876.884" y="275.141" width="17.481" height="23.575" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:1:1:home" x="876.217" y="242.988" width="18.816" height="23.302" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:2:0:home" x="901.566" y="279.895" width="20.062" height="19.822" fill="#D4D1C8"/>
+<rect id="home-downtown:block:8:8:lot:2:1:home" x="901.987" y="242.970" width="19.221" height="19.887" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:0:0:home" x="938.983" y="842.038" width="18.423" height="23.292" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:0:1:home" x="940.337" y="809.681" width="15.715" height="19.313" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:1:0:home" x="966.140" y="845.843" width="16.052" height="20.381" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:1:1:home" x="966.586" y="810.425" width="15.161" height="24.620" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:2:0:home" x="991.153" y="843.955" width="17.970" height="21.145" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:0:lot:2:1:home" x="992.816" y="811.753" width="14.645" height="17.062" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:1:lot:0:0:home" x="937.726" y="774.662" width="20.936" height="20.463" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:1:lot:1:0:home" x="965.893" y="774.795" width="16.546" height="20.020" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:1:lot:1:1:home" x="966.375" y="738.945" width="15.582" height="22.246" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:1:lot:2:0:home" x="992.771" y="772.434" width="14.735" height="22.346" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:1:lot:2:1:home" x="990.780" y="740.557" width="18.718" height="23.426" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:2:lot:0:1:home" x="938.232" y="668.661" width="19.925" height="21.503" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:2:lot:1:0:home" x="964.351" y="703.580" width="19.631" height="21.535" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:2:lot:1:1:home" x="966.710" y="669.369" width="14.913" height="22.562" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:2:lot:2:0:home" x="991.699" y="701.795" width="16.880" height="22.328" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:2:lot:2:1:home" x="992.009" y="668.139" width="16.260" height="24.291" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:0:0:home" x="938.882" y="630.511" width="18.625" height="23.222" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:0:1:home" x="940.013" y="598.456" width="16.363" height="21.939" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:1:0:home" x="965.645" y="634.316" width="17.043" height="18.735" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:1:1:home" x="964.325" y="597.155" width="19.682" height="22.621" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:2:0:home" x="991.070" y="631.651" width="18.137" height="21.799" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:3:lot:2:1:home" x="989.380" y="597.509" width="21.517" height="23.294" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:0:0:home" x="940.430" y="565.767" width="15.529" height="16.026" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:0:1:home" x="937.969" y="526.312" width="20.450" height="22.260" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:1:0:home" x="966.420" y="560.676" width="15.492" height="21.170" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:1:1:home" x="966.193" y="527.561" width="15.947" height="21.647" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:2:0:home" x="993.411" y="558.676" width="13.455" height="22.984" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:4:lot:2:1:home" x="990.375" y="527.313" width="19.527" height="24.133" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:5:lot:0:0:home" x="939.531" y="487.627" width="17.327" height="23.271" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:5:lot:1:0:home" x="963.752" y="487.982" width="20.829" height="24.456" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:5:lot:2:0:home" x="991.006" y="488.100" width="18.266" height="24.356" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:0:0:home" x="939.823" y="420.701" width="16.742" height="19.372" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:0:1:home" x="939.117" y="385.584" width="18.154" height="18.982" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:1:0:home" x="965.643" y="418.940" width="17.047" height="20.929" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:1:1:home" x="963.505" y="385.460" width="21.322" height="19.969" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:2:0:home" x="989.977" y="420.874" width="20.324" height="20.519" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:6:lot:2:1:home" x="993.031" y="386.328" width="14.214" height="16.764" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:0:0:home" x="938.560" y="350.447" width="19.269" height="20.572" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:0:1:home" x="939.885" y="314.521" width="16.618" height="18.066" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:1:0:home" x="967.522" y="347.378" width="13.289" height="21.835" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:1:1:home" x="964.405" y="314.786" width="19.523" height="23.773" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:2:0:home" x="992.853" y="352.716" width="14.570" height="17.002" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:7:lot:2:1:home" x="991.793" y="314.105" width="16.692" height="22.251" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:0:0:home" x="937.832" y="273.888" width="20.725" height="26.023" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:0:1:home" x="938.831" y="243.909" width="18.727" height="17.693" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:1:0:home" x="965.515" y="279.766" width="17.302" height="19.649" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:1:1:home" x="965.228" y="243.254" width="17.876" height="25.119" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:2:0:home" x="989.903" y="281.505" width="20.471" height="18.168" fill="#D4D1C8"/>
+<rect id="home-downtown:block:9:8:lot:2:1:home" x="992.148" y="244.715" width="15.982" height="20.111" fill="#D4D1C8"/>
+</g>
+<g id="railway">
+<g id="way-regional"><title>Regional Railway</title><path d="M44.479 191.979 L1195.521 191.979" stroke="#F2EFE5" stroke-width="7"/><path d="M44.479 191.979 L1195.521 191.979" stroke="#233E4B" stroke-width="4" stroke-dasharray="10 4"/></g>
+</g>
+<g id="streets">
+<g id="way-downtown:x:0"><title>Downtown x0</title><path d="M133.021 873.750 L133.021 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:1"><title>Downtown x1</title><path d="M221.562 873.750 L221.562 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:10"><title>Downtown x10</title><path d="M1018.438 873.750 L1018.438 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:11"><title>Downtown x11</title><path d="M1106.979 873.750 L1106.979 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:2"><title>Downtown x2</title><path d="M310.104 873.750 L310.104 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:3"><title>Downtown x3</title><path d="M398.646 873.750 L398.646 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:4"><title>Downtown x4</title><path d="M487.188 873.750 L487.188 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:5"><title>Downtown x5</title><path d="M575.729 873.750 L575.729 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:6"><title>Downtown x6</title><path d="M664.271 873.750 L664.271 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:7"><title>Downtown x7</title><path d="M752.812 873.750 L752.812 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:8"><title>Downtown x8</title><path d="M841.354 873.750 L841.354 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:x:9"><title>Downtown x9</title><path d="M929.896 873.750 L929.896 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:0"><title>Downtown y0</title><path d="M133.021 873.750 L1106.979 873.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:1"><title>Downtown y1</title><path d="M133.021 802.917 L1106.979 802.917" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:2"><title>Downtown y2</title><path d="M133.021 732.083 L1106.979 732.083" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:3"><title>Downtown y3</title><path d="M133.021 661.250 L1106.979 661.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:4"><title>Downtown y4</title><path d="M133.021 590.417 L1106.979 590.417" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:5"><title>Downtown y5</title><path d="M133.021 519.583 L1106.979 519.583" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:6"><title>Downtown y6</title><path d="M133.021 448.750 L1106.979 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:7"><title>Downtown y7</title><path d="M133.021 377.917 L1106.979 377.917" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:8"><title>Downtown y8</title><path d="M133.021 307.083 L1106.979 307.083" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-downtown:y:9"><title>Downtown y9</title><path d="M133.021 236.250 L1106.979 236.250" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-main"><title>Main Street</title><path d="M620.000 949.010 L620.000 160.990" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 949.010 L620.000 160.990" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-railroad"><title>Railroad Avenue</title><path d="M71.042 692.240 L1168.958 417.760" stroke="#14242B" stroke-width="8.854"/><path d="M71.042 692.240 L1168.958 417.760" stroke="#F2EFE5" stroke-width="6.021"/><path d="M71.042 692.240 L1168.958 417.760" stroke="#C74530" stroke-width="3.542"/></g>
+</g>
+<g id="public-spaces">
+<g id="space-general-purpose-circle" transform="translate(620.000 555.000)"><title>General Purpose Circle</title><circle r="28.333" fill="#14242B" stroke="#F2EFE5" stroke-width="2"/><circle r="22.100" fill="none" stroke="#C74530" stroke-width="3"/><circle r="4" fill="#C74530"/></g>
+<g id="space-orchard" transform="translate(310.104 377.917)"><title>Orchard Square</title><circle r="39.844" fill="#14242B" stroke="#F2EFE5" stroke-width="2"/><circle r="31.078" fill="none" stroke="#C74530" stroke-width="3"/><circle r="4" fill="#C74530"/></g>
+<g id="space-terrace" transform="translate(929.896 732.083)"><title>South Terrace</title><circle r="30.990" fill="#14242B" stroke="#F2EFE5" stroke-width="2"/><circle r="24.172" fill="none" stroke="#C74530" stroke-width="3"/><circle r="4" fill="#C74530"/></g>
+</g>
+</g>
+<g id="labels">
+<text x="620.00" y="606.33" text-anchor="middle" class="label">General Purpose Circle</text>
+<text transform="translate(620.00 287.07) rotate(-90.000)" y="-11" class="label" text-anchor="middle">Main Street</text>
+<text x="310.10" y="440.76" text-anchor="middle" class="label">Orchard Square</text>
+<text transform="translate(993.29 461.68) rotate(-14.036)" y="-11" class="label" text-anchor="middle">Railroad Avenue</text>
+<text transform="translate(251.67 191.98) rotate(0.000)" y="-11" class="label" text-anchor="middle">Regional Railway</text>
+<text x="929.90" y="786.07" text-anchor="middle" class="label">South Terrace</text>
+</g>
+<g id="establishments">
+<g id="business-general-purpose"><g transform="translate(496.04 585.99)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">1</text></g><g transform="translate(1253.00 166.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">1</text></g><text x="1284" y="166" font-size="19" font-weight="700">General Purpose Design</text><text x="1284" y="190" font-size="16" opacity=".78">Railroad Avenue</text></g>
+<g id="business-grocer"><g transform="translate(690.83 537.29)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">2</text></g><g transform="translate(1253.00 236.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">2</text></g><text x="1284" y="236" font-size="19" font-weight="700">Circle Market</text><text x="1284" y="260" font-size="16" opacity=".78">Railroad Avenue</text></g>
+<g id="business-grounds-crew"><g transform="translate(620.00 395.62)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">3</text></g><g transform="translate(1253.00 306.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">3</text></g><text x="1284" y="306" font-size="19" font-weight="700">Grounds Crew</text><text x="1284" y="330" font-size="16" opacity=".78">Main Street</text></g>
+<g id="business-live-noods"><g transform="translate(938.75 475.31)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">4</text></g><g transform="translate(1253.00 376.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">4</text></g><text x="1284" y="376" font-size="19" font-weight="700">Live Noods</text><text x="1284" y="400" font-size="16" opacity=".78">Railroad Avenue</text></g>
+<g id="business-mainline"><g transform="translate(318.96 630.26)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">5</text></g><g transform="translate(1253.00 446.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">5</text></g><text x="1284" y="446" font-size="19" font-weight="700">Mainline Coffee</text><text x="1284" y="470" font-size="16" opacity=".78">124 Railroad Avenue</text></g>
+<g id="business-runner-up"><g transform="translate(620.00 749.79)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">6</text></g><g transform="translate(1253.00 516.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">6</text></g><text x="1284" y="516" font-size="19" font-weight="700">Runner Up</text><text x="1284" y="540" font-size="16" opacity=".78">Main Street</text></g>
+</g>
+<g id="legend" transform="translate(1238 602)">
+<path d="M0 0H318 M0 241H318" stroke="#F2EFE5" opacity=".55"/>
+<text y="40" class="mono">MAP KEY</text>
+<rect y="67" width="34" height="19" fill="#D4D1C8"/><text x="56" y="83" font-size="18">Residential footprint</text>
+<rect y="110" width="34" height="19" fill="none" stroke="#F2EFE5"/><text x="56" y="126" font-size="18">Parcel</text>
+<path d="M0 163H34" stroke="#C74530" stroke-width="5"/><text x="56" y="169" font-size="18">Transit boulevard</text>
+<circle cx="17" cy="206" r="11" fill="none" stroke="#C74530" stroke-width="3"/><text x="56" y="212" font-size="18">Public plaza</text>
+<path d="M1 300v14h177.083v-14" fill="none" stroke="#F2EFE5" stroke-width="3"/>
+<text y="343" class="mono">0</text><text x="177.083" y="343" text-anchor="end" class="mono">200 m</text>
+<text x="286" y="284" text-anchor="middle" class="mono">N</text><path d="M286 296l-13 44 13-9 13 9Z"/>
+<text y="395" class="mono" opacity=".8">SEED   2026</text></g></svg>

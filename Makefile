@@ -19,6 +19,7 @@ bench:
 docs:
 	cargo doc --locked --no-deps
 examples: placeville
+	cargo run --locked -- -C examples/connected validate
 	cargo run --locked -- -C examples/minimal build
 	cargo run --locked -- -C examples/neighborhoods build
 placeville:

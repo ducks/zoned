@@ -1,0 +1,109 @@
+# General Purpose Design · Placeville · You Are Here.
+schema_version = 1
+walking_mm_s = 1450
+
+[city]
+id = "placeville"
+name = "Placeville"
+seed = 2026
+
+[boundary]
+min = [-650, -480]
+max = [650, 480]
+
+# Provisional infill. Offset the grid to keep the two original axes clear.
+[[districts]]
+id = "downtown"
+name = "Downtown"
+min = [-550, -360]
+max = [550, 360]
+columns = 11
+rows = 9
+
+[[streets]]
+id = "main"
+name = "Main Street"
+from = [0, -445]
+to = [0, 445]
+
+[[streets]]
+id = "railroad"
+name = "Railroad Avenue"
+from = [-620, -155]
+to = [620, 155]
+kind = "transit_boulevard"
+
+[[streets]]
+id = "regional"
+name = "Regional Railway"
+from = [-650, 410]
+to = [650, 410]
+kind = "railway"
+level = 1
+
+[[plazas]]
+id = "general-purpose-circle"
+name = "General Purpose Circle"
+center = [0, 0]
+radius = 32
+
+[[plazas]]
+id = "orchard"
+name = "Orchard Square"
+center = [-350, 200]
+radius = 45
+
+[[plazas]]
+id = "terrace"
+name = "South Terrace"
+center = [350, -200]
+radius = 35
+
+# Entrance positions are provisional. Only Mainline's address is established.
+[[businesses]]
+id = "mainline"
+name = "Mainline Coffee"
+address = "124 Railroad Avenue"
+street = "railroad"
+at = [-340, -85]
+services = ["coffee"]
+
+[[businesses]]
+id = "live-noods"
+name = "Live Noods"
+street = "railroad"
+at = [360, 90]
+services = ["dining"]
+
+[[businesses]]
+id = "grounds-crew"
+name = "Grounds Crew"
+street = "main"
+at = [0, 180]
+
+[[businesses]]
+id = "runner-up"
+name = "Runner Up"
+street = "main"
+at = [0, -220]
+
+[[businesses]]
+id = "general-purpose"
+name = "General Purpose Design"
+street = "railroad"
+at = [-140, -35]
+
+# Provisional provider for the accessibility experiment.
+[[businesses]]
+id = "grocer"
+name = "Circle Market"
+street = "railroad"
+at = [80, 20]
+services = ["grocery"]
+
+[[policies]]
+id = "grocery-access"
+version = 1
+kind = "maximum_walk_time"
+destination = "grocery"
+minutes = 10

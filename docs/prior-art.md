@@ -4,7 +4,7 @@
 
 CityEngine CGA applies shape rules hierarchically. Borrow named rules and parentage, defer an interpreter. The open source MapGenerator uses tensor fields for roads, while Procedural Cities uses priority-driven road growth. Both suggest separating street proposals from land subdivision. Start with grids whose frontage can be proved. Vanegas et al. examine recursive subdivision and example-based parcels. Adopt explicit access to the street before attempting irregular lots.
 
-- https://doc.arcgis.com/en/cityengine/
+- https://doc.arcgis.com/en/cityengine/latest/get-started/get-started-rule-based-modeling.htm
 - https://github.com/ProbableTrain/MapGenerator
 - https://github.com/lanmower/Procedural-Cities
 - https://www.cs.purdue.edu/cgvlab/papers/aliaga/eg2012.pdf

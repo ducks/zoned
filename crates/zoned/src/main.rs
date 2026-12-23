@@ -29,6 +29,12 @@ enum Command {
         id: String,
     },
     Build,
+    Render {
+        #[arg(long,default_value="svg",value_parser=["svg"])]
+        format: String,
+        #[arg(long,default_value="dark",value_parser=["dark","light"])]
+        theme: String,
+    },
     Validate,
     Version,
     Init {
@@ -57,11 +63,30 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         _ => (),
     }
     let file = root.join("Zoned.toml");
-    let input = parse(&fs::read_to_string(&file).map_err(|e| format!("{} {e}", file.display()))?)?;
+    let input = parse(&fs::read_to_string(&file).map_err(|e| format!("{} {e}", file.display()))?)
+        .map_err(|e| format!("{}\n{e}", file.display()))?;
     if matches!(cli.command, Command::Check) {
         return Ok("configuration valid".into());
     }
     let c = compile(input)?;
+    if let Command::Render { theme, .. } = &cli.command {
+        use zoned::render::{Theme, sheet};
+        let file = root.join(".zoned/build");
+        fs::create_dir_all(&file)?;
+        let name = format!("map-{theme}.svg");
+        fs::write(
+            file.join(&name),
+            sheet(
+                &c,
+                if theme == "light" {
+                    Theme::Light
+                } else {
+                    Theme::Dark
+                },
+            ),
+        )?;
+        return Ok(format!(".zoned/build/{name}"));
+    }
     if let Command::Inspect { kind, id } = &cli.command {
         let e = c
             .entities

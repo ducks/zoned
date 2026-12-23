@@ -1,0 +1,2 @@
+# 003 · Bound the geometry kernel (accepted)
+Use whole-meter source values and millimeter model values. Integer predicates avoid tolerance-dependent connectivity. Reject fractional-mm junctions and overlaps. Keep graph levels explicit. Use conservative reservations and leave affected lots vacant. This sacrifices developable area for an inspectable guarantee. Revisit precision and polygon operations before GIS import.

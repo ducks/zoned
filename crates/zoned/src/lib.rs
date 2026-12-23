@@ -54,18 +54,26 @@ pub struct City {
     pub boundary: Rect,
     pub entities: BTreeMap<Id, Entity>,
 }
-pub fn compile(input: Config) -> Result<City> {
+/// Generate lots, footprints and street centerlines without routing.
+pub fn generate(config: &Config) -> BTreeMap<Id, Entity> {
+    let input = &config.0;
     let mut entities = BTreeMap::new();
-    for s in input.streets {
+    for s in input.streets.iter().cloned() {
         entities.insert(s.id.clone(), Entity::Street(s));
     }
-    for p in input.plazas {
+    for p in input.plazas.iter().cloned() {
         entities.insert(p.id.clone(), Entity::Plaza(p));
     }
-    generation::generate(input.districts, input.city.seed, &mut entities);
-    for b in input.businesses {
+    generation::generate(input.districts.clone(), input.city.seed, &mut entities);
+    for b in input.businesses.iter().cloned() {
         entities.insert(b.id.clone(), Entity::Business(b));
     }
+    entities
+}
+pub fn compile(config: Config) -> Result<City> {
+    let entities = generate(&config);
+    generation::validate_footprints(&entities)?;
+    let input = config.0;
     let edges = network::construct(&entities)?;
     Ok(City {
         edges,
@@ -85,23 +93,24 @@ pub fn json(value: &impl Serialize) -> String {
     s
 }
 pub fn snapshot(city: &City) -> String {
+    with_reports(city, &policy::evaluate(city))
+}
+fn with_reports(city: &City, reports: &[policy::Report]) -> String {
     #[derive(Serialize)]
     struct Snapshot<'a> {
         #[serde(flatten)]
         city: &'a City,
-        reports: Vec<policy::Report>,
+        reports: &'a [policy::Report],
     }
-    json(&Snapshot {
-        city,
-        reports: policy::evaluate(city),
-    })
+    json(&Snapshot { city, reports })
 }
 pub fn artifacts(city: &City) -> BTreeMap<&'static str, String> {
+    let reports = policy::evaluate(city);
     let mut files = BTreeMap::from([
-        ("city.json", snapshot(city)),
+        ("city.json", with_reports(city, &reports)),
         ("map.svg", render::svg(city)),
     ]);
-    files.insert("report.json", json(&policy::evaluate(city)));
+    files.insert("report.json", json(&reports));
     let hashes: BTreeMap<_, _> = files
         .iter()
         .map(|(k, v)| (*k, blake3::hash(v.as_bytes()).to_string()))

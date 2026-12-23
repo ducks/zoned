@@ -111,7 +111,21 @@ pub(crate) fn generate(districts: Vec<District>, seed: u64, out: &mut BTreeMap<I
                             let id = Id(format!("{parcel}:home"));
                             let bytes = blake3::hash(format!("grid-v1/{seed}/{id}").as_bytes());
                             let setback = 1500 + 10 * i64::from(bytes.as_bytes()[0]);
-                            let bounds = lot.inset(setback);
+                            let mut bounds = lot.inset(setback);
+                            // Extra side yards and rear gardens scale with available space.
+                            let side = (bounds.max.0 - bounds.min.0)
+                                * i64::from(bytes.as_bytes()[1])
+                                / 1600;
+                            bounds.min.0 += side;
+                            bounds.max.0 -= side;
+                            let rear = (bounds.max.1 - bounds.min.1)
+                                * i64::from(bytes.as_bytes()[2])
+                                / 800;
+                            if b == 0 {
+                                bounds.max.1 -= rear
+                            } else {
+                                bounds.min.1 += rear
+                            }
                             let mid = (w[0] + w[1]) / 2;
                             let door = Point(mid, if b == 0 { bounds.min.1 } else { bounds.max.1 });
                             out.insert(
@@ -129,5 +143,59 @@ pub(crate) fn generate(districts: Vec<District>, seed: u64, out: &mut BTreeMap<I
             }
         }
         out.insert(d.id.clone(), Entity::District(d));
+    }
+}
+
+/// Check footprint containment independently of construction, including for
+/// clients editing the generated collection before network construction.
+pub fn validate_footprints(entities: &BTreeMap<Id, Entity>) -> Result<()> {
+    for (id, e) in entities {
+        if let Entity::Building { parcel, bounds, .. } = e {
+            let Some(Entity::Parcel {
+                bounds: lot,
+                reserved_by: None,
+                ..
+            }) = entities.get(parcel)
+            else {
+                return Err(Error::Invalid(format!(
+                    "{id} needs an unreserved parcel, got {parcel}"
+                )));
+            };
+            if bounds.min.0 >= bounds.max.0
+                || bounds.min.1 >= bounds.max.1
+                || !lot.contains(bounds.min)
+                || !lot.contains(bounds.max)
+            {
+                return Err(Error::Invalid(format!(
+                    "{id} footprint must have positive area inside {parcel}"
+                )));
+            }
+        }
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn outside_parcel() {
+        let mut entities = crate::generate(
+            &parse(include_str!("../../../examples/connected/Zoned.toml")).unwrap(),
+        );
+        let home = entities
+            .values_mut()
+            .find_map(|e| match e {
+                Entity::Building { bounds, .. } => Some(bounds),
+                _ => None,
+            })
+            .unwrap();
+        home.min.0 -= 100_000;
+        assert!(
+            validate_footprints(&entities)
+                .unwrap_err()
+                .to_string()
+                .contains("inside")
+        );
     }
 }

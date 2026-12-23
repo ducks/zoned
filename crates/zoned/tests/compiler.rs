@@ -69,3 +69,19 @@ proptest::proptest! {
  assert_eq!(prior.len(),24*rows);
  }
 }
+#[test]
+fn extreme_and_invalid_input() {
+    for bad in [
+        MIN.replace("0, 180", "0, -9223372036854775808"),
+        MIN.replace("radius = 18", "radius = 0"),
+        MIN.replace("seed = 42", "seed = 42\nwalking_mm_s = 0"),
+        GRID.replace("[40,-120]", "[-50,-120]"),
+        GRID.replace("rows = 3", "rows = 0"),
+    ] {
+        assert!(parse(&bad).is_err());
+    }
+    let error = parse(&MIN.replace("seed", "sed")).unwrap_err().to_string();
+    assert!(error.contains("line 5"), "{error}");
+    let s = render::svg(&city(&MIN.replace("Ford", "A & B <C>")));
+    assert!(s.contains("A &amp; B &lt;C&gt;"));
+}

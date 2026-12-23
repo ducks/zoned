@@ -80,3 +80,19 @@ fn boundary_is_inclusive() {
     c.walking_mm_s = 999;
     assert!(affected(&c));
 }
+#[test]
+fn warning_and_multiple_providers() {
+    let s = TWO.replace("minutes = 10", "minutes = 10\nseverity = \"warning\"");
+    assert!(!report(&s).blocks());
+    let more = format!(
+        "{s}\n[[businesses]]\nid='second'\nname='West side'\nstreet='pier'\nat=[40,0]\nservices=['grocery']"
+    );
+    let old = report(&s);
+    let new = report(&more);
+    assert!(
+        old.distances_mm
+            .iter()
+            .any(|(id, d)| new.distances_mm[id] < *d)
+    );
+    assert_eq!(old.unreachable, new.unreachable);
+}

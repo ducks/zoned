@@ -86,7 +86,7 @@ pub struct Plaza {
 
 #[derive(Debug, Deserialize, Clone)]
 #[serde(deny_unknown_fields)]
-pub struct Config {
+pub(crate) struct Input {
     schema_version: u32,
     #[serde(default = "speed")]
     pub(crate) walking_mm_s: i64,
@@ -103,6 +103,12 @@ pub struct Config {
     #[serde(default)]
     pub(crate) plazas: Vec<Plaza>,
 }
+fn printable(s: &str) -> bool {
+    !s.trim().is_empty()
+        && !s
+            .chars()
+            .any(|c| c.is_control() || matches!(c, '\u{fffe}' | '\u{ffff}'))
+}
 fn valid(id: &Id) -> bool {
     !id.0.is_empty()
         && id
@@ -110,15 +116,18 @@ fn valid(id: &Id) -> bool {
             .bytes()
             .all(|c| c.is_ascii_lowercase() || c.is_ascii_digit() || c == b'-')
 }
+/// Validated, normalized input. Construct only through parse.
+#[derive(Debug, Clone)]
+pub struct Config(pub(crate) Input);
 pub fn parse(source: &str) -> Result<Config> {
-    let mut c: Config = toml::from_str(source)?;
+    let mut c: Input = toml::from_str(source)?;
     if c.schema_version != 1 {
         return Err(Error::Invalid("expected schema_version = 1".into()));
     }
     c.boundary.normalize()?;
     let mut ids = BTreeSet::new();
     let mut register = |id: &Id, name: &str| -> Result<()> {
-        if !valid(id) || name.trim().is_empty() || name.chars().any(char::is_control) {
+        if !valid(id) || !printable(name) {
             return Err(Error::Invalid(format!(
                 "invalid id or name for {id}, use [a-z0-9-]+ and printable names"
             )));
@@ -208,6 +217,12 @@ pub fn parse(source: &str) -> Result<Config> {
     c.businesses.sort_by_key(|b| b.id.clone());
     for b in &mut c.businesses {
         register(&b.id, &b.name)?;
+        if b.address.as_deref().is_some_and(|s| !printable(s)) {
+            return Err(Error::Invalid(format!(
+                "{} requires a printable address",
+                b.id
+            )));
+        }
         b.at.normalize()?;
         b.services.sort();
         if b.services.iter().any(|i| !valid(i)) || b.services.windows(2).any(|p| p[0] == p[1]) {
@@ -243,7 +258,7 @@ pub fn parse(source: &str) -> Result<Config> {
             .filter(|s| s.kind != Kind::Railway)
             .collect::<Vec<_>>(),
     )?;
-    Ok(c)
+    Ok(Config(c))
 }
 
 #[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
