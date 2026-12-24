@@ -5,8 +5,9 @@ pub mod network;
 pub mod planning;
 pub mod policy;
 pub mod render;
+pub mod simulation;
 pub use config::*;
-use serde::Serialize;
+use serde::{Deserialize, Serialize};
 use std::collections::BTreeMap;
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 pub const ALGORITHM: u32 = 1;
@@ -20,7 +21,7 @@ pub enum Error {
 }
 pub type Result<T> = std::result::Result<T, Error>;
 
-#[derive(Serialize, Debug, Clone, PartialEq)]
+#[derive(Serialize, Deserialize, Debug, Clone, PartialEq)]
 #[serde(tag = "type", rename_all = "snake_case")]
 pub enum Entity {
     Street(Street),
@@ -36,6 +37,8 @@ pub enum Entity {
         reserved_by: Option<Id>,
     },
     Building {
+        #[serde(default, skip_serializing_if = "Option::is_none")]
+        profile: Option<simulation::Profile>,
         parcel: Id,
         bounds: Rect,
         door: Point,
@@ -43,13 +46,13 @@ pub enum Entity {
     },
     Plaza(Plaza),
 }
-#[derive(Serialize, Debug)]
+#[derive(Serialize, Deserialize, Debug, Clone)]
 pub struct City {
     pub walking_mm_s: i64,
     pub policies: Vec<Policy>,
     pub edges: Vec<network::Edge>,
     pub algorithm: u32,
-    pub coordinates: &'static str,
+    pub coordinates: String,
     pub city: Municipality,
     pub boundary: Rect,
     pub entities: BTreeMap<Id, Entity>,
@@ -80,7 +83,7 @@ pub fn compile(config: Config) -> Result<City> {
         walking_mm_s: input.walking_mm_s,
         policies: input.policies,
         algorithm: ALGORITHM,
-        coordinates: "local-east-north-mm",
+        coordinates: "local-east-north-mm".into(),
         city: input.city,
         boundary: input.boundary,
         entities,

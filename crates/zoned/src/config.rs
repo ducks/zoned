@@ -72,7 +72,7 @@ pub struct Street {
     pub kind: Kind,
     #[serde(default)]
     pub level: i16,
-    #[serde(skip_deserializing)]
+    #[serde(default)]
     pub generated_by: Option<Id>,
 }
 #[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
@@ -84,10 +84,12 @@ pub struct Plaza {
     pub radius: i64,
 }
 
-#[derive(Debug, Deserialize, Clone)]
+#[derive(Debug, Deserialize, Serialize, Clone)]
 #[serde(deny_unknown_fields)]
 pub(crate) struct Input {
-    schema_version: u32,
+    pub(crate) schema_version: u32,
+    #[serde(skip_serializing)]
+    pub(crate) simulation: Option<crate::simulation::Settings>,
     #[serde(default = "speed")]
     pub(crate) walking_mm_s: i64,
     #[serde(default)]
@@ -103,13 +105,13 @@ pub(crate) struct Input {
     #[serde(default)]
     pub(crate) plazas: Vec<Plaza>,
 }
-fn printable(s: &str) -> bool {
+pub(crate) fn printable(s: &str) -> bool {
     !s.trim().is_empty()
         && !s
             .chars()
             .any(|c| c.is_control() || matches!(c, '\u{fffe}' | '\u{ffff}'))
 }
-fn valid(id: &Id) -> bool {
+pub(crate) fn valid(id: &Id) -> bool {
     !id.0.is_empty()
         && id
             .0
@@ -120,7 +122,12 @@ fn valid(id: &Id) -> bool {
 #[derive(Debug, Clone)]
 pub struct Config(pub(crate) Input);
 pub fn parse(source: &str) -> Result<Config> {
-    let mut c: Input = toml::from_str(source)?;
+    validate(toml::from_str(source)?)
+}
+pub(crate) fn validate(mut c: Input) -> Result<Config> {
+    if let Some(sim) = &c.simulation {
+        sim.validate()?;
+    }
     if c.schema_version != 1 {
         return Err(Error::Invalid("expected schema_version = 1".into()));
     }
@@ -141,6 +148,9 @@ pub fn parse(source: &str) -> Result<Config> {
     c.streets.sort_by_key(|s| s.id.clone());
     for s in &mut c.streets {
         register(&s.id, &s.name)?;
+        if s.generated_by.is_some() {
+            return Err(Error::Invalid("generated_by is reserved".into()));
+        }
         s.from.normalize()?;
         s.to.normalize()?;
         if s.from == s.to {
@@ -223,6 +233,11 @@ pub fn parse(source: &str) -> Result<Config> {
                 b.id
             )));
         }
+        if b.building.is_some() {
+            return Err(Error::Invalid(
+                "use business.open for building occupancy".into(),
+            ));
+        }
         b.at.normalize()?;
         b.services.sort();
         if b.services.iter().any(|i| !valid(i)) || b.services.windows(2).any(|p| p[0] == p[1]) {
@@ -264,6 +279,8 @@ pub fn parse(source: &str) -> Result<Config> {
 #[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
 #[serde(deny_unknown_fields)]
 pub struct District {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub zoning: Option<crate::simulation::Zone>,
     pub id: Id,
     pub name: String,
     pub min: Point,
@@ -283,6 +300,8 @@ impl District {
 #[derive(Debug, Serialize, Deserialize, Clone, PartialEq)]
 #[serde(deny_unknown_fields)]
 pub struct Business {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub building: Option<Id>,
     pub id: Id,
     pub name: String,
     pub street: Id,

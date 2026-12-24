@@ -57,6 +57,12 @@ fn marker(x: f64, y: f64, n: usize) -> String {
     )
 }
 pub fn sheet(c: &City, theme: Theme) -> String {
+    draw(c, theme, None)
+}
+pub fn historical(c: &City, theme: Theme, year: simulation::Year) -> String {
+    draw(c, theme, Some(year))
+}
+fn draw(c: &City, theme: Theme, year: Option<simulation::Year>) -> String {
     let (paper, ink, field, roof, path) = match theme {
         Theme::Dark => (NIGHT, PAPER, SLATE, STONE, NIGHT),
         Theme::Light => (PAPER, NIGHT, STONE, SLATE, PAPER),
@@ -76,15 +82,17 @@ pub fn sheet(c: &City, theme: Theme) -> String {
         })
         .collect();
     let height = 1040.max(590 + businesses.len() * 70);
+    let date = year.map_or(String::new(), |y| format!(" · {y}"));
+    let survey = year.map_or("01".into(), |y| y.to_string());
     let mut out = format!(
         r#"<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 {height}" width="1600" height="{height}" fill="{ink}" font-family="Inter, DejaVu Sans, sans-serif">
-<title>{name} · Municipal survey</title>
+<title>{name} · Municipal survey{date}</title>
 <style>.mono{{font-family:DejaVu Sans Mono,monospace;font-size:16px;letter-spacing:1.5px}}.label{{font-size:16px;font-weight:700;paint-order:stroke;stroke:{paper};stroke-width:5;stroke-linejoin:round}}</style>
 <defs><clipPath id="extent"><rect {frame}/></clipPath></defs>
 <rect width="1600" height="{height}" fill="{paper}"/>
 <g id="heading">
 <text x="43" y="86" font-size="68" font-weight="700" letter-spacing="-3">{name}</text>
-<text x="1194" y="62" text-anchor="end" class="mono">MUNICIPAL SURVEY   /   01</text>
+<text x="1194" y="62" text-anchor="end" class="mono">MUNICIPAL SURVEY   /   {survey}</text>
 <text x="1194" y="88" opacity=".75" text-anchor="end" class="mono">LOCAL GRID   ·   METERS</text>
 <path d="M1238 49H1556" stroke="{RED}" stroke-width="6"/>
 <text x="1238" y="89" class="mono">ZONED   /   FIELD INDEX</text></g>
@@ -92,6 +100,7 @@ pub fn sheet(c: &City, theme: Theme) -> String {
 "#
     );
     for layer in [
+        "districts",
         "blocks",
         "parcels",
         "buildings",
@@ -99,9 +108,40 @@ pub fn sheet(c: &City, theme: Theme) -> String {
         "streets",
         "public-spaces",
     ] {
+        if layer == "districts" && year.is_none() {
+            continue;
+        }
         writeln!(out, r#"<g id="{layer}">"#).unwrap();
         for (id, e) in &c.entities {
             let result = match (layer, e) {
+                ("districts", Entity::District(d)) => {
+                    let color = match d.zoning {
+                        Some(simulation::Zone::Industrial) => RED,
+                        Some(simulation::Zone::Commercial) => "#DAA856",
+                        Some(simulation::Zone::MixedUse) => "#49A69A",
+                        _ => field,
+                    };
+                    writeln!(
+                        out,
+                        r#"<rect id="district-{id}" {} fill="{color}" opacity=".38"><title>{} · {:?}</title></rect>"#,
+                        v.rect(d.area()),
+                        escape(&d.name),
+                        d.zoning
+                    )
+                }
+                (
+                    "buildings",
+                    Entity::Building {
+                        bounds,
+                        profile: Some(p),
+                        ..
+                    },
+                ) if p.usage != simulation::Use::Residential => writeln!(
+                    out,
+                    r#"<rect id="home-{id}" {} fill="{RED}"><title>{}</title></rect>"#,
+                    v.rect(*bounds),
+                    escape(&p.name)
+                ),
                 ("blocks", Entity::Block { bounds, .. }) => writeln!(
                     out,
                     r#"<rect id="block-{id}" {} fill="{paper}" opacity=".32"/>"#,

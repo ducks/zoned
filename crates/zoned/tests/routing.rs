@@ -69,6 +69,7 @@ fn boundary_is_inclusive() {
     c.entities.insert(
         Id("test".into()),
         Entity::Building {
+            profile: None,
             parcel: Id("synthetic".into()),
             bounds: c.boundary,
             door: Point(node.0, 60000),

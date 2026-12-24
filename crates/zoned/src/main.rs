@@ -1,6 +1,9 @@
+mod temporal;
 use clap::{Parser, Subcommand};
 use std::{fs, path::PathBuf, process::ExitCode};
+use temporal::Range;
 use zoned::planning;
+use zoned::simulation::Year;
 use zoned::{VERSION, artifacts, compile, json, parse};
 #[derive(Parser)]
 #[command(
@@ -20,6 +23,49 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Command {
+    /// Advance annual history through an inclusive year or the configured end
+    Simulate {
+        #[arg(long, conflicts_with = "years")]
+        until: Option<Year>,
+        /// Number of additional years, counting the first year on a new run
+        #[arg(long)]
+        years: Option<u16>,
+        /// Evaluate the entire request without writing any files
+        #[arg(long)]
+        dry_run: bool,
+        /// Replace committed history only after a successful fresh simulation
+        #[arg(long)]
+        rebuild: bool,
+    },
+    /// List committed events in execution order, with inclusive year filters
+    Timeline {
+        #[arg(long)]
+        from: Option<Year>,
+        #[arg(long)]
+        to: Option<Year>,
+        #[arg(long = "type")]
+        kind: Option<String>,
+        #[arg(long)]
+        entity: Option<String>,
+    },
+    /// Inspect direct and related events through the end of a year
+    History {
+        entity: String,
+        #[arg(long)]
+        year: Option<Year>,
+    },
+    /// Replay all committed events from genesis and check the state fingerprint
+    Replay {
+        #[arg(long)]
+        verify: bool,
+    },
+    /// Measure the committed city at year end or sample an inclusive range
+    Analyze {
+        #[command(flatten)]
+        range: Range,
+        #[arg(long, conflicts_with = "json")]
+        csv: bool,
+    },
     /// Validate Zoned.toml without generating a settlement
     Check,
     /// Compare against accepted state and issue a review token
@@ -31,13 +77,34 @@ enum Command {
         plan: String,
     },
     /// Compare two compiled city.json files
-    Diff { before: PathBuf, after: PathBuf },
+    Diff {
+        #[arg(required_unless_present = "from", conflicts_with = "from")]
+        before: Option<PathBuf>,
+        #[arg(required_unless_present = "from", conflicts_with = "from")]
+        after: Option<PathBuf>,
+        #[arg(long, requires = "to")]
+        from: Option<Year>,
+        #[arg(long, requires = "from")]
+        to: Option<Year>,
+    },
     /// Show a compiled entity by kind and ID, including its parent links
-    Inspect { kind: String, id: String },
+    Inspect {
+        #[arg(requires = "id", required_unless_present = "year")]
+        kind: Option<String>,
+        #[arg(requires = "kind")]
+        id: Option<String>,
+        #[arg(long)]
+        year: Option<Year>,
+    },
     /// Write disposable artifacts to .zoned/build without accepting state
     Build,
     /// Write a themed survey sheet to .zoned/build/map-THEME.svg
     Render {
+        #[command(flatten)]
+        range: Range,
+        /// Write historical sheets here, relative to the project
+        #[arg(long)]
+        output_dir: Option<PathBuf>,
         #[arg(long,default_value="svg",value_parser=["svg"])]
         format: String,
         #[arg(long,default_value="dark",value_parser=["dark","light"])]
@@ -53,7 +120,11 @@ enum Command {
 fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Error>> {
     let root = &cli.project;
     match &cli.command {
-        Command::Diff { before, after } => {
+        Command::Diff {
+            before: Some(before),
+            after: Some(after),
+            ..
+        } => {
             return Ok(json(&planning::diff(
                 Some(&fs::read_to_string(root.join(before))?),
                 &fs::read_to_string(root.join(after))?,
@@ -75,6 +146,7 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
     let input = parse(&fs::read_to_string(&file).map_err(|e| format!("{} {e}", file.display()))?)
         .map_err(|e| format!("{}\n{e}", file.display()))?;
     if matches!(cli.command, Command::Check) {
+        zoned::simulation::load_schedule(root, &input)?;
         return Ok("configuration valid".into());
     }
     let c = compile(input)?;
@@ -96,7 +168,12 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         )?;
         return Ok(format!(".zoned/build/{name}"));
     }
-    if let Command::Inspect { kind, id } = &cli.command {
+    if let Command::Inspect {
+        kind: Some(kind),
+        id: Some(id),
+        ..
+    } = &cli.command
+    {
         let e = c
             .entities
             .get(&zoned::Id(id.clone()))
@@ -161,17 +238,20 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
 fn main() -> ExitCode {
     let cli = Cli::parse();
     let mut code = ExitCode::SUCCESS;
-    match run(&cli, &mut code) {
+    let temporal = temporal::dispatch(&cli);
+    let raw = temporal.is_some();
+    match temporal.unwrap_or_else(|| run(&cli, &mut code)) {
         Ok(msg) => {
             if cli.json
-                && matches!(
-                    cli.command,
-                    Command::Validate
-                        | Command::Apply { .. }
-                        | Command::Plan
-                        | Command::Diff { .. }
-                        | Command::Inspect { .. }
-                )
+                && (raw
+                    || matches!(
+                        cli.command,
+                        Command::Validate
+                            | Command::Apply { .. }
+                            | Command::Plan
+                            | Command::Diff { .. }
+                            | Command::Inspect { .. }
+                    ))
             {
                 print!("{msg}")
             } else if cli.json {

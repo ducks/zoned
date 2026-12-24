@@ -111,7 +111,11 @@ pub fn diff(before: Option<&str>, after: &str) -> Result<Changes> {
                 out.geometry.push(id.clone())
             }
         }
-        if x["type"] != y["type"] || x["reserved_by"] != y["reserved_by"] || x["kind"] != y["kind"]
+        if x["type"] != y["type"]
+            || x["reserved_by"] != y["reserved_by"]
+            || x["kind"] != y["kind"]
+            || x["zoning"] != y["zoning"]
+            || x["profile"]["use"] != y["profile"]["use"]
         {
             out.land_use.push(id.clone())
         }

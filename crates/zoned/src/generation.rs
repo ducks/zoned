@@ -7,7 +7,7 @@ impl Rect {
             && self.min.1 <= b.max.1
             && self.max.1 >= b.min.1
     }
-    fn inset(self, d: i64) -> Self {
+    pub(crate) fn inset(self, d: i64) -> Self {
         Self {
             min: Point(self.min.0 + d, self.min.1 + d),
             max: Point(self.max.0 - d, self.max.1 - d),
@@ -32,7 +32,7 @@ impl Rect {
         .map(|Point(a, h)| (u - x) * (h - y) - (v - y) * (a - x));
         sides.iter().any(|&d| d <= 0) && sides.iter().any(|&d| d >= 0)
     }
-    fn hits(self, p: &Plaza) -> bool {
+    pub(crate) fn hits(self, p: &Plaza) -> bool {
         let Point(x, y) = p.center;
         (x - x.clamp(self.min.0, self.max.0)).pow(2) + (y - y.clamp(self.min.1, self.max.1)).pow(2)
             <= p.radius.pow(2)
@@ -131,6 +131,7 @@ pub(crate) fn generate(districts: Vec<District>, seed: u64, out: &mut BTreeMap<I
                             out.insert(
                                 id,
                                 Entity::Building {
+                                    profile: None,
                                     parcel,
                                     bounds,
                                     door,

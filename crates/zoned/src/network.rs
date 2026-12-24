@@ -5,9 +5,9 @@ use std::{
     collections::{BTreeSet, BinaryHeap},
 };
 
-#[derive(Debug, Clone, Copy, Serialize, PartialEq, Eq, PartialOrd, Ord)]
+#[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq, PartialOrd, Ord)]
 pub struct Node(pub Point, pub i16);
-#[derive(Debug, Serialize)]
+#[derive(Debug, Serialize, Deserialize, Clone)]
 pub struct Edge {
     pub street: Id,
     pub from: Node,

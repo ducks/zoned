@@ -51,7 +51,16 @@ fn walk(c: &City, p: &Policy) -> Report {
     let mut distances_mm = BTreeMap::new();
     let mut affected = vec![];
     for (id, e) in &c.entities {
-        if let Entity::Building { door, frontage, .. } = e {
+        if let Entity::Building {
+            door,
+            frontage,
+            profile,
+            ..
+        } = e
+            && profile
+                .as_ref()
+                .is_none_or(|p| p.usage == simulation::Use::Residential)
+        {
             let d = best
                 .get(&Node(*frontage, 0))
                 .map(|n| n + (door.1 - frontage.1).abs());
