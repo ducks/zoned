@@ -8,16 +8,24 @@ Work in order. Each checkpoint requires a build, observable example or test, and
 - [x] M4 Compare semantic IDs and safely accept a reviewed local proposal.
 - [x] M5 Inspect Placeville in two themes, measure stages and reproduce the walkthrough.
 
+## Temporal milestone 1 · complete
+
+- [x] Persist genesis and ordered typed event outcomes. Verify drift, atomic recovery, resume and snapshot-independent replay.
+- [x] Inspect lifecycles, compare dates, measure historical walking access and render consistent map series.
+- [x] Exercise 1890–2026 Placeville, publish local atlas generation targets and measure stages.
+
+The baseline passed 16 tests with no pre-existing failures. See docs/placeville-history.md for the reproducibility record and docs/performance.md for workloads.
+
 ## Next investigations
 
 - [ ] Test artifact hashes across OS and CPU targets. Add schema migration fixtures before v2.
-- [ ] Add explicit building uses, service entrances, polygonal blocks, recursive subdivision and protected green corridors.
+- [ ] Add parcel-specific zoning, polygonal blocks, recursive subdivision and protected green corridors.
 - [ ] Evaluate terrain-aware generation, waterways and floodplains, procedural street growth, Voronoi and organic settlement patterns.
 - [ ] Model railway and tram routing, timed transit schedules and GTFS integration.
 - [ ] Import OpenStreetMap with real projections, then export GeoPackage, RFC 7946 GeoJSON and CityJSON.
 - [ ] Prototype interactive web maps, WebAssembly and 3D rendering.
 - [ ] Evaluate configuration composition, Nix-based configuration, constraint solving and optimization.
-- [ ] Research agent-based populations, economic models, infrastructure capacity, temporal city evolution and interconnected municipalities.
+- [ ] Research agent-based populations, economic models, infrastructure capacity and interconnected municipalities.
 - [ ] Explore public development proposals, Git-based municipal governance, public participation and collaborative worldbuilding.
 
 ## Verification record

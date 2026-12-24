@@ -10,3 +10,7 @@ See examples/minimal/Zoned.toml. Unknown keys fail. Use globally unique ASCII ID
 - Optional top-level walking_mm_s is a speed in millimeters per second (1–10000, default 1300). Put it before any table.
 - Each businesses entry requires id, name, street (authored walkable street ID) and at (entrance point on that segment). Optional address is a display string. services is an optional array of distinct IDs. The same service can occur at several businesses.
 - Each policies entry requires id, version = 1, kind = "maximum_walk_time", destination (service ID) and minutes (1–65535). severity defaults to "error" and also accepts "warning". A service without providers is meaningful.
+
+Optional district zoning accepts residential, commercial, industrial or mixed-use. A static grid still generates its initial homes. Subsequent development follows docs/events.md. Static business tables use a named street. Building occupancy uses business.open in a schedule.
+
+See docs/simulation.md for the optional simulation table, time ranges and relative file resolution. All dates must be explicit. No simulation table means the project has no historical clock.

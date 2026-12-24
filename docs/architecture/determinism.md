@@ -18,3 +18,11 @@ Floating point is limited to presentation, including coverage after integer trun
 Pretty serde_json under Cargo.lock, two-space indentation, field order defined by serializers, BTreeMap key order and one trailing LF. Arrays follow normalized or traversal order. This is a project encoding, not a general JSON canonicalization standard. Changes to generation, tie handling or numeric rules require an algorithm bump and fixture review. Compiler version goes into the manifest.
 
 Tests in compiler.rs, placeville.rs and cli.rs cover seed effects, locality, ordering, repeated generation, independent paths, snapshots and semantic idempotence. Verified on x86_64 Linux. Other operating systems and architectures remain unverified.
+
+## Annual history schema 1
+
+The temporal compatibility boundary is the pair of history schema and spatial algorithm. Bump the history schema before changing event semantics or canonical encoding incompatibly. The persisted normalized initial input hash excludes the simulation table. The manifest checks effective seed and start separately. A schedule fingerprint includes source-relative path, event ID, year, priority, notes and typed action after sorting service names. No absolute paths or clock readings enter this encoding.
+
+The state fingerprint is BLAKE3 of compact serde_json for (history schema, year, City). A milestone alone does not change the physical city. Time still changes its fingerprint. The log prefix starts with the genesis object hash and chains BLAKE3 of (previous hexadecimal hash, applied record). Snapshot frequency affects neither fingerprint nor event order. Snapshot identity includes the prefix, sequence, schema, year and genesis.
+
+Generated housing in district events uses grid-v1 with the effective simulation seed. Event order never consumes a shared random stream. There is no other random decision in this catalog. For future independent systems derive a separate BLAKE3 digest per draw from compact JSON of ("simulation-draw-v1", seed, year, system ID, entity ID, event ID, purpose, counter). Record the resolved outcome. A new algorithm requires new versioning and reproducibility tests. Replay must never draw again.

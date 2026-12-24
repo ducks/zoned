@@ -1,0 +1,895 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" fill="#F2EFE5" font-family="Inter, DejaVu Sans, sans-serif">
+<title>Placeville · Municipal survey · 2026</title>
+<style>.mono{font-family:DejaVu Sans Mono,monospace;font-size:16px;letter-spacing:1.5px}.label{font-size:16px;font-weight:700;paint-order:stroke;stroke:#14242B;stroke-width:5;stroke-linejoin:round}</style>
+<defs><clipPath id="extent"><rect x="44.479" y="130.000" width="1151.042" height="850.000"/></clipPath></defs>
+<rect width="1600" height="1040" fill="#14242B"/>
+<g id="heading">
+<text x="43" y="86" font-size="68" font-weight="700" letter-spacing="-3">Placeville</text>
+<text x="1194" y="62" text-anchor="end" class="mono">MUNICIPAL SURVEY   /   2026</text>
+<text x="1194" y="88" opacity=".75" text-anchor="end" class="mono">LOCAL GRID   ·   METERS</text>
+<path d="M1238 49H1556" stroke="#C74530" stroke-width="6"/>
+<text x="1238" y="89" class="mono">ZONED   /   FIELD INDEX</text></g>
+<g clip-path="url(#extent)"><rect x="44.479" y="130.000" width="1151.042" height="850.000" fill="#233E4B"/>
+<g id="districts">
+<rect id="district-cottages" x="203.854" y="448.750" width="203.646" height="88.542" fill="#233E4B" opacity=".38"><title>Mill Cottages · Some(Residential)</title></rect>
+<rect id="district-curve" x="203.854" y="572.708" width="389.583" height="106.250" fill="#49A69A" opacity=".38"><title>The Curve · Some(MixedUse)</title></rect>
+<rect id="district-depot" x="416.354" y="448.750" width="177.083" height="88.542" fill="#DAA856" opacity=".38"><title>Station Row · Some(Commercial)</title></rect>
+<rect id="district-east" x="646.562" y="448.750" width="398.438" height="88.542" fill="#49A69A" opacity=".38"><title>East Bank · Some(MixedUse)</title></rect>
+<rect id="district-garden" x="637.708" y="705.521" width="398.437" height="177.083" fill="#49A69A" opacity=".38"><title>Garden Terrace · Some(MixedUse)</title></rect>
+<rect id="district-north" x="212.708" y="209.688" width="389.583" height="212.500" fill="#233E4B" opacity=".38"><title>North Hill · Some(Residential)</title></rect>
+<rect id="district-orchards" x="637.708" y="209.688" width="398.437" height="212.500" fill="#233E4B" opacity=".38"><title>Orchard Heights · Some(Residential)</title></rect>
+<rect id="district-south" x="425.208" y="705.521" width="177.083" height="177.083" fill="#49A69A" opacity=".38"><title>South Market · Some(MixedUse)</title></rect>
+<rect id="district-terrace" x="646.562" y="572.708" width="398.438" height="106.250" fill="#49A69A" opacity=".38"><title>East Terrace · Some(MixedUse)</title></rect>
+<rect id="district-waterfront" x="186.146" y="705.521" width="212.500" height="177.083" fill="#49A69A" opacity=".38"><title>West Wharf · Some(MixedUse)</title></rect>
+</g>
+<g id="blocks">
+<rect id="block-cottages:block:0:0" x="209.167" y="454.062" width="91.198" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-cottages:block:1:0" x="310.990" y="454.062" width="91.198" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-curve:block:0:0" x="209.167" y="578.021" width="86.771" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-curve:block:1:0" x="306.562" y="578.021" width="86.771" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-curve:block:2:0" x="403.958" y="578.021" width="86.771" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-curve:block:3:0" x="501.354" y="578.021" width="86.771" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-depot:block:0:0" x="421.667" y="454.062" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-depot:block:1:0" x="510.208" y="454.062" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-east:block:0:0" x="651.875" y="454.062" width="88.984" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-east:block:1:0" x="751.484" y="454.062" width="88.984" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-east:block:2:0" x="851.094" y="454.062" width="88.984" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-east:block:3:0" x="950.703" y="454.062" width="88.984" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:0:0" x="643.021" y="799.375" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:0:1" x="643.021" y="710.833" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:1:0" x="722.708" y="799.375" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:1:1" x="722.708" y="710.833" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:2:0" x="802.396" y="799.375" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:2:1" x="802.396" y="710.833" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:3:0" x="882.083" y="799.375" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:3:1" x="882.083" y="710.833" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:4:0" x="961.771" y="799.375" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-garden:block:4:1" x="961.771" y="710.833" width="69.062" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:0:0" x="218.021" y="356.667" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:0:1" x="218.021" y="285.833" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:0:2" x="218.021" y="215.000" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:1:0" x="315.417" y="356.667" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:1:1" x="315.417" y="285.833" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:1:2" x="315.417" y="215.000" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:2:0" x="412.812" y="356.667" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:2:1" x="412.812" y="285.833" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:2:2" x="412.812" y="215.000" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:3:0" x="510.208" y="356.667" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:3:1" x="510.208" y="285.833" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-north:block:3:2" x="510.208" y="215.000" width="86.771" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:0:0" x="643.021" y="356.667" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:0:1" x="643.021" y="285.833" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:0:2" x="643.021" y="215.000" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:1:0" x="722.708" y="356.667" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:1:1" x="722.708" y="285.833" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:1:2" x="722.708" y="215.000" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:2:0" x="802.396" y="356.667" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:2:1" x="802.396" y="285.833" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:2:2" x="802.396" y="215.000" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:3:0" x="882.083" y="356.667" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:3:1" x="882.083" y="285.833" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:3:2" x="882.083" y="215.000" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:4:0" x="961.771" y="356.667" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:4:1" x="961.771" y="285.833" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-orchards:block:4:2" x="961.771" y="215.000" width="69.062" height="60.208" fill="#14242B" opacity=".32"/>
+<rect id="block-south:block:0:0" x="430.521" y="799.375" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-south:block:0:1" x="430.521" y="710.833" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-south:block:1:0" x="519.062" y="799.375" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-south:block:1:1" x="519.062" y="710.833" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-terrace:block:0:0" x="651.875" y="578.021" width="88.984" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-terrace:block:1:0" x="751.484" y="578.021" width="88.984" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-terrace:block:2:0" x="851.094" y="578.021" width="88.984" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-terrace:block:3:0" x="950.703" y="578.021" width="88.984" height="95.625" fill="#14242B" opacity=".32"/>
+<rect id="block-waterfront:block:0:0" x="191.458" y="799.375" width="95.625" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-waterfront:block:0:1" x="191.458" y="710.833" width="95.625" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-waterfront:block:1:0" x="297.708" y="799.375" width="95.625" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-waterfront:block:1:1" x="297.708" y="710.833" width="95.625" height="77.917" fill="#14242B" opacity=".32"/>
+</g>
+<g id="parcels">
+<rect id="lot-cottages:block:0:0:lot:0:0" x="209.167" y="493.021" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:0:0:lot:0:1" x="209.167" y="454.062" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:0:0:lot:1:0" x="239.566" y="493.021" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:0:0:lot:1:1" x="239.566" y="454.062" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:0:0:lot:2:0" x="269.965" y="493.021" width="30.400" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:0:0:lot:2:1" x="269.965" y="454.062" width="30.400" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:0:0" x="310.990" y="493.021" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:0:1" x="310.990" y="454.062" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:1:0" x="341.389" y="493.021" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:1:1" x="341.389" y="454.062" width="30.399" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:2:0" x="371.788" y="493.021" width="30.400" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-cottages:block:1:0:lot:2:1" x="371.788" y="454.062" width="30.400" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:0:0" x="209.167" y="625.833" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:0:1" x="209.167" y="578.021" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:1:0" x="238.090" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:1:1" x="238.090" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:2:0" x="267.014" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:0:0:lot:2:1" x="267.014" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:0:0" x="306.562" y="625.833" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:0:1" x="306.562" y="578.021" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:1:0" x="335.486" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:1:1" x="335.486" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:2:0" x="364.409" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:1:0:lot:2:1" x="364.409" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:0:0" x="403.958" y="625.833" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:0:1" x="403.958" y="578.021" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:1:0" x="432.881" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:1:1" x="432.881" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:2:0" x="461.805" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:2:0:lot:2:1" x="461.805" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:0:0" x="501.354" y="625.833" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:0:1" x="501.354" y="578.021" width="28.923" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:1:0" x="530.277" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:1:1" x="530.277" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:2:0" x="559.201" y="625.833" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-curve:block:3:0:lot:2:1" x="559.201" y="578.021" width="28.924" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:0:0" x="421.667" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:0:1" x="421.667" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:1:0" x="447.639" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:1:1" x="447.639" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:2:0" x="473.611" y="493.021" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:2:1" x="473.611" y="454.062" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:0:0" x="510.208" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:0:1" x="510.208" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:1:0" x="536.180" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:1:1" x="536.180" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:2:0" x="562.152" y="493.021" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:2:1" x="562.152" y="454.062" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:0:0" x="651.875" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:0:1" x="651.875" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:1:0" x="681.536" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:1:1" x="681.536" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:2:0" x="711.198" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:0:0:lot:2:1" x="711.198" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:0:0" x="751.484" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:0:1" x="751.484" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:1:0" x="781.146" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:1:1" x="781.146" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:2:0" x="810.807" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:1:0:lot:2:1" x="810.807" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:0:0" x="851.094" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:0:1" x="851.094" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:1:0" x="880.755" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:1:1" x="880.755" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:2:0" x="910.417" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:2:0:lot:2:1" x="910.417" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:0:0" x="950.703" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:0:1" x="950.703" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:1:0" x="980.365" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:1:1" x="980.365" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:2:0" x="1010.026" y="493.021" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-east:block:3:0:lot:2:1" x="1010.026" y="454.062" width="29.661" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:0:0" x="643.021" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:0:1" x="643.021" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:1:0" x="666.042" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:1:1" x="666.042" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:2:0" x="689.062" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:0:lot:2:1" x="689.062" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:0:0" x="643.021" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:0:1" x="643.021" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:1:0" x="666.042" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:1:1" x="666.042" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:2:0" x="689.062" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:0:1:lot:2:1" x="689.062" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:0:0" x="722.708" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:0:1" x="722.708" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:1:0" x="745.729" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:1:1" x="745.729" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:2:0" x="768.750" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:0:lot:2:1" x="768.750" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:0:0" x="722.708" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:0:1" x="722.708" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:1:0" x="745.729" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:1:1" x="745.729" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:2:0" x="768.750" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:1:1:lot:2:1" x="768.750" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:0:0" x="802.396" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:0:1" x="802.396" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:1:0" x="825.417" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:1:1" x="825.417" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:2:0" x="848.438" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:0:lot:2:1" x="848.438" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:0:0" x="802.396" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:0:1" x="802.396" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:1:0" x="825.417" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:1:1" x="825.417" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:2:0" x="848.438" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:2:1:lot:2:1" x="848.438" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:0:0" x="882.083" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:0:1" x="882.083" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:1:0" x="905.104" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:1:1" x="905.104" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:2:0" x="928.125" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:0:lot:2:1" x="928.125" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:0:0" x="882.083" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:0:1" x="882.083" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:1:0" x="905.104" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:1:1" x="905.104" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:2:0" x="928.125" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:3:1:lot:2:1" x="928.125" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:0:0" x="961.771" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:0:1" x="961.771" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:1:0" x="984.792" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:1:1" x="984.792" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:2:0" x="1007.812" y="838.333" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:0:lot:2:1" x="1007.812" y="799.375" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:0:0" x="961.771" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:0:1" x="961.771" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:1:0" x="984.792" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:1:1" x="984.792" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:2:0" x="1007.812" y="749.792" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-garden:block:4:1:lot:2:1" x="1007.812" y="710.833" width="23.021" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:0:0" x="218.021" y="386.771" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:0:1" x="218.021" y="356.667" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:1:0" x="246.944" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:1:1" x="246.944" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:2:0" x="275.868" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:0:lot:2:1" x="275.868" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:0:0" x="218.021" y="315.938" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:0:1" x="218.021" y="285.833" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:1:0" x="246.944" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:1:1" x="246.944" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:2:0" x="275.868" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:1:lot:2:1" x="275.868" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:0:0" x="218.021" y="245.104" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:0:1" x="218.021" y="215.000" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:1:0" x="246.944" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:1:1" x="246.944" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:2:0" x="275.868" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:0:2:lot:2:1" x="275.868" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:0:0" x="315.417" y="386.771" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:0:1" x="315.417" y="356.667" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:1:0" x="344.340" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:1:1" x="344.340" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:2:0" x="373.264" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:0:lot:2:1" x="373.264" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:0:0" x="315.417" y="315.938" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:0:1" x="315.417" y="285.833" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:1:0" x="344.340" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:1:1" x="344.340" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:2:0" x="373.264" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:1:lot:2:1" x="373.264" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:0:0" x="315.417" y="245.104" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:0:1" x="315.417" y="215.000" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:1:0" x="344.340" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:1:1" x="344.340" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:2:0" x="373.264" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:1:2:lot:2:1" x="373.264" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:0:0" x="412.812" y="386.771" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:0:1" x="412.812" y="356.667" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:1:0" x="441.736" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:1:1" x="441.736" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:2:0" x="470.659" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:0:lot:2:1" x="470.659" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:0:0" x="412.812" y="315.938" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:0:1" x="412.812" y="285.833" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:1:0" x="441.736" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:1:1" x="441.736" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:2:0" x="470.659" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:1:lot:2:1" x="470.659" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:0:0" x="412.812" y="245.104" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:0:1" x="412.812" y="215.000" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:1:0" x="441.736" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:1:1" x="441.736" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:2:0" x="470.659" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:2:2:lot:2:1" x="470.659" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:0:0" x="510.208" y="386.771" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:0:1" x="510.208" y="356.667" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:1:0" x="539.131" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:1:1" x="539.131" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:2:0" x="568.055" y="386.771" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:0:lot:2:1" x="568.055" y="356.667" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:0:0" x="510.208" y="315.938" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:0:1" x="510.208" y="285.833" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:1:0" x="539.131" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:1:1" x="539.131" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:2:0" x="568.055" y="315.938" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:1:lot:2:1" x="568.055" y="285.833" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:0:0" x="510.208" y="245.104" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:0:1" x="510.208" y="215.000" width="28.923" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:1:0" x="539.131" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:1:1" x="539.131" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:2:0" x="568.055" y="245.104" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-north:block:3:2:lot:2:1" x="568.055" y="215.000" width="28.924" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:0:0" x="643.021" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:0:1" x="643.021" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:1:0" x="666.042" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:1:1" x="666.042" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:2:0" x="689.062" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:0:lot:2:1" x="689.062" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:0:0" x="643.021" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:0:1" x="643.021" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:1:0" x="666.042" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:1:1" x="666.042" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:2:0" x="689.062" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:1:lot:2:1" x="689.062" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:0:0" x="643.021" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:0:1" x="643.021" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:1:0" x="666.042" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:1:1" x="666.042" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:2:0" x="689.062" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:0:2:lot:2:1" x="689.062" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:0:0" x="722.708" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:0:1" x="722.708" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:1:0" x="745.729" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:1:1" x="745.729" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:2:0" x="768.750" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:0:lot:2:1" x="768.750" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:0:0" x="722.708" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:0:1" x="722.708" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:1:0" x="745.729" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:1:1" x="745.729" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:2:0" x="768.750" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:1:lot:2:1" x="768.750" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:0:0" x="722.708" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:0:1" x="722.708" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:1:0" x="745.729" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:1:1" x="745.729" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:2:0" x="768.750" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:1:2:lot:2:1" x="768.750" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:0:0" x="802.396" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:0:1" x="802.396" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:1:0" x="825.417" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:1:1" x="825.417" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:2:0" x="848.438" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:0:lot:2:1" x="848.438" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:0:0" x="802.396" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:0:1" x="802.396" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:1:0" x="825.417" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:1:1" x="825.417" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:2:0" x="848.438" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:1:lot:2:1" x="848.438" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:0:0" x="802.396" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:0:1" x="802.396" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:1:0" x="825.417" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:1:1" x="825.417" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:2:0" x="848.438" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:2:2:lot:2:1" x="848.438" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:0:0" x="882.083" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:0:1" x="882.083" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:1:0" x="905.104" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:1:1" x="905.104" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:2:0" x="928.125" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:0:lot:2:1" x="928.125" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:0:0" x="882.083" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:0:1" x="882.083" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:1:0" x="905.104" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:1:1" x="905.104" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:2:0" x="928.125" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:1:lot:2:1" x="928.125" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:0:0" x="882.083" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:0:1" x="882.083" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:1:0" x="905.104" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:1:1" x="905.104" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:2:0" x="928.125" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:3:2:lot:2:1" x="928.125" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:0:0" x="961.771" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:0:1" x="961.771" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:1:0" x="984.792" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:1:1" x="984.792" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:2:0" x="1007.812" y="386.771" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:0:lot:2:1" x="1007.812" y="356.667" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:0:0" x="961.771" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:0:1" x="961.771" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:1:0" x="984.792" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:1:1" x="984.792" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:2:0" x="1007.812" y="315.938" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:1:lot:2:1" x="1007.812" y="285.833" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:0:0" x="961.771" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:0:1" x="961.771" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:1:0" x="984.792" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:1:1" x="984.792" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:2:0" x="1007.812" y="245.104" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-orchards:block:4:2:lot:2:1" x="1007.812" y="215.000" width="23.021" height="30.104" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:0:0" x="430.521" y="838.333" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:0:1" x="430.521" y="799.375" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:1:0" x="456.493" y="838.333" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:1:1" x="456.493" y="799.375" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:2:0" x="482.465" y="838.333" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:0:lot:2:1" x="482.465" y="799.375" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:0:0" x="430.521" y="749.792" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:0:1" x="430.521" y="710.833" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:1:0" x="456.493" y="749.792" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:1:1" x="456.493" y="710.833" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:2:0" x="482.465" y="749.792" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:0:1:lot:2:1" x="482.465" y="710.833" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:0:0" x="519.062" y="838.333" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:0:1" x="519.062" y="799.375" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:1:0" x="545.034" y="838.333" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:1:1" x="545.034" y="799.375" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:2:0" x="571.006" y="838.333" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:0:lot:2:1" x="571.006" y="799.375" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:0:0" x="519.062" y="749.792" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:0:1" x="519.062" y="710.833" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:1:0" x="545.034" y="749.792" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:1:1" x="545.034" y="710.833" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:2:0" x="571.006" y="749.792" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-south:block:1:1:lot:2:1" x="571.006" y="710.833" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:0:0" x="651.875" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:0:1" x="651.875" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:1:0" x="681.536" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:1:1" x="681.536" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:2:0" x="711.198" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:0:0:lot:2:1" x="711.198" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:0:0" x="751.484" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:0:1" x="751.484" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:1:0" x="781.146" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:1:1" x="781.146" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:2:0" x="810.807" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:1:0:lot:2:1" x="810.807" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:0:0" x="851.094" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:0:1" x="851.094" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:1:0" x="880.755" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:1:1" x="880.755" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:2:0" x="910.417" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:2:0:lot:2:1" x="910.417" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:0:0" x="950.703" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:0:1" x="950.703" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:1:0" x="980.365" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:1:1" x="980.365" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:2:0" x="1010.026" y="625.833" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-terrace:block:3:0:lot:2:1" x="1010.026" y="578.021" width="29.661" height="47.812" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:0:0" x="191.458" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:0:1" x="191.458" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:1:0" x="223.333" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:1:1" x="223.333" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:2:0" x="255.208" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:0:lot:2:1" x="255.208" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:0:0" x="191.458" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:0:1" x="191.458" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:1:0" x="223.333" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:1:1" x="223.333" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:2:0" x="255.208" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:0:1:lot:2:1" x="255.208" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:0:0" x="297.708" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:0:1" x="297.708" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:1:0" x="329.583" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:1:1" x="329.583" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:2:0" x="361.458" y="838.333" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:0:lot:2:1" x="361.458" y="799.375" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:0:0" x="297.708" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:0:1" x="297.708" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:1:0" x="329.583" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:1:1" x="329.583" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:2:0" x="361.458" y="749.792" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-waterfront:block:1:1:lot:2:1" x="361.458" y="710.833" width="31.875" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+</g>
+<g id="buildings">
+<rect id="home-arcade" x="423.438" y="455.833" width="22.430" height="35.417" fill="#C74530"><title>Station Arcade</title></rect>
+<rect id="home-assembly" x="475.381" y="455.833" width="22.431" height="35.417" fill="#C74530"><title>Assembly Hall</title></rect>
+<rect id="home-cottages:block:0:0:lot:0:0:home" x="211.922" y="503.187" width="24.888" height="27.136" fill="#D4D1C8"/>
+<rect id="home-cottages:block:0:0:lot:0:1:home" x="212.848" y="456.285" width="23.036" height="28.000" fill="#D4D1C8"/>
+<rect id="home-cottages:block:0:0:lot:1:0:home" x="244.216" y="501.249" width="21.099" height="28.968" fill="#D4D1C8"/>
+<rect id="home-cottages:block:0:0:lot:1:1:home" x="244.780" y="457.480" width="19.971" height="26.542" fill="#D4D1C8"/>
+<rect id="home-cottages:block:0:0:lot:2:0:home" x="276.447" y="500.780" width="17.436" height="27.941" fill="#D4D1C8"/>
+<rect id="home-cottages:block:0:0:lot:2:1:home" x="274.455" y="455.399" width="21.420" height="33.427" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:0:0:home" x="314.804" y="496.284" width="22.770" height="33.888" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:0:1:home" x="313.942" y="456.922" width="24.495" height="23.392" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:1:0:home" x="346.925" y="500.749" width="19.326" height="28.539" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:1:1:home" x="344.875" y="457.356" width="23.425" height="26.019" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:2:0:home" x="376.967" y="496.483" width="20.041" height="33.814" fill="#D4D1C8"/>
+<rect id="home-cottages:block:1:0:lot:2:1:home" x="378.201" y="457.268" width="17.574" height="29.986" fill="#D4D1C8"/>
+<rect id="home-curve:block:0:0:lot:0:1:home" x="214.647" y="580.686" width="17.962" height="40.253" fill="#D4D1C8"/>
+<rect id="home-curve:block:0:0:lot:1:1:home" x="240.766" y="580.110" width="23.571" height="38.616" fill="#D4D1C8"/>
+<rect id="home-curve:block:0:0:lot:2:1:home" x="271.993" y="580.385" width="18.965" height="42.008" fill="#D4D1C8"/>
+<rect id="home-curve:block:1:0:lot:2:0:home" x="370.183" y="633.105" width="17.376" height="37.362" fill="#D4D1C8"/>
+<rect id="home-curve:block:2:0:lot:0:0:home" x="410.073" y="640.791" width="16.694" height="30.128" fill="#D4D1C8"/>
+<rect id="home-curve:block:2:0:lot:1:0:home" x="434.930" y="635.633" width="24.826" height="36.233" fill="#D4D1C8"/>
+<rect id="home-curve:block:2:0:lot:2:0:home" x="467.868" y="628.242" width="16.799" height="43.049" fill="#D4D1C8"/>
+<rect id="home-curve:block:3:0:lot:0:0:home" x="504.698" y="629.498" width="22.235" height="42.669" fill="#D4D1C8"/>
+<rect id="home-curve:block:3:0:lot:1:0:home" x="535.451" y="628.422" width="18.577" height="43.125" fill="#D4D1C8"/>
+<rect id="home-curve:block:3:0:lot:2:0:home" x="564.042" y="628.826" width="19.243" height="42.199" fill="#D4D1C8"/>
+<rect id="home-curve:block:3:0:lot:2:1:home" x="564.468" y="579.756" width="18.391" height="41.016" fill="#D4D1C8"/>
+<rect id="home-diner" x="449.409" y="494.792" width="22.430" height="35.417" fill="#C74530"><title>Railway Lunch Room</title></rect>
+<rect id="home-east:block:0:0:lot:0:0:home" x="656.888" y="496.625" width="19.635" height="32.990" fill="#D4D1C8"/>
+<rect id="home-east:block:0:0:lot:0:1:home" x="657.132" y="456.338" width="19.148" height="32.860" fill="#D4D1C8"/>
+<rect id="home-east:block:0:0:lot:1:1:home" x="684.452" y="456.949" width="23.830" height="25.263" fill="#D4D1C8"/>
+<rect id="home-east:block:0:0:lot:2:1:home" x="714.459" y="455.931" width="23.139" height="24.083" fill="#D4D1C8"/>
+<rect id="home-east:block:1:0:lot:0:1:home" x="758.034" y="457.126" width="16.563" height="26.963" fill="#D4D1C8"/>
+<rect id="home-east:block:1:0:lot:1:1:home" x="785.143" y="457.117" width="21.668" height="24.884" fill="#D4D1C8"/>
+<rect id="home-east:block:1:0:lot:2:1:home" x="814.164" y="456.285" width="22.948" height="31.537" fill="#D4D1C8"/>
+<rect id="home-east:block:2:0:lot:2:0:home" x="915.405" y="503.045" width="19.685" height="25.481" fill="#D4D1C8"/>
+<rect id="home-east:block:3:0:lot:0:0:home" x="955.097" y="494.864" width="20.873" height="35.495" fill="#D4D1C8"/>
+<rect id="home-east:block:3:0:lot:1:0:home" x="985.946" y="498.517" width="18.498" height="30.983" fill="#D4D1C8"/>
+<rect id="home-east:block:3:0:lot:2:0:home" x="1015.303" y="500.197" width="19.107" height="30.197" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:0:0:home" x="646.956" y="843.410" width="15.151" height="31.296" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:0:1:home" x="646.379" y="802.350" width="16.304" height="30.079" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:1:0:home" x="670.463" y="844.842" width="14.177" height="29.492" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:1:1:home" x="670.720" y="802.155" width="13.664" height="26.134" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:2:0:home" x="693.834" y="842.796" width="13.478" height="32.787" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:0:lot:2:1:home" x="693.165" y="801.987" width="14.817" height="28.759" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:0:0:home" x="646.117" y="759.688" width="16.828" height="26.848" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:0:1:home" x="647.945" y="712.746" width="13.173" height="29.337" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:1:0:home" x="668.629" y="761.685" width="17.846" height="24.824" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:1:1:home" x="671.146" y="713.614" width="12.812" height="23.254" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:2:0:home" x="692.215" y="759.671" width="16.715" height="27.459" fill="#D4D1C8"/>
+<rect id="home-garden:block:0:1:lot:2:1:home" x="692.479" y="712.179" width="16.187" height="30.555" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:0:0:home" x="725.700" y="849.848" width="17.037" height="25.372" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:0:1:home" x="725.064" y="801.349" width="18.310" height="33.259" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:1:0:home" x="749.703" y="850.150" width="15.073" height="24.051" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:1:1:home" x="749.536" y="801.633" width="15.406" height="27.985" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:2:0:home" x="773.109" y="849.550" width="14.303" height="25.298" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:0:lot:2:1:home" x="773.843" y="802.864" width="12.835" height="27.544" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:0:0:home" x="727.272" y="752.996" width="13.894" height="33.009" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:0:1:home" x="728.000" y="713.826" width="12.437" height="23.329" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:1:0:home" x="748.883" y="762.619" width="16.713" height="24.157" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:1:1:home" x="750.843" y="714.286" width="12.792" height="30.930" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:2:0:home" x="773.686" y="761.658" width="13.148" height="24.161" fill="#D4D1C8"/>
+<rect id="home-garden:block:1:1:lot:2:1:home" x="772.076" y="712.498" width="16.370" height="31.087" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:0:0:home" x="806.561" y="848.018" width="14.691" height="26.051" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:0:1:home" x="807.075" y="801.332" width="13.662" height="30.796" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:1:0:home" x="830.569" y="848.447" width="12.716" height="25.940" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:1:1:home" x="829.112" y="802.332" width="15.631" height="27.881" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:2:0:home" x="852.812" y="846.156" width="14.271" height="28.488" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:0:lot:2:1:home" x="852.756" y="802.129" width="14.384" height="32.156" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:0:0:home" x="806.370" y="759.957" width="15.073" height="25.871" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:0:1:home" x="807.251" y="713.003" width="13.311" height="34.274" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:1:0:home" x="827.476" y="761.596" width="18.902" height="25.117" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:1:1:home" x="829.177" y="713.649" width="15.500" height="27.829" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:2:0:home" x="852.075" y="760.202" width="15.746" height="24.980" fill="#D4D1C8"/>
+<rect id="home-garden:block:2:1:lot:2:1:home" x="850.699" y="712.250" width="18.498" height="33.325" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:0:lot:0:0:home" x="884.810" y="850.189" width="17.567" height="24.659" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:0:lot:0:1:home" x="887.306" y="802.952" width="12.575" height="23.615" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:0:lot:1:0:home" x="909.848" y="847.582" width="13.533" height="27.000" fill="#C74530"><title>Garden Terrace Hall</title></rect>
+<rect id="home-garden:block:3:0:lot:1:1:home" x="908.239" y="801.314" width="16.750" height="28.328" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:0:lot:2:0:home" x="931.930" y="845.315" width="15.412" height="30.038" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:0:lot:2:1:home" x="932.762" y="801.659" width="13.747" height="27.813" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:0:0:home" x="885.944" y="754.769" width="15.300" height="32.405" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:0:1:home" x="885.409" y="712.949" width="16.370" height="30.473" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:1:0:home" x="910.334" y="759.271" width="12.561" height="26.876" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:1:1:home" x="909.681" y="713.915" width="13.867" height="27.303" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:2:0:home" x="931.890" y="753.839" width="15.491" height="33.220" fill="#D4D1C8"/>
+<rect id="home-garden:block:3:1:lot:2:1:home" x="930.327" y="712.268" width="18.617" height="34.601" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:0:0:home" x="966.266" y="841.021" width="14.030" height="33.668" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:0:1:home" x="963.489" y="800.765" width="19.584" height="33.556" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:1:0:home" x="989.187" y="847.242" width="14.230" height="26.960" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:1:1:home" x="987.113" y="801.686" width="18.378" height="27.684" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:2:0:home" x="1013.562" y="848.449" width="11.521" height="25.575" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:0:lot:2:1:home" x="1013.192" y="802.297" width="12.261" height="25.705" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:0:0:home" x="966.525" y="753.682" width="13.513" height="32.766" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:0:1:home" x="964.705" y="713.746" width="17.152" height="31.932" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:1:0:home" x="990.746" y="753.717" width="11.112" height="31.589" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:1:1:home" x="988.844" y="712.675" width="14.916" height="33.865" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:2:0:home" x="1011.593" y="761.960" width="15.459" height="23.647" fill="#D4D1C8"/>
+<rect id="home-garden:block:4:1:lot:2:1:home" x="1011.151" y="713.498" width="16.343" height="24.591" fill="#D4D1C8"/>
+<rect id="home-lab" x="449.409" y="455.833" width="22.430" height="35.417" fill="#C74530"><title>Acceptance Building</title></rect>
+<rect id="home-library" x="563.923" y="494.792" width="22.431" height="35.417" fill="#C74530"><title>Municipal Library</title></rect>
+<rect id="home-mainline-station" x="537.951" y="455.833" width="22.430" height="35.417" fill="#C74530"><title>Placeville Union Station</title></rect>
+<rect id="home-market" x="563.923" y="455.833" width="22.431" height="35.417" fill="#C74530"><title>Market Hall</title></rect>
+<rect id="home-mill" x="331.354" y="712.604" width="28.333" height="35.417" fill="#C74530"><title>The Mill Arcade</title></rect>
+<rect id="home-north:block:0:0:lot:0:0:home" x="222.130" y="392.908" width="20.705" height="22.630" fill="#D4D1C8"/>
+<rect id="home-north:block:0:0:lot:0:1:home" x="221.565" y="359.960" width="21.834" height="16.138" fill="#D4D1C8"/>
+<rect id="home-north:block:0:0:lot:1:0:home" x="250.457" y="391.831" width="21.897" height="22.680" fill="#D4D1C8"/>
+<rect id="home-north:block:0:0:lot:1:1:home" x="251.173" y="360.155" width="20.466" height="21.826" fill="#D4D1C8"/>
+<rect id="home-north:block:0:0:lot:2:0:home" x="282.401" y="395.896" width="15.857" height="17.491" fill="#D4D1C8"/>
+<rect id="home-north:block:0:0:lot:2:1:home" x="281.452" y="359.332" width="17.755" height="19.758" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:0:0:home" x="222.436" y="320.382" width="20.094" height="24.119" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:0:1:home" x="221.705" y="287.330" width="21.555" height="26.773" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:1:0:home" x="251.389" y="324.907" width="20.034" height="18.186" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:1:1:home" x="253.743" y="289.109" width="15.326" height="21.934" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:2:0:home" x="281.773" y="325.081" width="17.114" height="18.614" fill="#D4D1C8"/>
+<rect id="home-north:block:0:1:lot:2:1:home" x="279.367" y="289.278" width="21.926" height="20.894" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:0:0:home" x="222.613" y="252.243" width="19.739" height="20.937" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:0:1:home" x="221.211" y="217.550" width="22.543" height="22.598" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:1:0:home" x="249.273" y="251.759" width="24.265" height="22.050" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:1:1:home" x="249.396" y="216.443" width="24.020" height="24.972" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:2:0:home" x="280.028" y="252.094" width="20.603" height="20.051" fill="#D4D1C8"/>
+<rect id="home-north:block:0:2:lot:2:1:home" x="281.259" y="216.665" width="18.141" height="22.391" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:0:0:home" x="320.263" y="389.857" width="19.231" height="24.176" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:0:1:home" x="319.132" y="360.191" width="21.493" height="22.250" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:1:0:home" x="349.978" y="394.770" width="17.647" height="20.361" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:1:1:home" x="348.518" y="359.509" width="20.567" height="19.689" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:2:0:home" x="377.876" y="391.032" width="19.700" height="23.337" fill="#D4D1C8"/>
+<rect id="home-north:block:1:0:lot:2:1:home" x="376.744" y="359.447" width="21.963" height="24.084" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:0:0:home" x="319.740" y="318.741" width="20.276" height="25.672" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:0:1:home" x="319.003" y="287.445" width="21.749" height="18.683" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:1:0:home" x="347.971" y="323.728" width="21.662" height="19.312" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:1:1:home" x="350.726" y="289.402" width="16.151" height="22.710" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:2:0:home" x="376.136" y="321.445" width="23.179" height="22.144" fill="#D4D1C8"/>
+<rect id="home-north:block:1:1:lot:2:1:home" x="377.404" y="289.092" width="20.643" height="16.099" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:0:0:home" x="321.802" y="249.306" width="16.152" height="22.484" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:0:1:home" x="319.776" y="217.364" width="20.203" height="25.027" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:1:0:home" x="347.885" y="246.921" width="21.833" height="26.879" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:1:1:home" x="349.472" y="216.877" width="18.658" height="23.550" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:2:0:home" x="376.031" y="248.739" width="23.388" height="23.760" fill="#D4D1C8"/>
+<rect id="home-north:block:1:2:lot:2:1:home" x="379.005" y="217.577" width="17.442" height="22.613" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:0:0:home" x="418.878" y="390.318" width="16.793" height="23.777" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:0:1:home" x="414.795" y="358.314" width="24.958" height="23.761" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:1:0:home" x="448.090" y="394.808" width="16.215" height="19.376" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:1:1:home" x="447.116" y="358.960" width="18.163" height="20.255" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:2:0:home" x="476.723" y="396.730" width="16.797" height="17.746" fill="#D4D1C8"/>
+<rect id="home-north:block:2:0:lot:2:1:home" x="474.466" y="358.739" width="21.311" height="18.692" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:0:0:home" x="417.863" y="322.527" width="18.822" height="20.257" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:0:1:home" x="418.034" y="288.799" width="18.480" height="21.664" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:1:0:home" x="447.748" y="323.834" width="16.898" height="18.790" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:1:1:home" x="448.590" y="289.331" width="15.214" height="20.828" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:2:0:home" x="476.164" y="326.013" width="17.915" height="18.072" fill="#D4D1C8"/>
+<rect id="home-north:block:2:1:lot:2:1:home" x="472.946" y="287.480" width="24.350" height="18.969" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:0:0:home" x="419.005" y="251.116" width="16.538" height="21.339" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:0:1:home" x="416.541" y="217.107" width="21.466" height="22.945" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:1:0:home" x="446.634" y="251.319" width="19.128" height="21.552" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:1:1:home" x="444.602" y="216.806" width="23.192" height="21.425" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:2:0:home" x="474.565" y="253.397" width="21.113" height="20.483" fill="#D4D1C8"/>
+<rect id="home-north:block:2:2:lot:2:1:home" x="472.882" y="216.355" width="24.479" height="23.628" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:0:0:home" x="513.740" y="392.430" width="21.859" height="22.861" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:0:1:home" x="513.445" y="358.517" width="22.449" height="20.628" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:1:0:home" x="542.593" y="394.487" width="22.000" height="20.148" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:1:1:home" x="541.525" y="358.969" width="24.137" height="25.054" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:2:0:home" x="571.753" y="393.505" width="21.529" height="21.262" fill="#D4D1C8"/>
+<rect id="home-north:block:3:0:lot:2:1:home" x="572.249" y="358.473" width="20.535" height="22.949" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:0:0:home" x="515.076" y="321.804" width="19.187" height="21.351" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:0:1:home" x="514.822" y="288.100" width="19.695" height="22.023" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:1:0:home" x="542.065" y="320.945" width="23.057" height="23.131" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:1:1:home" x="543.610" y="288.321" width="19.967" height="22.333" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:2:0:home" x="573.679" y="325.815" width="17.677" height="17.871" fill="#D4D1C8"/>
+<rect id="home-north:block:3:1:lot:2:1:home" x="572.004" y="287.356" width="21.026" height="19.652" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:0:0:home" x="512.778" y="252.821" width="23.784" height="20.493" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:0:1:home" x="515.354" y="217.745" width="18.631" height="18.677" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:1:0:home" x="542.963" y="253.852" width="21.260" height="18.142" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:1:1:home" x="543.097" y="217.258" width="20.992" height="20.024" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:2:0:home" x="571.079" y="253.368" width="22.877" height="20.034" fill="#D4D1C8"/>
+<rect id="home-north:block:3:2:lot:2:1:home" x="571.803" y="216.727" width="21.428" height="23.920" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:0:0:home" x="645.467" y="396.268" width="18.128" height="18.252" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:0:1:home" x="648.002" y="358.933" width="13.058" height="22.439" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:1:0:home" x="670.063" y="397.210" width="14.978" height="16.593" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:1:1:home" x="667.987" y="358.553" width="19.130" height="21.560" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:2:0:home" x="692.750" y="396.633" width="15.645" height="18.001" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:0:lot:2:1:home" x="693.308" y="359.040" width="14.530" height="23.298" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:0:0:home" x="647.273" y="325.164" width="14.516" height="18.355" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:0:1:home" x="647.195" y="287.595" width="14.673" height="23.889" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:1:0:home" x="669.565" y="321.101" width="15.975" height="21.487" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:1:1:home" x="670.092" y="289.419" width="14.919" height="22.675" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:2:0:home" x="691.334" y="323.372" width="18.479" height="20.527" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:1:lot:2:1:home" x="693.093" y="287.454" width="14.960" height="25.084" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:0:0:home" x="647.057" y="250.624" width="14.948" height="21.264" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:0:1:home" x="647.650" y="217.674" width="13.763" height="17.082" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:1:0:home" x="670.333" y="249.654" width="14.438" height="23.588" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:1:1:home" x="670.104" y="218.524" width="14.896" height="16.341" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:2:0:home" x="692.516" y="252.299" width="16.115" height="21.581" fill="#D4D1C8"/>
+<rect id="home-orchards:block:0:2:lot:2:1:home" x="693.576" y="216.426" width="13.993" height="26.777" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:0:0:home" x="725.691" y="391.025" width="17.055" height="22.963" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:0:1:home" x="727.603" y="360.022" width="13.232" height="18.803" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:1:0:home" x="748.328" y="389.130" width="17.823" height="26.054" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:1:1:home" x="748.744" y="358.314" width="16.991" height="25.772" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:2:0:home" x="772.023" y="394.931" width="16.474" height="18.774" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:0:lot:2:1:home" x="773.866" y="359.234" width="12.789" height="18.789" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:0:0:home" x="725.881" y="326.234" width="16.676" height="17.027" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:0:1:home" x="728.457" y="289.286" width="11.523" height="20.038" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:1:0:home" x="750.075" y="321.832" width="14.330" height="21.129" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:1:1:home" x="747.780" y="287.321" width="18.920" height="20.449" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:2:0:home" x="770.983" y="318.896" width="18.555" height="24.959" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:1:lot:2:1:home" x="771.269" y="287.409" width="17.983" height="23.954" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:0:0:home" x="724.830" y="255.448" width="18.778" height="17.698" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:0:1:home" x="727.021" y="216.735" width="14.395" height="18.810" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:1:0:home" x="750.543" y="254.716" width="13.393" height="18.314" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:1:1:home" x="750.767" y="218.533" width="12.945" height="17.653" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:2:0:home" x="773.762" y="252.564" width="12.996" height="19.740" fill="#D4D1C8"/>
+<rect id="home-orchards:block:1:2:lot:2:1:home" x="771.702" y="216.948" width="17.117" height="24.275" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:0:0:home" x="807.438" y="390.766" width="12.936" height="23.550" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:0:1:home" x="807.234" y="359.527" width="13.345" height="23.897" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:1:0:home" x="829.158" y="393.694" width="15.537" height="20.587" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:1:1:home" x="828.800" y="358.942" width="16.254" height="17.664" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:2:0:home" x="852.952" y="392.922" width="13.991" height="21.571" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:0:lot:2:1:home" x="852.941" y="359.527" width="14.014" height="21.153" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:0:0:home" x="807.064" y="317.800" width="13.685" height="26.647" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:0:1:home" x="806.310" y="287.879" width="15.192" height="23.998" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:1:0:home" x="830.031" y="320.667" width="13.791" height="23.949" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:1:1:home" x="830.924" y="289.163" width="12.006" height="20.867" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:2:0:home" x="852.182" y="320.327" width="15.532" height="22.314" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:1:lot:2:1:home" x="851.453" y="288.631" width="16.989" height="18.412" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:0:0:home" x="807.961" y="249.237" width="11.891" height="22.819" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:0:1:home" x="807.771" y="217.506" width="12.270" height="19.541" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:1:0:home" x="831.504" y="252.968" width="10.846" height="18.690" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:1:1:home" x="828.039" y="217.612" width="17.776" height="20.060" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:2:0:home" x="852.718" y="251.637" width="14.459" height="21.526" fill="#D4D1C8"/>
+<rect id="home-orchards:block:2:2:lot:2:1:home" x="853.545" y="217.461" width="12.805" height="18.100" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:0:0:home" x="887.558" y="396.417" width="12.072" height="17.554" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:0:1:home" x="886.033" y="359.013" width="15.121" height="21.569" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:1:0:home" x="908.526" y="394.583" width="16.177" height="19.831" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:1:1:home" x="910.140" y="360.084" width="12.948" height="17.743" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:2:0:home" x="931.993" y="393.129" width="15.284" height="20.895" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:0:lot:2:1:home" x="931.895" y="360.040" width="15.481" height="19.679" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:0:0:home" x="884.074" y="322.273" width="19.040" height="21.874" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:0:1:home" x="887.151" y="287.887" width="12.885" height="24.242" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:1:0:home" x="909.008" y="321.887" width="15.213" height="22.588" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:1:1:home" x="909.999" y="289.189" width="13.232" height="21.902" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:2:0:home" x="933.585" y="326.269" width="12.100" height="17.143" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:1:lot:2:1:home" x="930.646" y="288.100" width="17.979" height="18.187" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:0:0:home" x="886.910" y="251.833" width="13.368" height="21.640" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:0:1:home" x="886.994" y="217.470" width="13.200" height="22.742" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:1:0:home" x="908.869" y="252.869" width="15.491" height="18.992" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:1:1:home" x="908.876" y="218.533" width="15.477" height="18.604" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:2:0:home" x="933.381" y="254.100" width="12.509" height="18.107" fill="#D4D1C8"/>
+<rect id="home-orchards:block:3:2:lot:2:1:home" x="933.417" y="217.860" width="12.437" height="18.685" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:0:0:home" x="966.090" y="395.836" width="14.383" height="19.516" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:0:1:home" x="964.974" y="359.305" width="16.614" height="20.110" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:1:0:home" x="988.753" y="391.742" width="15.098" height="23.087" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:1:1:home" x="988.935" y="359.341" width="14.735" height="18.784" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:2:0:home" x="1011.670" y="393.315" width="15.305" height="21.497" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:0:lot:2:1:home" x="1012.187" y="359.606" width="14.271" height="20.228" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:0:0:home" x="964.588" y="322.301" width="17.386" height="21.465" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:0:1:home" x="963.686" y="287.401" width="19.191" height="21.542" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:1:0:home" x="990.384" y="325.846" width="11.836" height="17.035" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:1:1:home" x="986.499" y="287.392" width="19.607" height="25.975" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:2:0:home" x="1011.798" y="325.860" width="15.050" height="17.197" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:1:lot:2:1:home" x="1010.811" y="288.277" width="17.023" height="24.933" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:0:0:home" x="967.214" y="251.743" width="12.134" height="19.977" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:0:1:home" x="967.057" y="217.603" width="12.449" height="17.553" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:1:0:home" x="990.059" y="251.994" width="12.486" height="20.390" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:1:1:home" x="987.188" y="216.815" width="18.227" height="23.232" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:2:0:home" x="1010.689" y="250.667" width="17.267" height="22.531" fill="#D4D1C8"/>
+<rect id="home-orchards:block:4:2:lot:2:1:home" x="1013.065" y="218.276" width="12.516" height="20.991" fill="#D4D1C8"/>
+<rect id="home-packing" x="363.229" y="840.104" width="28.333" height="35.417" fill="#C74530"><title>Packing Shed</title></rect>
+<rect id="home-post-office" x="511.979" y="494.792" width="22.430" height="35.417" fill="#C74530"><title>Postal Rooms</title></rect>
+<rect id="home-south:block:0:0:lot:0:0:home" x="435.481" y="843.899" width="16.052" height="30.984" fill="#D4D1C8"/>
+<rect id="home-south:block:0:0:lot:0:1:home" x="435.863" y="802.049" width="15.288" height="28.569" fill="#D4D1C8"/>
+<rect id="home-south:block:0:0:lot:1:0:home" x="460.723" y="840.395" width="17.511" height="35.099" fill="#D4D1C8"/>
+<rect id="home-south:block:0:0:lot:1:1:home" x="461.229" y="802.049" width="16.500" height="26.259" fill="#D4D1C8"/>
+<rect id="home-south:block:0:0:lot:2:0:home" x="488.895" y="850.850" width="13.111" height="23.059" fill="#D4D1C8"/>
+<rect id="home-south:block:0:0:lot:2:1:home" x="486.962" y="802.040" width="16.979" height="32.872" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:0:0:home" x="433.868" y="756.071" width="19.278" height="30.740" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:0:1:home" x="434.787" y="712.365" width="17.440" height="30.466" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:1:0:home" x="459.972" y="752.596" width="19.014" height="34.605" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:1:1:home" x="459.975" y="713.419" width="19.007" height="23.018" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:2:0:home" x="485.709" y="753.487" width="19.484" height="33.927" fill="#D4D1C8"/>
+<rect id="home-south:block:0:1:lot:2:1:home" x="486.210" y="713.481" width="18.482" height="29.919" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:0:0:home" x="524.424" y="850.681" width="15.250" height="23.910" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:0:1:home" x="523.807" y="802.341" width="16.484" height="26.875" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:1:0:home" x="549.677" y="842.699" width="16.687" height="31.812" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:1:1:home" x="551.058" y="802.253" width="13.925" height="28.638" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:2:0:home" x="574.353" y="847.810" width="19.279" height="26.135" fill="#D4D1C8"/>
+<rect id="home-south:block:1:0:lot:2:1:home" x="576.185" y="802.571" width="15.615" height="27.884" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:0:0:home" x="521.333" y="754.815" width="21.432" height="31.925" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:0:1:home" x="523.759" y="712.206" width="16.579" height="28.700" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:1:0:home" x="549.287" y="753.618" width="17.467" height="32.041" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:1:1:home" x="549.092" y="712.746" width="17.856" height="33.992" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:2:0:home" x="576.019" y="759.446" width="15.948" height="26.984" fill="#D4D1C8"/>
+<rect id="home-south:block:1:1:lot:2:1:home" x="575.126" y="713.658" width="17.733" height="25.566" fill="#D4D1C8"/>
+<rect id="home-storefront" x="423.438" y="494.792" width="22.430" height="35.417" fill="#C74530"><title>Mercantile Building</title></rect>
+<rect id="home-terrace:block:0:0:lot:0:0:home" x="656.399" y="635.592" width="20.612" height="35.584" fill="#D4D1C8"/>
+<rect id="home-terrace:block:0:0:lot:0:1:home" x="656.885" y="579.535" width="19.642" height="41.594" fill="#D4D1C8"/>
+<rect id="home-terrace:block:0:0:lot:1:0:home" x="684.860" y="640.612" width="23.014" height="30.989" fill="#D4D1C8"/>
+<rect id="home-terrace:block:0:0:lot:1:1:home" x="687.325" y="580.403" width="18.084" height="36.376" fill="#D4D1C8"/>
+<rect id="home-terrace:block:0:0:lot:2:0:home" x="714.751" y="639.492" width="22.555" height="32.286" fill="#D4D1C8"/>
+<rect id="home-terrace:block:0:0:lot:2:1:home" x="714.418" y="579.898" width="23.221" height="36.348" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:0:0:home" x="758.082" y="638.016" width="16.467" height="32.752" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:0:1:home" x="756.211" y="579.402" width="20.209" height="42.403" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:1:0:home" x="785.233" y="629.867" width="21.487" height="40.901" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:1:1:home" x="785.922" y="579.730" width="20.110" height="35.683" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:2:0:home" x="817.100" y="633.183" width="17.076" height="37.851" fill="#D4D1C8"/>
+<rect id="home-terrace:block:1:0:lot:2:1:home" x="816.083" y="581.545" width="19.109" height="33.478" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:0:0:home" x="856.142" y="637.606" width="19.566" height="34.296" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:0:1:home" x="854.458" y="580.589" width="22.932" height="33.448" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:1:0:home" x="884.411" y="636.434" width="22.350" height="33.697" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:1:1:home" x="885.697" y="581.598" width="19.778" height="36.084" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:2:0:home" x="912.678" y="628.598" width="25.139" height="42.994" fill="#D4D1C8"/>
+<rect id="home-terrace:block:2:0:lot:2:1:home" x="913.748" y="580.403" width="23.000" height="36.000" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:0:0:home" x="954.068" y="633.023" width="22.932" height="37.418" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:0:1:home" x="955.420" y="580.110" width="20.228" height="39.052" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:1:0:home" x="985.721" y="641.916" width="18.948" height="28.967" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:1:1:home" x="986.880" y="581.182" width="16.630" height="41.076" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:2:0:home" x="1014.509" y="641.943" width="20.696" height="28.870" fill="#D4D1C8"/>
+<rect id="home-terrace:block:3:0:lot:2:1:home" x="1015.900" y="581.350" width="17.914" height="33.181" fill="#D4D1C8"/>
+</g>
+<g id="railway">
+<g id="way-regional"><title>Regional Railway</title><path d="M44.479 435.469 L1195.521 435.469" stroke="#F2EFE5" stroke-width="7"/><path d="M44.479 435.469 L1195.521 435.469" stroke="#233E4B" stroke-width="4" stroke-dasharray="10 4"/></g>
+</g>
+<g id="streets">
+<g id="way-approach"><title>Station Approach</title><path d="M593.438 448.750 L620.000 448.750" stroke="#14242B" stroke-width="8.854"/><path d="M593.438 448.750 L620.000 448.750" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-bypass-link"><title>Truck Access</title><path d="M133.021 705.521 L186.146 705.521" stroke="#14242B" stroke-width="8.854"/><path d="M133.021 705.521 L186.146 705.521" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-cottages:x:0"><title>Mill Cottages x0</title><path d="M203.854 537.292 L203.854 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-cottages:x:1"><title>Mill Cottages x1</title><path d="M305.677 537.292 L305.677 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-cottages:x:2"><title>Mill Cottages x2</title><path d="M407.500 537.292 L407.500 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-cottages:y:0"><title>Mill Cottages y0</title><path d="M203.854 537.292 L407.500 537.292" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-cottages:y:1"><title>Mill Cottages y1</title><path d="M203.854 448.750 L407.500 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:x:0"><title>The Curve x0</title><path d="M203.854 678.958 L203.854 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:x:1"><title>The Curve x1</title><path d="M301.250 678.958 L301.250 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:x:2"><title>The Curve x2</title><path d="M398.646 678.958 L398.646 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:x:3"><title>The Curve x3</title><path d="M496.042 678.958 L496.042 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:x:4"><title>The Curve x4</title><path d="M593.438 678.958 L593.438 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:y:0"><title>The Curve y0</title><path d="M203.854 678.958 L593.438 678.958" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-curve:y:1"><title>The Curve y1</title><path d="M203.854 572.708 L593.438 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:x:0"><title>Station Row x0</title><path d="M416.354 537.292 L416.354 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:x:1"><title>Station Row x1</title><path d="M504.896 537.292 L504.896 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:x:2"><title>Station Row x2</title><path d="M593.438 537.292 L593.438 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:y:0"><title>Station Row y0</title><path d="M416.354 537.292 L593.438 537.292" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:y:1"><title>Station Row y1</title><path d="M416.354 448.750 L593.438 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east-link"><title>East Crossing</title><path d="M620.000 422.188 L637.708 422.188" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 422.188 L637.708 422.188" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-east:x:0"><title>East Bank x0</title><path d="M646.562 537.292 L646.562 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:x:1"><title>East Bank x1</title><path d="M746.172 537.292 L746.172 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:x:2"><title>East Bank x2</title><path d="M845.781 537.292 L845.781 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:x:3"><title>East Bank x3</title><path d="M945.391 537.292 L945.391 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:x:4"><title>East Bank x4</title><path d="M1045.000 537.292 L1045.000 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:y:0"><title>East Bank y0</title><path d="M646.562 537.292 L1045.000 537.292" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-east:y:1"><title>East Bank y1</title><path d="M646.562 448.750 L1045.000 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:0"><title>Garden Terrace x0</title><path d="M637.708 882.604 L637.708 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:1"><title>Garden Terrace x1</title><path d="M717.396 882.604 L717.396 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:2"><title>Garden Terrace x2</title><path d="M797.083 882.604 L797.083 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:3"><title>Garden Terrace x3</title><path d="M876.771 882.604 L876.771 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:4"><title>Garden Terrace x4</title><path d="M956.458 882.604 L956.458 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:x:5"><title>Garden Terrace x5</title><path d="M1036.146 882.604 L1036.146 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:y:0"><title>Garden Terrace y0</title><path d="M637.708 882.604 L1036.146 882.604" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:y:1"><title>Garden Terrace y1</title><path d="M637.708 794.062 L1036.146 794.062" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-garden:y:2"><title>Garden Terrace y2</title><path d="M637.708 705.521 L1036.146 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-lane"><title>Mill Lane</title><path d="M407.500 448.750 L416.354 448.750" stroke="#14242B" stroke-width="8.854"/><path d="M407.500 448.750 L416.354 448.750" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-main"><title>Main Street</title><path d="M620.000 926.875 L620.000 174.271" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 926.875 L620.000 174.271" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-north-link"><title>Hill Steps</title><path d="M602.292 422.188 L620.000 422.188" stroke="#14242B" stroke-width="8.854"/><path d="M602.292 422.188 L620.000 422.188" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-north:x:0"><title>North Hill x0</title><path d="M212.708 422.188 L212.708 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:x:1"><title>North Hill x1</title><path d="M310.104 422.188 L310.104 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:x:2"><title>North Hill x2</title><path d="M407.500 422.188 L407.500 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:x:3"><title>North Hill x3</title><path d="M504.896 422.188 L504.896 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:x:4"><title>North Hill x4</title><path d="M602.292 422.188 L602.292 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:y:0"><title>North Hill y0</title><path d="M212.708 422.188 L602.292 422.188" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:y:1"><title>North Hill y1</title><path d="M212.708 351.354 L602.292 351.354" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:y:2"><title>North Hill y2</title><path d="M212.708 280.521 L602.292 280.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-north:y:3"><title>North Hill y3</title><path d="M212.708 209.688 L602.292 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:0"><title>Orchard Heights x0</title><path d="M637.708 422.188 L637.708 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:1"><title>Orchard Heights x1</title><path d="M717.396 422.188 L717.396 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:2"><title>Orchard Heights x2</title><path d="M797.083 422.188 L797.083 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:3"><title>Orchard Heights x3</title><path d="M876.771 422.188 L876.771 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:4"><title>Orchard Heights x4</title><path d="M956.458 422.188 L956.458 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:x:5"><title>Orchard Heights x5</title><path d="M1036.146 422.188 L1036.146 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:y:0"><title>Orchard Heights y0</title><path d="M637.708 422.188 L1036.146 422.188" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:y:1"><title>Orchard Heights y1</title><path d="M637.708 351.354 L1036.146 351.354" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:y:2"><title>Orchard Heights y2</title><path d="M637.708 280.521 L1036.146 280.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-orchards:y:3"><title>Orchard Heights y3</title><path d="M637.708 209.688 L1036.146 209.688" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-quay"><title>Quay Road</title><path d="M398.646 705.521 L425.208 705.521" stroke="#14242B" stroke-width="8.854"/><path d="M398.646 705.521 L425.208 705.521" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-railroad"><title>Railroad Avenue</title><path d="M71.042 692.240 L1168.958 417.760" stroke="#14242B" stroke-width="8.854"/><path d="M71.042 692.240 L1168.958 417.760" stroke="#F2EFE5" stroke-width="6.021"/><path d="M71.042 692.240 L1168.958 417.760" stroke="#C74530" stroke-width="3.542"/></g>
+<g id="way-south-link"><title>South Crossing</title><path d="M620.000 705.521 L637.708 705.521" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 705.521 L637.708 705.521" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-south-west"><title>Market Steps</title><path d="M602.292 705.521 L620.000 705.521" stroke="#14242B" stroke-width="8.854"/><path d="M602.292 705.521 L620.000 705.521" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-south:x:0"><title>South Market x0</title><path d="M425.208 882.604 L425.208 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-south:x:1"><title>South Market x1</title><path d="M513.750 882.604 L513.750 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-south:x:2"><title>South Market x2</title><path d="M602.292 882.604 L602.292 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-south:y:0"><title>South Market y0</title><path d="M425.208 882.604 L602.292 882.604" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-south:y:1"><title>South Market y1</title><path d="M425.208 794.062 L602.292 794.062" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-south:y:2"><title>South Market y2</title><path d="M425.208 705.521 L602.292 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-stairs"><title>Terrace Steps</title><path d="M620.000 678.958 L646.562 678.958" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 678.958 L646.562 678.958" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-terrace:x:0"><title>East Terrace x0</title><path d="M646.562 678.958 L646.562 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:x:1"><title>East Terrace x1</title><path d="M746.172 678.958 L746.172 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:x:2"><title>East Terrace x2</title><path d="M845.781 678.958 L845.781 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:x:3"><title>East Terrace x3</title><path d="M945.391 678.958 L945.391 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:x:4"><title>East Terrace x4</title><path d="M1045.000 678.958 L1045.000 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:y:0"><title>East Terrace y0</title><path d="M646.562 678.958 L1045.000 678.958" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-terrace:y:1"><title>East Terrace y1</title><path d="M646.562 572.708 L1045.000 572.708" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:x:0"><title>West Wharf x0</title><path d="M186.146 882.604 L186.146 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:x:1"><title>West Wharf x1</title><path d="M292.396 882.604 L292.396 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:x:2"><title>West Wharf x2</title><path d="M398.646 882.604 L398.646 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:y:0"><title>West Wharf y0</title><path d="M186.146 882.604 L398.646 882.604" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:y:1"><title>West Wharf y1</title><path d="M186.146 794.062 L398.646 794.062" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-waterfront:y:2"><title>West Wharf y2</title><path d="M186.146 705.521 L398.646 705.521" stroke="#14242B" stroke-width="4.87"/></g>
+</g>
+<g id="public-spaces">
+<g id="space-general-purpose-circle" transform="translate(620.000 555.000)"><title>General Purpose Circle</title><circle r="24.792" fill="#14242B" stroke="#F2EFE5" stroke-width="2"/><circle r="19.337" fill="none" stroke="#C74530" stroke-width="3"/><circle r="4" fill="#C74530"/></g>
+<g id="space-wharf-square" transform="translate(243.698 825.052)"><title>Wharf Square</title><circle r="30.104" fill="#14242B" stroke="#F2EFE5" stroke-width="2"/><circle r="23.481" fill="none" stroke="#C74530" stroke-width="3"/><circle r="4" fill="#C74530"/></g>
+</g>
+</g>
+<g id="labels">
+<text x="620.00" y="602.79" text-anchor="middle" class="label">General Purpose Circle</text>
+<text transform="translate(620.00 294.69) rotate(-90.000)" y="-11" class="label" text-anchor="middle">Main Street</text>
+<text transform="translate(993.29 461.68) rotate(-14.036)" y="-11" class="label" text-anchor="middle">Railroad Avenue</text>
+<text transform="translate(251.67 435.47) rotate(0.000)" y="-11" class="label" text-anchor="middle">Regional Railway</text>
+<text x="243.70" y="878.16" text-anchor="middle" class="label">Wharf Square</text>
+</g>
+<g id="establishments">
+<g id="business-arts"><g transform="translate(377.40 882.60) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">1</text></g></g><g transform="translate(1253.00 144.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">1</text></g><text x="1284" y="144" font-size="19" font-weight="700">Wharf Arts Centre</text><text x="1284" y="163" font-size="16" opacity=".78">Packing Shed</text></g>
+<g id="business-cooperative"><g transform="translate(345.52 705.52) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">2</text></g></g><g transform="translate(1253.00 189.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">2</text></g><text x="1284" y="189" font-size="19" font-weight="700">Depot Cooperative</text><text x="1284" y="208" font-size="16" opacity=".78">The Mill Arcade</text></g>
+<g id="business-general-purpose"><g transform="translate(486.60 448.75) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">3</text></g></g><g transform="translate(1253.00 234.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">3</text></g><text x="1284" y="234" font-size="19" font-weight="700">General Purpose Design</text><text x="1284" y="253" font-size="16" opacity=".78">Assembly Hall</text></g>
+<g id="business-grocer"><g transform="translate(916.61 882.60) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">4</text></g></g><g transform="translate(1253.00 279.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">4</text></g><text x="1284" y="279" font-size="19" font-weight="700">Circle Market</text><text x="1284" y="298" font-size="16" opacity=".78">Garden Terrace Hall</text></g>
+<g id="business-grounds-crew"><g transform="translate(434.65 537.29) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">5</text></g></g><g transform="translate(1253.00 324.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">5</text></g><text x="1284" y="324" font-size="19" font-weight="700">Grounds Crew</text><text x="1284" y="343" font-size="16" opacity=".78">Mercantile Building</text></g>
+<g id="business-live-noods"><g transform="translate(460.62 537.29) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">6</text></g></g><g transform="translate(1253.00 369.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">6</text></g><text x="1284" y="369" font-size="19" font-weight="700">Live Noods</text><text x="1284" y="388" font-size="16" opacity=".78">Railway Lunch Room</text></g>
+<g id="business-mainline-coffee"><g transform="translate(549.17 448.75) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">7</text></g></g><g transform="translate(1253.00 414.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">7</text></g><text x="1284" y="414" font-size="19" font-weight="700">Mainline Coffee</text><text x="1284" y="433" font-size="16" opacity=".78">124 Railroad Avenue</text></g>
+<g id="business-reading-room"><g transform="translate(575.14 537.29) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">8</text></g></g><g transform="translate(1253.00 459.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">8</text></g><text x="1284" y="459" font-size="19" font-weight="700">Lending Room</text><text x="1284" y="478" font-size="16" opacity=".78">Municipal Library</text></g>
+<g id="business-runner-up"><g transform="translate(434.65 448.75) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">9</text></g></g><g transform="translate(1253.00 504.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">9</text></g><text x="1284" y="504" font-size="19" font-weight="700">Runner Up</text><text x="1284" y="523" font-size="16" opacity=".78">Station Arcade</text></g>
+<g id="business-testing-in-production"><g transform="translate(460.62 448.75) scale(.78)"><g transform="translate(0.00 0.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">10</text></g></g><g transform="translate(1253.00 549.00)"><circle r="15" fill="#C74530" stroke="#F2EFE5" stroke-width="2"/><text y="5" text-anchor="middle" fill="#F2EFE5" font-size="15" font-weight="700">10</text></g><text x="1284" y="549" font-size="19" font-weight="700">Testing in Production</text><text x="1284" y="568" font-size="16" opacity=".78">Acceptance Building</text></g>
+<g id="other-uses" transform="translate(1238 853)"><rect width="34" height="16" fill="#C74530"/><text x="56" y="14" font-size="18">Nonresidential</text></g>
+</g>
+<g id="legend" transform="translate(1238 602)">
+<path d="M0 0H318 M0 241H318" stroke="#F2EFE5" opacity=".55"/>
+<text y="40" class="mono">MAP KEY</text>
+<rect y="67" width="34" height="19" fill="#D4D1C8"/><text x="56" y="83" font-size="18">Residential footprint</text>
+<rect y="110" width="34" height="19" fill="none" stroke="#F2EFE5"/><text x="56" y="126" font-size="18">Parcel</text>
+<path d="M0 163H34" stroke="#C74530" stroke-width="5"/><text x="56" y="169" font-size="18">Transit boulevard</text>
+<circle cx="17" cy="206" r="11" fill="none" stroke="#C74530" stroke-width="3"/><text x="56" y="212" font-size="18">Public plaza</text>
+<path d="M1 300v14h177.083v-14" fill="none" stroke="#F2EFE5" stroke-width="3"/>
+<text y="343" class="mono">0</text><text x="177.083" y="343" text-anchor="end" class="mono">200 m</text>
+<text x="286" y="284" text-anchor="middle" class="mono">N</text><path d="M286 296l-13 44 13-9 13 9Z"/>
+<text y="395" class="mono" opacity=".8">SEED   42</text></g></svg>

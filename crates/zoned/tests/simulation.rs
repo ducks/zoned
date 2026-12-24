@@ -362,3 +362,70 @@ proptest::proptest! {
  assert_eq!(mid,snapshot(&b.state_at(year(cut)).unwrap()));
  }
 }
+#[test]
+fn genesis_demolition_and_reference_protection() {
+    let p = Temp::new("genesis");
+    let src = include_str!("../../../examples/neighborhoods/Zoned.toml").to_owned()
+        + &BASE[BASE.find("[simulation]").unwrap()..];
+    fs::write(p.0.join("Zoned.toml"), src).unwrap();
+    let file = p.0.join("history.toml");
+    fs::write(
+        &file,
+        extra(1900, "remove", "type='street.remove',street='pier'"),
+    )
+    .unwrap();
+    assert!(
+        p.run(1900)
+            .unwrap_err()
+            .to_string()
+            .contains("depends on pier")
+    );
+    let id = "east:block:0:0:lot:0:0:home";
+    let demolish = extra(
+        1901,
+        "demolish",
+        &format!("type='building.demolish',building='{id}'"),
+    );
+    fs::write(&file, &demolish).unwrap();
+    p.run(1901).unwrap();
+    p.run(1910).unwrap();
+    let h = Archive::open(&p.0).unwrap();
+    let key = Id(id.into());
+    assert!(h.genesis().entities.contains_key(&key));
+    assert!(!h.state_at(year(1910)).unwrap().entities.contains_key(&key));
+    assert_eq!(
+        h.history(&key, year(1910)).unwrap().status,
+        simulation::Status::Demolished
+    );
+}
+#[test]
+fn rename_and_policy_inputs_are_historical() {
+    let p = Temp::new("rename");
+    let text = DIST.to_owned()
+        + &extra(
+            1905,
+            "change",
+            "type='entity.rename',entity='tea',name='Tea House'",
+        )
+        + &extra(
+            1906,
+            "move",
+            "type='business.relocate',business='tea',building='hall'",
+        );
+    fs::write(p.0.join("history.toml"), text).unwrap();
+    p.run(1907).unwrap();
+    let h = Archive::open(&p.0).unwrap();
+    let name = |y| match &h.state_at(year(y)).unwrap().entities[&Id("tea".into())] {
+        Entity::Business(b) => b.name.clone(),
+        _ => panic!(),
+    };
+    assert_eq!(name(1904), "Tea");
+    assert_eq!(name(1906), "Tea House");
+    assert_eq!(
+        h.history(&Id("tea".into()), year(1906))
+            .unwrap()
+            .events
+            .len(),
+        3
+    );
+}

@@ -387,3 +387,69 @@ pub fn simulate(root: &Path, run: Run) -> SimResult<Report> {
     sync(&dir)?;
     Ok(report)
 }
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    // Exercise compatibility checks separately from byte corruption. Rewrite references
+    // and checksums as a different producer of the same container could have done.
+    #[test]
+    fn incompatible_versions_and_fingerprints() {
+        let root = std::env::temp_dir().join(format!("zoned-schema-{}", std::process::id()));
+        fs::create_dir(&root).unwrap();
+        let input = include_str!("../../../../examples/minimal/Zoned.toml").to_owned()
+            + "\n[simulation]\nstart_year=1900\nend_year=1900\nevent_files=['journal.toml']\n";
+        fs::write(root.join("Zoned.toml"), input).unwrap();
+        fs::write(
+            root.join("journal.toml"),
+            "[[events]]\nid='found'\nyear=1900\naction={type='milestone',title='Founded'}",
+        )
+        .unwrap();
+        let report = simulate(&root, Run::default()).unwrap();
+        let dir = root.join(".zoned/simulation");
+        let path = dir.join("manifest.json");
+        let original = fs::read(&path).unwrap();
+        let load = || {
+            serde_json::from_slice::<Envelope>(&original)
+                .unwrap()
+                .manifest
+        };
+        let overwrite = |m: Manifest| {
+            fs::write(
+                &path,
+                json(&Envelope {
+                    checksum: digest(&m),
+                    manifest: m,
+                }),
+            )
+            .unwrap()
+        };
+        let mut m = load();
+        m.schema += 1;
+        overwrite(m);
+        assert!(Archive::open(&root).is_err());
+        let mut m = load();
+        m.fingerprint = "incorrect".into();
+        overwrite(m);
+        assert!(Archive::open(&root).unwrap().verify().is_err());
+        let mut m = load();
+        let mut cp: Checkpoint<City> = read(&dir, "snapshot", &m.snapshots[0].hash).unwrap();
+        cp.schema += 1;
+        cp.city.city.name = "Wrong city".into();
+        cp.fingerprint = fingerprint(cp.year, &cp.city);
+        m.snapshots[0].hash = put(&dir, "snapshot", &cp, false).unwrap();
+        overwrite(m);
+        let h = Archive::open(&root).unwrap();
+        assert_eq!(
+            fingerprint(h.current(), &h.state_at(h.current()).unwrap()),
+            report.fingerprint
+        );
+        let mut m = load();
+        let mut events: Vec<Applied> = read(&dir, "events", &m.events[0].hash).unwrap();
+        events[0].schema += 1;
+        m.events[0].hash = put(&dir, "events", &events, false).unwrap();
+        overwrite(m);
+        assert!(Archive::open(&root).is_err());
+        fs::remove_dir_all(root).unwrap();
+    }
+}

@@ -13,6 +13,30 @@ Open examples/placeville/.zoned/build/map.svg. The first survey has 518 resident
 
 The reference project lives in examples/placeville. Its README walks through moving the grocery and comparing results. A light sheet is in examples/placeville/map-light.svg.
 
+## Give Placeville a past
+
+Run `make placeville-history` and open dist/history/index.html. The offline atlas follows 86 recorded events from the first railway lots in 1890 through 2026. A separate example keeps the original design and its acceptance history intact.
+
+~~~sh
+make build
+z=target/debug/zoned
+p=examples/placeville-history
+"$z" -C "$p" simulate --until 2026
+"$z" -C "$p" inspect building mainline-station --year 1930
+"$z" -C "$p" render --year 1890
+"$z" -C "$p" render --year 2026
+"$z" -C "$p" history mainline-station
+"$z" -C "$p" history warehouse
+"$z" -C "$p" timeline --from 1970 --to 1989
+"$z" -C "$p" diff --from 1950 --to 2026
+"$z" -C "$p" analyze --from 1890 --to 2026 --step 10 --csv
+"$z" -C "$p" replay --verify
+~~~
+
+Historical sheets go to examples/placeville-history/.zoned/build/history. A year means the state after all its events. The warehouse is absent in 2026, but its construction, occupancy and demolition remain inspectable. Historical queries read committed records independently of today's source files.
+
+See docs/placeville-history.md for a split run, docs/simulation.md for persistence and recovery, docs/events.md for authoring and docs/history.md for commands. Simulation is opt-in. A standard build still compiles the undated design. Only simulate advances history.
+
 ## Run locally
 
 Use a flake-enabled Nix installation. With features disabled, run `nix --extra-experimental-features 'nix-command flakes' develop`. Alternatively install rustup and GNU Make. rust-toolchain.toml pins the stable release. Dependencies are fetched at build time. The compiler works offline.

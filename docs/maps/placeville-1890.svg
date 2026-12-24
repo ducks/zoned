@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1040" width="1600" height="1040" fill="#F2EFE5" font-family="Inter, DejaVu Sans, sans-serif">
+<title>Placeville · Municipal survey · 1890</title>
+<style>.mono{font-family:DejaVu Sans Mono,monospace;font-size:16px;letter-spacing:1.5px}.label{font-size:16px;font-weight:700;paint-order:stroke;stroke:#14242B;stroke-width:5;stroke-linejoin:round}</style>
+<defs><clipPath id="extent"><rect x="44.479" y="130.000" width="1151.042" height="850.000"/></clipPath></defs>
+<rect width="1600" height="1040" fill="#14242B"/>
+<g id="heading">
+<text x="43" y="86" font-size="68" font-weight="700" letter-spacing="-3">Placeville</text>
+<text x="1194" y="62" text-anchor="end" class="mono">MUNICIPAL SURVEY   /   1890</text>
+<text x="1194" y="88" opacity=".75" text-anchor="end" class="mono">LOCAL GRID   ·   METERS</text>
+<path d="M1238 49H1556" stroke="#C74530" stroke-width="6"/>
+<text x="1238" y="89" class="mono">ZONED   /   FIELD INDEX</text></g>
+<g clip-path="url(#extent)"><rect x="44.479" y="130.000" width="1151.042" height="850.000" fill="#233E4B"/>
+<g id="districts">
+<rect id="district-depot" x="416.354" y="448.750" width="177.083" height="88.542" fill="#49A69A" opacity=".38"><title>Station Row · Some(MixedUse)</title></rect>
+</g>
+<g id="blocks">
+<rect id="block-depot:block:0:0" x="421.667" y="454.062" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+<rect id="block-depot:block:1:0" x="510.208" y="454.062" width="77.917" height="77.917" fill="#14242B" opacity=".32"/>
+</g>
+<g id="parcels">
+<rect id="lot-depot:block:0:0:lot:0:0" x="421.667" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:0:1" x="421.667" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:1:0" x="447.639" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:1:1" x="447.639" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:2:0" x="473.611" y="493.021" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:0:0:lot:2:1" x="473.611" y="454.062" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:0:0" x="510.208" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:0:1" x="510.208" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:1:0" x="536.180" y="493.021" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:1:1" x="536.180" y="454.062" width="25.972" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:2:0" x="562.152" y="493.021" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+<rect id="lot-depot:block:1:0:lot:2:1" x="562.152" y="454.062" width="25.973" height="38.958" fill="none" stroke="#F2EFE5" stroke-opacity=".45" stroke-width=".8"/>
+</g>
+<g id="buildings">
+<rect id="home-post-office" x="511.979" y="494.792" width="22.430" height="35.417" fill="#C74530"><title>Postal Rooms</title></rect>
+<rect id="home-ticket-hut" x="423.438" y="455.833" width="22.430" height="35.417" fill="#C74530"><title>Ticket Hut</title></rect>
+</g>
+<g id="railway">
+<g id="way-regional"><title>Regional Railway</title><path d="M265.833 435.469 L974.167 435.469" stroke="#F2EFE5" stroke-width="7"/><path d="M265.833 435.469 L974.167 435.469" stroke="#233E4B" stroke-width="4" stroke-dasharray="10 4"/></g>
+</g>
+<g id="streets">
+<g id="way-approach"><title>Station Approach</title><path d="M593.438 448.750 L620.000 448.750" stroke="#14242B" stroke-width="8.854"/><path d="M593.438 448.750 L620.000 448.750" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-depot:x:0"><title>Station Row x0</title><path d="M416.354 537.292 L416.354 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:x:1"><title>Station Row x1</title><path d="M504.896 537.292 L504.896 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:x:2"><title>Station Row x2</title><path d="M593.438 537.292 L593.438 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:y:0"><title>Station Row y0</title><path d="M416.354 537.292 L593.438 537.292" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-depot:y:1"><title>Station Row y1</title><path d="M416.354 448.750 L593.438 448.750" stroke="#14242B" stroke-width="4.87"/></g>
+<g id="way-main"><title>Main Street</title><path d="M620.000 687.812 L620.000 360.208" stroke="#14242B" stroke-width="8.854"/><path d="M620.000 687.812 L620.000 360.208" stroke="#F2EFE5" stroke-width="6.021"/></g>
+<g id="way-railroad"><title>Railroad Avenue</title><path d="M389.792 612.552 L850.208 497.448" stroke="#14242B" stroke-width="8.854"/><path d="M389.792 612.552 L850.208 497.448" stroke="#F2EFE5" stroke-width="6.021"/><path d="M389.792 612.552 L850.208 497.448" stroke="#C74530" stroke-width="3.542"/></g>
+</g>
+<g id="public-spaces">
+</g>
+</g>
+<g id="labels">
+<text transform="translate(620.00 412.63) rotate(-90.000)" y="-11" class="label" text-anchor="middle">Main Street</text>
+<text transform="translate(776.54 515.86) rotate(-14.036)" y="-11" class="label" text-anchor="middle">Railroad Avenue</text>
+<text transform="translate(393.33 435.47) rotate(0.000)" y="-11" class="label" text-anchor="middle">Regional Railway</text>
+</g>
+<g id="establishments">
+<g id="other-uses" transform="translate(1238 853)"><rect width="34" height="16" fill="#C74530"/><text x="56" y="14" font-size="18">Nonresidential</text></g>
+</g>
+<g id="legend" transform="translate(1238 602)">
+<path d="M0 0H318 M0 241H318" stroke="#F2EFE5" opacity=".55"/>
+<text y="40" class="mono">MAP KEY</text>
+<rect y="67" width="34" height="19" fill="#D4D1C8"/><text x="56" y="83" font-size="18">Residential footprint</text>
+<rect y="110" width="34" height="19" fill="none" stroke="#F2EFE5"/><text x="56" y="126" font-size="18">Parcel</text>
+<path d="M0 163H34" stroke="#C74530" stroke-width="5"/><text x="56" y="169" font-size="18">Transit boulevard</text>
+<circle cx="17" cy="206" r="11" fill="none" stroke="#C74530" stroke-width="3"/><text x="56" y="212" font-size="18">Public plaza</text>
+<path d="M1 300v14h177.083v-14" fill="none" stroke="#F2EFE5" stroke-width="3"/>
+<text y="343" class="mono">0</text><text x="177.083" y="343" text-anchor="end" class="mono">200 m</text>
+<text x="286" y="284" text-anchor="middle" class="mono">N</text><path d="M286 296l-13 44 13-9 13 9Z"/>
+<text y="395" class="mono" opacity=".8">SEED   42</text></g></svg>

@@ -48,6 +48,16 @@ fn lines<'a>(events: impl IntoIterator<Item = &'a Applied>) -> String {
         .collect::<Vec<_>>()
         .join("\n")
 }
+fn count(n: usize, singular: &str) -> String {
+    let suffix = if n == 1 {
+        ""
+    } else if singular == "business" {
+        "es"
+    } else {
+        "s"
+    };
+    format!("{n} {singular}{suffix}")
+}
 fn run(cli: &Cli) -> Output {
     let root = &cli.project;
     if let Command::Simulate {
@@ -77,18 +87,21 @@ fn run(cli: &Cli) -> Output {
             json(&r)
         } else {
             format!(
-                "{mode} through {} · {} years · {} events · {} snapshots\nEntities +{} ~{} -{} · {} final policy findings\n{}",
+                "{mode} through {} · {} · {} · {}\nEntities +{} ~{} -{} · {}\n{}",
                 r.end,
-                r.years_advanced,
-                r.events_applied,
-                r.snapshots.len(),
+                count(r.years_advanced.into(), "year"),
+                count(r.events_applied, "event"),
+                count(r.snapshots.len(), "snapshot"),
                 r.created,
                 r.modified,
                 r.removed,
-                r.policies
-                    .iter()
-                    .filter(|p| p.status != policy::Status::Pass)
-                    .count(),
+                count(
+                    r.policies
+                        .iter()
+                        .filter(|p| p.status != policy::Status::Pass)
+                        .count(),
+                    "final policy finding"
+                ),
                 r.fingerprint
             )
         });
@@ -214,14 +227,14 @@ fn run(cli: &Cli) -> Output {
                     )
                 } else {
                     out += &format!(
-                        "{} · {} buildings · {} businesses · {} streets · {} railways · {} districts · {} plazas\n",
+                        "{} · {} · {} · {} · {} · {} · {}\n",
                         s.year,
-                        s.buildings,
-                        s.businesses,
-                        s.streets,
-                        s.railways,
-                        s.districts,
-                        s.plazas
+                        count(s.buildings, "building"),
+                        count(s.businesses, "business"),
+                        count(s.streets, "street"),
+                        count(s.railways, "railway"),
+                        count(s.districts, "district"),
+                        count(s.plazas, "plaza")
                     );
                     for p in s.policies {
                         out += &format!("{} {:?} · {}\n", p.policy.id, p.status, p.explanation)
@@ -258,7 +271,7 @@ fn run(cli: &Cli) -> Output {
             Ok(if cli.json {
                 json(&files)
             } else {
-                format!("{} sheets in {}", files.len(), dir.display())
+                format!("{} in {}", count(files.len(), "sheet"), dir.display())
             })
         }
         _ => Err("invalid historical command".into()),
