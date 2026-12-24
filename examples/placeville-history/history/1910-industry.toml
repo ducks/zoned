@@ -1,0 +1,157 @@
+# Timber by rail and the first public lending room
+
+[[events]]
+id = "extend-main"
+year = 1910
+priority = -20
+[events.action]
+type = "street.modify"
+street = { id = "main", name = "Main Street", from = [0, -420], to = [0, 430], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "extend-regional"
+year = 1910
+priority = -20
+[events.action]
+type = "street.modify"
+street = { id = "regional", name = "Regional Railway", from = [-650, 135], to = [650, 135], kind = "railway", level = 1 }
+
+[[events]]
+id = "plat-north"
+year = 1910
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "north", name = "North Hill", min = [-460, 150], max = [-20, 390], columns = 4, rows = 3, zoning = "residential" }
+homes = true
+
+[[events]]
+id = "lay-north-link"
+year = 1910
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "north-link", name = "Hill Steps", from = [-20, 150], to = [0, 150], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "plat-waterfront"
+year = 1913
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "waterfront", name = "West Wharf", min = [-490, -370], max = [-250, -170], columns = 2, rows = 2, zoning = "industrial" }
+homes = false
+
+[[events]]
+id = "lay-quay"
+year = 1913
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "quay", name = "Quay Road", from = [-250, -170], to = [0, -170], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "lay-spur"
+year = 1913
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "spur", name = "Freight Spur", from = [-515, 135], to = [-515, -310], kind = "railway", level = 1 }
+
+[[events]]
+id = "build-warehouse"
+year = 1914
+priority = 1
+[events.action]
+type = "building.construct"
+id = "warehouse"
+parcel = "waterfront:block:0:0:lot:0:1"
+profile = { name = "West Wharf Warehouse", use = "industrial" }
+
+[[events]]
+id = "build-mill"
+year = 1914
+priority = 1
+[events.action]
+type = "building.construct"
+id = "mill"
+parcel = "waterfront:block:1:1:lot:1:1"
+profile = { name = "Planing Mill", use = "industrial" }
+
+[[events]]
+id = "open-timber"
+year = 1915
+priority = 5
+[events.action]
+type = "business.open"
+id = "timber"
+name = "North Sound Timber"
+building = "mill"
+services = ["timber"]
+
+[[events]]
+id = "open-freight"
+year = 1916
+priority = 5
+[events.action]
+type = "business.open"
+id = "freight"
+name = "Wharf Freight"
+building = "warehouse"
+services = ["storage"]
+
+[[events]]
+id = "rename-mainline-station"
+year = 1918
+[events.action]
+type = "entity.rename"
+entity = "mainline-station"
+name = "Placeville Union Station"
+
+[[events]]
+id = "build-packing"
+year = 1922
+priority = 1
+[events.action]
+type = "building.construct"
+id = "packing"
+parcel = "waterfront:block:1:0:lot:2:0"
+profile = { name = "Packing Shed", use = "industrial" }
+
+[[events]]
+id = "extend-railroad"
+year = 1926
+priority = -20
+[events.action]
+type = "street.modify"
+street = { id = "railroad", name = "Railroad Avenue", from = [-620, -155], to = [620, 155], kind = "transit_boulevard", level = 0 }
+
+[[events]]
+id = "plat-east"
+year = 1929
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "east", name = "East Bank", min = [30, 20], max = [480, 120], columns = 4, rows = 1, zoning = "mixed-use" }
+homes = true
+
+[[events]]
+id = "build-library"
+year = 1932
+priority = 1
+[events.action]
+type = "building.construct"
+id = "library"
+parcel = "depot:block:1:0:lot:2:0"
+profile = { name = "Municipal Library", use = "civic" }
+
+[[events]]
+id = "open-reading-room"
+year = 1933
+priority = 5
+[events.action]
+type = "business.open"
+id = "reading-room"
+name = "Lending Room"
+building = "library"
+services = ["library"]

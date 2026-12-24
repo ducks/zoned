@@ -1,0 +1,154 @@
+# The railway and a petition for a second road
+
+[[events]]
+id = "charter"
+year = 1890
+priority = -100
+description = "The first surveyor marks the origin with a borrowed umbrella."
+[events.action]
+type = "milestone"
+title = "Placeville is founded"
+
+[[events]]
+id = "lay-regional"
+year = 1890
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "regional", name = "Regional Railway", from = [-400, 135], to = [400, 135], kind = "railway", level = 1 }
+
+[[events]]
+id = "lay-main"
+year = 1890
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "main", name = "Main Street", from = [0, -150], to = [0, 220], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "lay-railroad"
+year = 1890
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "railroad", name = "Railroad Avenue", from = [-260, -65], to = [260, 65], kind = "transit_boulevard", level = 0 }
+
+[[events]]
+id = "plat-depot"
+year = 1890
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "depot", name = "Station Row", min = [-230, 20], max = [-30, 120], columns = 2, rows = 1, zoning = "mixed-use" }
+homes = false
+
+[[events]]
+id = "lay-approach"
+year = 1890
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "approach", name = "Station Approach", from = [-30, 120], to = [0, 120], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "build-ticket-hut"
+year = 1890
+priority = 1
+[events.action]
+type = "building.construct"
+id = "ticket-hut"
+parcel = "depot:block:0:0:lot:0:1"
+profile = { name = "Ticket Hut", use = "transportation" }
+
+[[events]]
+id = "build-post-office"
+year = 1890
+priority = 1
+[events.action]
+type = "building.construct"
+id = "post-office"
+parcel = "depot:block:1:0:lot:0:0"
+profile = { name = "Postal Rooms", use = "civic" }
+
+[[events]]
+id = "build-mainline-station"
+year = 1892
+priority = 1
+[events.action]
+type = "building.construct"
+id = "mainline-station"
+parcel = "depot:block:1:0:lot:1:1"
+profile = { name = "Placeville Railway Depot", use = "transportation" }
+
+[[events]]
+id = "build-storefront"
+year = 1893
+priority = 1
+[events.action]
+type = "building.construct"
+id = "storefront"
+parcel = "depot:block:0:0:lot:0:0"
+profile = { name = "Mercantile Building", use = "commercial" }
+
+[[events]]
+id = "open-general-store"
+year = 1893
+priority = 5
+[events.action]
+type = "business.open"
+id = "general-store"
+name = "Valley General Store"
+building = "storefront"
+services = ["grocery"]
+
+[[events]]
+id = "clear-hut"
+year = 1895
+[events.action]
+type = "building.demolish"
+building = "ticket-hut"
+
+[[events]]
+id = "plat-cottages"
+year = 1897
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "cottages", name = "Mill Cottages", min = [-470, 20], max = [-240, 120], columns = 2, rows = 1, zoning = "residential" }
+homes = true
+
+[[events]]
+id = "lay-lane"
+year = 1897
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "lane", name = "Mill Lane", from = [-240, 120], to = [-230, 120], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "build-assembly"
+year = 1901
+priority = 1
+[events.action]
+type = "building.construct"
+id = "assembly"
+parcel = "depot:block:0:0:lot:2:1"
+profile = { name = "Assembly Hall", use = "civic" }
+
+[[events]]
+id = "open-station-news"
+year = 1905
+priority = 5
+[events.action]
+type = "business.open"
+id = "station-news"
+name = "Station News"
+building = "mainline-station"
+services = ["news"]
+
+[[events]]
+id = "circle"
+year = 1909
+[events.action]
+type = "plaza.establish"
+plaza = { id = "general-purpose-circle", name = "General Purpose Circle", center = [0, 0], radius = 28 }

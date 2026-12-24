@@ -1,0 +1,95 @@
+# A shorter walk downtown
+
+[[events]]
+id = "centennial"
+year = 1990
+[events.action]
+type = "milestone"
+title = "Placeville celebrates its centennial"
+
+[[events]]
+id = "open-live-noods"
+year = 1994
+priority = 5
+[events.action]
+type = "business.open"
+id = "live-noods"
+name = "Live Noods"
+building = "diner"
+services = ["dining"]
+
+[[events]]
+id = "south-road"
+year = 1995
+priority = -30
+[events.action]
+type = "street.modify"
+street = { id = "quay", name = "Quay Road", from = [-250, -170], to = [-220, -170] }
+
+[[events]]
+id = "lay-south-west"
+year = 1995
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "south-west", name = "Market Steps", from = [-20, -170], to = [0, -170], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "plat-south"
+year = 1995
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "south", name = "South Market", min = [-220, -370], max = [-20, -170], columns = 2, rows = 2, zoning = "mixed-use" }
+homes = true
+
+[[events]]
+id = "close-station-news"
+year = 1998
+priority = -5
+[events.action]
+type = "business.close"
+business = "station-news"
+
+[[events]]
+id = "register"
+year = 2000
+[events.action]
+type = "milestone"
+entity = "mainline-station"
+title = "Union Station enters the municipal heritage register"
+
+[[events]]
+id = "packing-conversion"
+year = 2001
+[events.action]
+type = "building.change_use"
+building = "packing"
+use = "civic"
+
+[[events]]
+id = "open-arts"
+year = 2002
+priority = 5
+[events.action]
+type = "business.open"
+id = "arts"
+name = "Wharf Arts Centre"
+building = "packing"
+services = ["community"]
+
+[[events]]
+id = "plat-curve"
+year = 2004
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "curve", name = "The Curve", min = [-470, -140], max = [-30, -20], columns = 4, rows = 1, zoning = "mixed-use" }
+homes = true
+
+[[events]]
+id = "walking-plan"
+year = 2008
+[events.action]
+type = "policy.enact"
+policy = { id = "grocery-access", kind = "maximum_walk_time", destination = "grocery", version = 1, minutes = 15, severity = "warning" }

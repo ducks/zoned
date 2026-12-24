@@ -1,0 +1,90 @@
+# The last freight consignment and the first espresso
+
+[[events]]
+id = "close-freight"
+year = 1971
+priority = -5
+[events.action]
+type = "business.close"
+business = "freight"
+
+[[events]]
+id = "close-timber"
+year = 1972
+priority = -5
+[events.action]
+type = "business.close"
+business = "timber"
+
+[[events]]
+id = "open-mainline-coffee"
+year = 1974
+priority = 5
+[events.action]
+type = "business.open"
+id = "mainline-coffee"
+name = "Mainline Coffee"
+building = "mainline-station"
+services = ["coffee"]
+address = "124 Railroad Avenue"
+
+[[events]]
+id = "lift-spur"
+year = 1976
+[events.action]
+type = "street.remove"
+street = "spur"
+
+[[events]]
+id = "clear-warehouse"
+year = 1979
+[events.action]
+type = "building.demolish"
+building = "warehouse"
+
+[[events]]
+id = "wharf-plan"
+year = 1984
+description = "The former industrial waterfront is declared charming."
+[events.action]
+type = "district.rezone"
+district = "waterfront"
+zoning = "mixed-use"
+
+[[events]]
+id = "mill-conversion"
+year = 1985
+[events.action]
+type = "building.change_use"
+building = "mill"
+use = "commercial"
+
+[[events]]
+id = "rename-mill"
+year = 1986
+[events.action]
+type = "entity.rename"
+entity = "mill"
+name = "The Mill Arcade"
+
+[[events]]
+id = "market-moves"
+year = 1987
+[events.action]
+type = "business.relocate"
+business = "cooperative"
+building = "mill"
+
+[[events]]
+id = "wharf-square"
+year = 1988
+[events.action]
+type = "plaza.establish"
+plaza = { id = "wharf-square", name = "Wharf Square", center = [-425, -305], radius = 34 }
+
+[[events]]
+id = "remove-bypass"
+year = 1989
+[events.action]
+type = "street.remove"
+street = "bypass"

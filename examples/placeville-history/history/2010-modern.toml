@@ -1,0 +1,160 @@
+# Infill and a second opinion on walking
+
+[[events]]
+id = "plat-terrace"
+year = 2010
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "terrace", name = "East Terrace", min = [30, -140], max = [480, -20], columns = 4, rows = 1, zoning = "mixed-use" }
+homes = true
+
+[[events]]
+id = "lay-stairs"
+year = 2010
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "stairs", name = "Terrace Steps", from = [0, -140], to = [30, -140], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "open-grounds-crew"
+year = 2011
+priority = 5
+[events.action]
+type = "business.open"
+id = "grounds-crew"
+name = "Grounds Crew"
+building = "storefront"
+services = ["garden"]
+
+[[events]]
+id = "build-arcade"
+year = 2013
+priority = 1
+[events.action]
+type = "building.construct"
+id = "arcade"
+parcel = "depot:block:0:0:lot:0:1"
+profile = { name = "Station Arcade", use = "commercial" }
+
+[[events]]
+id = "open-runner-up"
+year = 2014
+priority = 5
+[events.action]
+type = "business.open"
+id = "runner-up"
+name = "Runner Up"
+building = "arcade"
+services = ["sports"]
+
+[[events]]
+id = "station-zone"
+year = 2015
+[events.action]
+type = "district.rezone"
+district = "depot"
+zoning = "commercial"
+
+[[events]]
+id = "open-general-purpose"
+year = 2016
+priority = 5
+[events.action]
+type = "business.open"
+id = "general-purpose"
+name = "General Purpose Design"
+building = "assembly"
+services = ["design"]
+
+[[events]]
+id = "ten-minute-plan"
+year = 2018
+[events.action]
+type = "policy.update"
+policy = { id = "grocery-access", kind = "maximum_walk_time", destination = "grocery", version = 1, minutes = 10, severity = "warning" }
+
+[[events]]
+id = "build-market"
+year = 2019
+priority = 1
+[events.action]
+type = "building.construct"
+id = "market"
+parcel = "depot:block:1:0:lot:2:1"
+profile = { name = "Market Hall", use = "commercial" }
+
+[[events]]
+id = "open-grocer"
+year = 2020
+priority = 5
+[events.action]
+type = "business.open"
+id = "grocer"
+name = "Circle Market"
+building = "market"
+services = ["grocery"]
+
+[[events]]
+id = "garden-plan"
+year = 2021
+[events.action]
+type = "district.rezone"
+district = "garden"
+zoning = "mixed-use"
+
+[[events]]
+id = "reuse-home"
+year = 2022
+[events.action]
+type = "building.change_use"
+building = "garden:block:3:0:lot:1:0:home"
+use = "commercial"
+
+[[events]]
+id = "east-grocery"
+year = 2023
+[events.action]
+type = "business.relocate"
+business = "grocer"
+building = "garden:block:3:0:lot:1:0:home"
+
+[[events]]
+id = "build-lab"
+year = 2025
+priority = 1
+[events.action]
+type = "building.construct"
+id = "lab"
+parcel = "depot:block:0:0:lot:1:1"
+profile = { name = "Acceptance Building", use = "commercial" }
+
+[[events]]
+id = "open-testing-in-production"
+year = 2026
+priority = 5
+[events.action]
+type = "business.open"
+id = "testing-in-production"
+name = "Testing in Production"
+building = "lab"
+services = ["technology"]
+
+[[events]]
+id = "certificate"
+year = 2026
+priority = 10
+[events.action]
+type = "milestone"
+entity = "lab"
+title = "Testing in Production receives its certificate of occupancy"
+
+[[events]]
+id = "name-garden-shop"
+year = 2022
+priority = 1
+[events.action]
+type = "entity.rename"
+entity = "garden:block:3:0:lot:1:0:home"
+name = "Garden Terrace Hall"

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zoned · Municipal atlas</title>
+<style>
+*{box-sizing:border-box}body{background:#14242b;color:#f2efe5;margin:0 auto;padding:1.2rem;max-width:1480px;font:16px Inter,system-ui,sans-serif}
+nav{display:flex;gap:1em;align-items:center;border-bottom:1px solid #607782;padding:1rem 0}input{accent-color:#f3775f;flex:1;min-width:40px}
+button{border:1px solid #d4d1c8;color:inherit;background:transparent;padding:.6rem;cursor:pointer;font-size:1rem}button:disabled{opacity:.35}
+output{font:700 2rem monospace}img{width:100%;display:block}aside{border-top:2px solid #c74530;padding-top:1em}
+p{margin:.4rem 0}ul{list-style:none;padding:0;columns:2;line-height:1.75}li{break-inside:avoid}small{color:#d4d1c8;letter-spacing:.1em}
+@media(max-width:680px){ul{columns:1}nav{gap:.4rem}button{padding:.4rem}}
+</style>
+<small>ZONED &nbsp; / &nbsp; HISTORICAL ATLAS</small>
+<nav><output id="date"></output><button id="back">Previous</button><input type="range" min="0" value="0" id="slider" aria-label="Survey year"><button id="next">Next</button></nav>
+<img id="sheet" alt="Historical survey"><aside aria-live="polite"><strong id="counts"></strong><p id="period"></p><ul id="notes"></ul></aside>
+<script>
+const frames=FRAMES_JSON;
+const el=id=>document.getElementById(id), slider=el('slider');
+slider.max=frames.length-1;
+function show(i){
+ const f=frames[i];
+ slider.value=i;el('date').textContent=f.year;el('sheet').src=f.file;
+ el('back').disabled=i===0;el('next').disabled=i===frames.length-1;
+ const count=(n,unit,ending='s')=>n+' '+unit+(n===1?'':ending);
+ el('counts').textContent=[count(f.buildings,'building'),count(f.businesses,'business','es'),count(f.districts,'district')].join(' · ');
+ el('period').textContent=i?'Events since the end of '+frames[i-1].year:'Founding year';
+ el('notes').replaceChildren(...f.events.map(text=>{const li=document.createElement('li');li.textContent=text;return li}));
+}
+slider.oninput=()=>show(+slider.value);
+el('back').onclick=()=>show(+slider.value-1);
+el('next').onclick=()=>show(+slider.value+1);
+show(0);
+</script></html>

@@ -256,7 +256,10 @@ pub(super) fn resolve(
                 return Err(Invalid("provide a milestone title".into()));
             }
             if let Some(id) = entity {
-                if !used.contains(id) {
+                if !used.contains(id)
+                    && !c.entities.contains_key(id)
+                    && !c.policies.iter().any(|p| p.id == *id)
+                {
                     return Err(Invalid(format!("unknown subject {id}")));
                 }
                 affected.insert(id.clone());
@@ -289,7 +292,10 @@ pub(super) fn resolve(
                 })
                 .map(|(k, v)| (k.clone(), v.clone()))
                 .collect();
-            if used.contains(&d.id) {
+            if used.contains(&d.id)
+                || c.entities.contains_key(&d.id)
+                || c.policies.iter().any(|p| p.id == d.id)
+            {
                 return Err(Invalid(format!("duplicate or retired district {}", d.id)));
             }
             generation::generate(vec![d.clone()], seed, &mut out);

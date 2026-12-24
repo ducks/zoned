@@ -77,7 +77,7 @@ fn run(cli: &Cli) -> Output {
             json(&r)
         } else {
             format!(
-                "{mode} through {} · {} years · {} events · {} snapshots\nEntities +{} ~{} -{}\n{}",
+                "{mode} through {} · {} years · {} events · {} snapshots\nEntities +{} ~{} -{} · {} final policy findings\n{}",
                 r.end,
                 r.years_advanced,
                 r.events_applied,
@@ -85,6 +85,10 @@ fn run(cli: &Cli) -> Output {
                 r.created,
                 r.modified,
                 r.removed,
+                r.policies
+                    .iter()
+                    .filter(|p| p.status != policy::Status::Pass)
+                    .count(),
                 r.fingerprint
             )
         });
@@ -92,8 +96,10 @@ fn run(cli: &Cli) -> Output {
     let h = Archive::open(root)?;
     match &cli.command {
         Command::Replay { verify } => {
+            if !verify {
+                return Ok(snapshot(&h.replay(h.current())?));
+            }
             let hash = h.verify()?;
-            let _ = verify;
             Ok(if cli.json {
                 json(
                     &serde_json::json!({"verified":true,"fingerprint":hash,"year":h.current(),"events":h.timeline().len()}),

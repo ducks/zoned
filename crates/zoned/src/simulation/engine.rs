@@ -23,6 +23,8 @@ pub struct Report {
     pub modified: usize,
     pub removed: usize,
     pub snapshots: Vec<Year>,
+    /// Blocking or warning findings on years where state changed.
+    pub findings: BTreeMap<Year, Vec<Id>>,
     pub policies: Vec<policy::Report>,
     pub fingerprint: String,
 }
@@ -163,6 +165,7 @@ impl Simulation {
         let previous = self.current;
         let first = self.log.len();
         let mut snapshots = vec![];
+        let mut findings = BTreeMap::new();
         while self.current != Some(target) {
             let year = match self.current {
                 Some(y) => y.advance(1)?,
@@ -176,6 +179,7 @@ impl Simulation {
                 let mut next = self.city.clone();
                 let mut records = Vec::with_capacity(count);
                 let mut created = BTreeSet::new();
+                let mut dirty = false;
                 for s in &batch[..count] {
                     let record = transition::resolve(
                         &next,
@@ -191,18 +195,35 @@ impl Simulation {
                         }
                     }
                     record.apply(&mut next).map_err(|e| s.error(e))?;
-                    if matches!(
-                        s.event.action,
+                    match &s.event.action {
                         Action::StreetRemove { .. }
-                            | Action::StreetEdit { .. }
-                            | Action::StreetAdd { .. }
-                            | Action::Establish { .. }
-                    ) {
-                        refresh(&mut next).map_err(|e| s.error(e))?;
+                        | Action::StreetEdit { .. }
+                        | Action::StreetAdd { .. }
+                        | Action::Establish { .. } => {
+                            // Reject intermediate overlaps and dangling entrances immediately.
+                            refresh(&mut next).map_err(|e| s.error(e))?;
+                            dirty = false;
+                        }
+                        Action::Construct { .. }
+                        | Action::Demolish { .. }
+                        | Action::Open { .. }
+                        | Action::Close { .. }
+                        | Action::Relocate { .. } => dirty = true,
+                        _ => (),
                     }
                     records.push(record);
                 }
-                refresh(&mut next).map_err(|e| batch[count - 1].error(e))?;
+                if dirty {
+                    refresh(&mut next).map_err(|e| batch[count - 1].error(e))?;
+                }
+                let failed: Vec<_> = policy::evaluate(&next)
+                    .into_iter()
+                    .filter(|r| r.status != policy::Status::Pass)
+                    .map(|r| r.policy.id)
+                    .collect();
+                if !failed.is_empty() {
+                    findings.insert(year, failed);
+                }
                 self.city = next;
                 self.used.extend(created);
                 self.log.extend(records);
@@ -240,6 +261,7 @@ impl Simulation {
             modified,
             removed,
             snapshots,
+            findings,
             policies: policy::evaluate(&self.city),
             fingerprint: fingerprint(target, &self.city),
         })

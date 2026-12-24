@@ -1,0 +1,25 @@
+schema_version = 1
+walking_mm_s = 1450
+
+[city]
+id = "placeville"
+name = "Placeville"
+seed = 42
+
+[boundary]
+min = [-650, -480]
+max = [650, 480]
+
+[simulation]
+start_year = 1890
+end_year = 2026
+tick = "year"
+snapshot_interval = 10
+event_files = [
+  "history/1890-founding.toml",
+  "history/1910-industry.toml",
+  "history/1940-expansion.toml",
+  "history/1970-reuse.toml",
+  "history/1990-renewal.toml",
+  "history/2010-modern.toml",
+]

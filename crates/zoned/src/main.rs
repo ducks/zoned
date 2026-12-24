@@ -56,6 +56,7 @@ enum Command {
     },
     /// Replay all committed events from genesis and check the state fingerprint
     Replay {
+        /// Compare the replayed fingerprint with the committed one instead of printing the city
         #[arg(long)]
         verify: bool,
     },

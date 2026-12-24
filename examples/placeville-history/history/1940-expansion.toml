@@ -1,0 +1,113 @@
+# Postwar housing and the parking question
+
+[[events]]
+id = "lay-east-link"
+year = 1941
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "east-link", name = "East Crossing", from = [0, 150], to = [20, 150], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "plat-orchards"
+year = 1946
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "orchards", name = "Orchard Heights", min = [20, 150], max = [470, 390], columns = 5, rows = 3, zoning = "residential" }
+homes = true
+
+[[events]]
+id = "lay-south-link"
+year = 1950
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "south-link", name = "South Crossing", from = [0, -170], to = [20, -170], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "plat-garden"
+year = 1950
+priority = -10
+[events.action]
+type = "district.establish"
+district = { id = "garden", name = "Garden Terrace", min = [20, -370], max = [470, -170], columns = 5, rows = 2, zoning = "residential" }
+homes = true
+
+[[events]]
+id = "parking"
+year = 1952
+[events.action]
+type = "milestone"
+title = "The municipal parking study is commissioned"
+
+[[events]]
+id = "build-diner"
+year = 1953
+priority = 1
+[events.action]
+type = "building.construct"
+id = "diner"
+parcel = "depot:block:0:0:lot:1:0"
+profile = { name = "Railway Lunch Room", use = "commercial" }
+
+[[events]]
+id = "open-lunch"
+year = 1954
+priority = 5
+[events.action]
+type = "business.open"
+id = "lunch"
+name = "The Brass Spoon"
+building = "diner"
+services = ["dining"]
+
+[[events]]
+id = "close-general-store"
+year = 1958
+priority = -5
+[events.action]
+type = "business.close"
+business = "general-store"
+
+[[events]]
+id = "open-cooperative"
+year = 1959
+priority = 5
+[events.action]
+type = "business.open"
+id = "cooperative"
+name = "Depot Cooperative"
+building = "storefront"
+services = ["grocery"]
+
+[[events]]
+id = "lay-bypass"
+year = 1960
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "bypass", name = "Western Bypass", from = [-550, -390], to = [-550, 400], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "lay-bypass-link"
+year = 1962
+priority = -20
+[events.action]
+type = "street.construct"
+street = { id = "bypass-link", name = "Truck Access", from = [-550, -170], to = [-490, -170], kind = "pedestrian", level = 0 }
+
+[[events]]
+id = "parking-again"
+year = 1966
+[events.action]
+type = "milestone"
+title = "The municipal parking study is commissioned again"
+
+[[events]]
+id = "close-lunch"
+year = 1968
+priority = -5
+[events.action]
+type = "business.close"
+business = "lunch"

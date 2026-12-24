@@ -81,7 +81,8 @@ fn draw(c: &City, theme: Theme, year: Option<simulation::Year>) -> String {
             }
         })
         .collect();
-    let height = 1040.max(590 + businesses.len() * 70);
+    let spacing = if year.is_some() { 45 } else { 70 };
+    let height = 1040.max(590 + businesses.len() * spacing);
     let date = year.map_or(String::new(), |y| format!(" · {y}"));
     let survey = year.map_or("01".into(), |y| y.to_string());
     let mut out = format!(
@@ -224,6 +225,9 @@ fn draw(c: &City, theme: Theme, year: Option<simulation::Year>) -> String {
             Entity::Street(s) if s.generated_by.is_none() => {
                 let (x, y) = v.xy(s.from);
                 let (u, b) = v.xy(s.to);
+                if year.is_some() && (u - x).hypot(b - y) < s.name.chars().count() as f64 * 16. {
+                    continue;
+                }
                 let angle = (b - y).atan2(u - x).to_degrees();
                 let angle = if angle > 90. {
                     angle - 180.
@@ -241,17 +245,41 @@ fn draw(c: &City, theme: Theme, year: Option<simulation::Year>) -> String {
     out.push_str("</g>\n<g id=\"establishments\">\n");
     for (i, b) in businesses.iter().enumerate() {
         let (x, y) = v.xy(b.at);
-        let line = 166 + i * 70;
+        let line = if year.is_some() {
+            144 + i * spacing
+        } else {
+            166 + i * spacing
+        };
+        let mut pin = marker(x, y, i + 1);
+        if year.is_some() {
+            let index = businesses[..i]
+                .iter()
+                .filter(|other| other.at == b.at)
+                .count();
+            pin = format!(
+                r#"<g transform="translate({x:.2} {:.2}) scale(.78)">{}</g>"#,
+                y + index as f64 * 25.,
+                marker(0., 0., i + 1)
+            );
+        }
         let address = if let Some(a) = &b.address {
             a.as_str()
+        } else if let Some(Entity::Building {
+            profile: Some(p), ..
+        }) = b.building.as_ref().and_then(|id| c.entities.get(id))
+        {
+            &p.name
         } else if let Entity::Street(s) = &c.entities[&b.street] {
             &s.name
         } else {
             ""
         };
-        writeln!(out,r#"<g id="business-{}">{}{}<text x="1284" y="{line}" font-size="19" font-weight="700">{}</text><text x="1284" y="{}" font-size="16" opacity=".78">{}</text></g>"#,b.id,marker(x,y,i+1),marker(1253.,line as f64,i+1),escape(&b.name),line+24,escape(address)).unwrap();
+        writeln!(out,r#"<g id="business-{}">{}{}<text x="1284" y="{line}" font-size="19" font-weight="700">{}</text><text x="1284" y="{}" font-size="16" opacity=".78">{}</text></g>"#,b.id,pin,marker(1253.,line as f64,i+1),escape(&b.name),line+if year.is_some(){19}else{24},escape(address)).unwrap();
     }
     let y = height - 438;
+    if year.is_some() {
+        writeln!(out,r#"<g id="other-uses" transform="translate(1238 {})"><rect width="34" height="16" fill="{RED}"/><text x="56" y="14" font-size="18">Nonresidential</text></g>"#,y+251).unwrap();
+    }
     let meters = [
         0.1, 0.2, 0.5, 1., 2., 5., 10., 20., 50., 100., 200., 500., 1000., 2000., 5000., 10000.,
         20000., 50000.,

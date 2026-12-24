@@ -1,4 +1,4 @@
-targets := help build release test check fmt lint bench docs examples placeville clean dist
+targets := help build release test check fmt lint bench docs examples placeville clean dist simulate placeville-history verify-history test-simulation bench-simulation
 .PHONY: $(targets)
 help:
 	@echo $(targets)
@@ -29,3 +29,15 @@ clean:
 dist: check release
 	mkdir -p dist
 	tar -czf dist/zoned-$$(rustc -vV | awk '/^host/ {print $$2}').tar.gz -C target/release zoned
+
+HISTORY := examples/placeville-history
+simulate:
+	cargo run --locked -- -C $(HISTORY) simulate
+verify-history: simulate
+	cargo run --locked -- -C $(HISTORY) replay --verify
+placeville-history: verify-history
+	cargo run --locked --example atlas -- $(HISTORY) dist/history
+test-simulation:
+	cargo test --locked --lib --test simulation --test history_cli
+bench-simulation:
+	cargo bench --locked --bench history
