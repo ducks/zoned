@@ -1,0 +1,8 @@
+[[events]]
+year = 2026
+id = "close-hill-steps"
+description = "The railway works close the pedestrian approach to North Hill."
+priority = 100
+[events.action]
+type = "street.remove"
+street = "north-link"

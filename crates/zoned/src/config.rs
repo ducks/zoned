@@ -88,6 +88,8 @@ pub struct Plaza {
 #[serde(deny_unknown_fields)]
 pub(crate) struct Input {
     pub(crate) schema_version: u32,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub(crate) population: Option<crate::population::Spec>,
     #[serde(skip_serializing)]
     pub(crate) simulation: Option<crate::simulation::Settings>,
     #[serde(default = "speed")]
@@ -127,6 +129,9 @@ pub fn parse(source: &str) -> Result<Config> {
 pub(crate) fn validate(mut c: Input) -> Result<Config> {
     if let Some(sim) = &c.simulation {
         sim.validate()?;
+    }
+    if let Some(p) = &mut c.population {
+        p.validate(c.simulation.as_ref())?;
     }
     if c.schema_version != 1 {
         return Err(Error::Invalid("expected schema_version = 1".into()));

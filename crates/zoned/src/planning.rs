@@ -10,6 +10,8 @@ use std::{
 
 #[derive(Default, Debug, Serialize)]
 pub struct Changes {
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub population: Option<population::Impact>,
     pub added: Vec<String>,
     pub removed: Vec<String>,
     pub modified: Vec<String>,
@@ -83,6 +85,21 @@ pub fn diff(before: Option<&str>, after: &str) -> Result<Changes> {
         .unwrap_or_else(|| object!({"entities":{}}));
     let b = read(after)?;
     let mut out = Changes::default();
+    if !a["population"].is_null() || !b["population"].is_null() {
+        let decode = |v: &Value| -> Result<Option<population::State>> {
+            if v["population"].is_null() {
+                return Ok(None);
+            }
+            let city: City =
+                serde_json::from_value(v.clone()).map_err(|e| Error::Invalid(e.to_string()))?;
+            population::verify(&city)?;
+            Ok(city.population)
+        };
+        out.population = Some(population::impact(
+            decode(&a)?.as_ref(),
+            decode(&b)?.as_ref(),
+        ));
+    }
     for k in ["boundary", "city", "walking_mm_s", "coordinates"] {
         if a[k] != b[k] {
             out.metadata.push(k.into())
@@ -169,7 +186,24 @@ fn proposal(before: Option<&str>, after: &str) -> Result<Plan> {
     })
 }
 pub fn plan(root: &Path, c: &City) -> FileResult<Plan> {
-    Ok(proposal(accepted(root)?.as_deref(), &snapshot(c))?)
+    let mut plan = proposal(accepted(root)?.as_deref(), &snapshot(c))?;
+    if c.population.is_some() {
+        let cfg = parse(&fs::read_to_string(root.join("Zoned.toml"))?)?;
+        let mut h = blake3::Hasher::new();
+        h.update(plan.token.as_bytes());
+        h.update(&serde_json::to_vec(&(&cfg.0, &cfg.0.simulation))?);
+        if cfg.0.simulation.is_some() {
+            h.update(&serde_json::to_vec(&simulation::load_schedule(
+                root, &cfg,
+            )?)?);
+            let m = root.join(".zoned/simulation/manifest.json");
+            if m.try_exists()? {
+                h.update(&fs::read(m)?);
+            }
+        }
+        plan.token = h.finalize().to_string();
+    }
+    Ok(plan)
 }
 pub fn apply(root: &Path, token: &str) -> FileResult<()> {
     let dir = root.join(".zoned");
@@ -179,13 +213,29 @@ pub fn apply(root: &Path, token: &str) -> FileResult<()> {
         .append(true)
         .open(dir.join("apply.lock"))?;
     lock.try_lock()?;
-    let c = compile(parse(&fs::read_to_string(root.join("Zoned.toml"))?)?)?;
-    if policy::evaluate(&c).iter().any(|r| r.blocks()) {
+    let config = parse(&fs::read_to_string(root.join("Zoned.toml"))?)?;
+    let _guard = if config.0.population.is_some() && config.0.simulation.is_some() {
+        fs::create_dir_all(dir.join("simulation"))?;
+        let f = File::options()
+            .append(true)
+            .create(true)
+            .open(dir.join("simulation/writer.lock"))?;
+        f.try_lock()?;
+        Some(f)
+    } else {
+        None
+    };
+    let c = preview(root, config)?;
+    if c.population
+        .as_ref()
+        .is_some_and(|p| p.stats().findings.iter().any(|f| f.blocks))
+        || policy::evaluate(&c).iter().any(|r| r.blocks())
+    {
         return Err("policy prevents acceptance".into());
     }
     let after = snapshot(&c);
     let before = accepted(root)?;
-    if proposal(before.as_deref(), &after)?.token != token {
+    if plan(root, &c)?.token != token {
         return Err("stale plan, run zoned plan again".into());
     }
     if before.as_deref() == Some(&after) {
@@ -213,4 +263,20 @@ fn write_new(path: &Path, data: &str) -> io::Result<()> {
     let mut f = File::create_new(path)?;
     f.write_all(data.as_bytes())?;
     f.sync_all()
+}
+
+/// A temporal population proposal is evaluated from source at its declared horizon.
+pub fn preview(root: &Path, config: Config) -> simulation::SimResult<City> {
+    if config.0.population.is_some()
+        && let Some(settings) = &config.0.simulation
+    {
+        let end = settings.end_year.ok_or_else(|| {
+            simulation::Failure::Invalid("set simulation.end_year for population proposals".into())
+        })?;
+        let events = simulation::load_schedule(root, &config)?;
+        let mut sim = simulation::Simulation::new(config, events)?;
+        sim.advance_to(end)?;
+        return Ok(sim.city().clone());
+    }
+    Ok(compile(config)?)
 }

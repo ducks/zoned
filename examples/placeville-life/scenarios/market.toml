@@ -1,0 +1,7 @@
+[[events]]
+year = 2026
+id = "market-closure"
+priority = 100
+[events.action]
+type = "business.close"
+business = "grocer"

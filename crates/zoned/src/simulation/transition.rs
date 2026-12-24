@@ -21,6 +21,8 @@ impl Change {
 #[derive(Debug, Clone, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub struct Applied {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub population: Option<Box<population::Delta>>,
     pub schema: u32,
     pub sequence: u64,
     pub year: Year,
@@ -36,6 +38,9 @@ pub struct Applied {
 }
 impl Applied {
     pub(super) fn apply(&self, c: &mut City) -> SimResult<()> {
+        if let Some(d) = &self.population {
+            d.apply(c)?;
+        }
         for (id, change) in &self.changes {
             let exists = c.entities.contains_key(id) || c.policies.iter().any(|p| p.id == *id);
             if exists == change.creates() {
@@ -154,6 +159,7 @@ fn normalize(c: &City, action: &Action) -> SimResult<config::Input> {
     let mut raw = config::Input {
         schema_version: 1,
         simulation: None,
+        population: None,
         walking_mm_s: c.walking_mm_s,
         city: c.city.clone(),
         boundary: Rect {
@@ -609,6 +615,7 @@ pub(super) fn resolve(
         }
     }
     Ok(Applied {
+        population: None,
         schema: SCHEMA,
         sequence,
         year: s.event.year,

@@ -133,7 +133,9 @@ impl Archive {
             last = Some(obj.year);
             let mut previous = None;
             for e in batch {
-                if e.schema != SCHEMA
+                if e.population.as_ref().is_some_and(|d| {
+                    d.updates.frame.model != population::MODEL || d.updates.frame.year != e.year
+                }) || e.schema != SCHEMA
                     || e.year != obj.year
                     || e.sequence != log.len() as u64 + 1
                     || !ids.insert(e.id.clone())
@@ -249,7 +251,12 @@ impl Archive {
     }
     /// Verify independent replay, without relying on any cached state.
     pub fn verify(&self) -> SimResult<String> {
-        let hash = fingerprint(self.current(), &self.replay(self.current())?);
+        let mut city = self.genesis.clone();
+        for batch in self.log.chunk_by(|a, b| a.year == b.year) {
+            engine::forward(&mut city, batch)?;
+            population::verify(&city)?;
+        }
+        let hash = fingerprint(self.current(), &city);
         if hash != self.meta.fingerprint {
             return Err(Failure::Corrupt(
                 "replayed state fingerprint differs from manifest".into(),
@@ -319,6 +326,7 @@ pub fn simulate(root: &Path, run: Run) -> SimResult<Report> {
             return Err(Failure::Corrupt("current fingerprint differs".into()));
         }
         let mut sim = Simulation::initialize(archive.genesis, settings, events)?;
+        sim.population = config.0.population;
         sim.resume(city, m.current, archive.log)?;
         let prefix = archive.prefixes[m.sequence].clone();
         (sim, archive.meta, prefix)

@@ -1,0 +1,16 @@
+[[events]]
+year = 2026
+id = "extend-bank"
+priority = 100
+[events.action]
+type = "district.establish"
+district = { id="bank", name="East Bank Annex", min=[500,170], max=[620,390], columns=1, rows=2, zoning="residential" }
+homes = true
+
+[[events]]
+year = 2026
+id = "connect-bank"
+priority = 101
+[events.action]
+type = "street.construct"
+street = { id="bank-link", name="Bank Passage", from=[470,390], to=[500,390], kind="pedestrian" }

@@ -11,9 +11,9 @@ type Output = std::result::Result<String, Box<dyn std::error::Error>>;
 pub struct Range {
     /// State after all events of this year
     #[arg(long, conflicts_with = "from")]
-    year: Option<Year>,
+    pub year: Option<Year>,
     #[arg(long, requires = "to")]
-    from: Option<Year>,
+    pub from: Option<Year>,
     #[arg(long, requires = "from")]
     to: Option<Year>,
     /// Positive sampling interval. The ending year is always included
@@ -21,7 +21,7 @@ pub struct Range {
     step: Option<u16>,
 }
 impl Range {
-    fn limits(&self, h: &Archive) -> (Year, Year, u16) {
+    pub fn limits(&self, h: &Archive) -> (Year, Year, u16) {
         let start = self.year.or(self.from).unwrap_or(h.current());
         (start, self.to.unwrap_or(start), self.step.unwrap_or(1))
     }
@@ -156,6 +156,41 @@ fn run(cli: &Cli) -> Output {
             })
         }
         Command::History { entity, year } => {
+            let id = Id(entity.clone());
+            let y = year.unwrap_or(h.current());
+            if h.timeline()
+                .iter()
+                .any(|e| e.population.is_some() && e.affected.contains(&id))
+            {
+                h.check(y)?;
+                let rows = population::history(h.timeline(), &id, y);
+                if rows.is_empty() {
+                    return Err("not born, arrived or formed by that year".into());
+                }
+                return Ok(if cli.json {
+                    json(&rows)
+                } else {
+                    rows.iter()
+                        .map(|e| {
+                            format!(
+                                "{} {} {} · {} → {} · {} {}",
+                                e.year,
+                                e.subject,
+                                e.kind,
+                                e.before.as_ref().map_or("–", |v| &v.0),
+                                e.after.as_ref().map_or("–", |v| &v.0),
+                                e.reason,
+                                e.cause
+                                    .iter()
+                                    .map(ToString::to_string)
+                                    .collect::<Vec<_>>()
+                                    .join(", ")
+                            )
+                        })
+                        .collect::<Vec<_>>()
+                        .join("\n")
+                });
+            }
             let v = h.history(&Id(entity.clone()), year.unwrap_or(h.current()))?;
             Ok(if cli.json {
                 json(&v)

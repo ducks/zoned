@@ -4,6 +4,7 @@ pub mod generation;
 pub mod network;
 pub mod planning;
 pub mod policy;
+pub mod population;
 pub mod render;
 pub mod simulation;
 pub use config::*;
@@ -48,6 +49,8 @@ pub enum Entity {
 }
 #[derive(Serialize, Deserialize, Debug, Clone)]
 pub struct City {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub population: Option<population::State>,
     pub walking_mm_s: i64,
     pub policies: Vec<Policy>,
     pub edges: Vec<network::Edge>,
@@ -78,7 +81,8 @@ pub fn compile(config: Config) -> Result<City> {
     generation::validate_footprints(&entities)?;
     let input = config.0;
     let edges = network::construct(&entities)?;
-    Ok(City {
+    let mut city = City {
+        population: None,
         edges,
         walking_mm_s: input.walking_mm_s,
         policies: input.policies,
@@ -87,7 +91,13 @@ pub fn compile(config: Config) -> Result<City> {
         city: input.city,
         boundary: input.boundary,
         entities,
-    })
+    };
+    if input.simulation.is_none()
+        && let Some(spec) = input.population
+    {
+        population::advance(&city, &spec, spec.reference_year, &[])?.apply(&mut city)?;
+    }
+    Ok(city)
 }
 
 pub fn json(value: &impl Serialize) -> String {
@@ -114,6 +124,9 @@ pub fn artifacts(city: &City) -> BTreeMap<&'static str, String> {
         ("map.svg", render::svg(city)),
     ]);
     files.insert("report.json", json(&reports));
+    if let Some(p) = &city.population {
+        files.insert("population-report.json", json(&p.stats()));
+    }
     let hashes: BTreeMap<_, _> = files
         .iter()
         .map(|(k, v)| (*k, blake3::hash(v.as_bytes()).to_string()))

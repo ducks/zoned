@@ -2,6 +2,7 @@ use super::*;
 
 /// A clock before its first tick has no committed year.
 pub struct Simulation {
+    pub(super) population: Option<population::Spec>,
     pub(super) genesis: City,
     pub(super) city: City,
     pub(super) settings: Settings,
@@ -85,8 +86,11 @@ impl Simulation {
             .simulation
             .clone()
             .ok_or_else(|| Invalid("add [simulation] with start_year to Zoned.toml".into()))?;
+        let spec = config.0.population.clone();
         let genesis = compile(config)?;
-        Self::initialize(genesis, settings, events)
+        let mut sim = Self::initialize(genesis, settings, events)?;
+        sim.population = spec;
+        Ok(sim)
     }
     pub fn initialize(
         genesis: City,
@@ -97,6 +101,7 @@ impl Simulation {
         let seed = settings.seed.unwrap_or(genesis.city.seed);
         let used = known(&genesis);
         Ok(Self {
+            population: None,
             city: genesis.clone(),
             genesis,
             seed,
@@ -127,10 +132,11 @@ impl Simulation {
     }
     pub(super) fn resume(&mut self, city: City, current: Year, log: Vec<Applied>) -> SimResult<()> {
         let prefix = &self.schedule[..self.schedule.partition_point(|s| s.event.year <= current)];
-        if prefix.len() != log.len() {
+        let authored = log.iter().filter(|e| e.population.is_none());
+        if prefix.len() != authored.clone().count() {
             return Err(Failure::Drift(format!("event count through {current}")));
         }
-        for (s, e) in prefix.iter().zip(&log) {
+        for (s, e) in prefix.iter().zip(authored) {
             if digest(s) != e.definition {
                 return Err(Failure::Drift(format!("event {} in {}", e.id, e.year)));
             }
@@ -172,9 +178,13 @@ impl Simulation {
                 None => self.settings.start_year,
             };
             let start = self.log.len();
-            let batch = &self.schedule[start..];
+            let batch = &self.schedule[self.schedule.partition_point(|s| s.event.year < year)..];
             let count = batch.partition_point(|s| s.event.year == year);
-            if count > 0 {
+            let spec = self
+                .population
+                .as_ref()
+                .filter(|s| s.reference_year <= year);
+            if count > 0 || spec.is_some() {
                 // Stage just the live city, never the accumulated log. Commit only after all events succeed.
                 let mut next = self.city.clone();
                 let mut records = Vec::with_capacity(count);
@@ -216,11 +226,39 @@ impl Simulation {
                 if dirty {
                     refresh(&mut next).map_err(|e| batch[count - 1].error(e))?;
                 }
-                let failed: Vec<_> = policy::evaluate(&next)
+                if let Some(spec) = spec {
+                    let delta = population::advance(&next, spec, year, &records)?;
+                    delta.apply(&mut next)?;
+                    records.push(Applied {
+                        schema: SCHEMA,
+                        sequence: (start + records.len() + 1) as u64,
+                        year,
+                        priority: i32::MAX,
+                        id: Id(format!("~life:{year}")),
+                        source: "life-v1".into(),
+                        kind: "population.year".into(),
+                        description: None,
+                        summary: format!("{} life events", delta.events.len()),
+                        definition: digest(&(population::MODEL, spec, year)),
+                        affected: delta.events.iter().map(|e| e.subject.clone()).collect(),
+                        changes: BTreeMap::new(),
+                        population: Some(Box::new(delta)),
+                    });
+                }
+                let mut failed: Vec<_> = policy::evaluate(&next)
                     .into_iter()
                     .filter(|r| r.status != policy::Status::Pass)
                     .map(|r| r.policy.id)
                     .collect();
+                if let Some(p) = &next.population {
+                    failed.extend(
+                        p.stats()
+                            .findings
+                            .into_iter()
+                            .filter(|f| f.status == "fail")
+                            .map(|f| f.policy.id),
+                    );
+                }
                 if !failed.is_empty() {
                     findings.insert(year, failed);
                 }
