@@ -8,17 +8,115 @@ button{border:1px solid #d4d1c8;color:inherit;background:transparent;padding:.6r
 output{font:700 2rem monospace}img{width:100%;display:block}aside{border-top:2px solid #c74530;padding-top:1em}
 p{margin:.4rem 0}ul{list-style:none;padding:0;columns:2;line-height:1.75}li{break-inside:avoid}small{color:#d4d1c8;letter-spacing:.1em}
 @media(max-width:680px){ul{columns:1}nav{gap:.4rem}button{padding:.4rem}}
+body.light{color:#14242b;background:#f2efe5}body.light small{color:#233e4b}body.light button{border-color:#233e4b}
+figure{margin:0;position:relative}canvas{position:absolute;inset:0;width:100%;height:100%}
+select,#find{padding:.5rem;font:inherit;max-width:100%;background:#f2efe5;color:#14242b;border:1px solid #607782}
+#controls{line-height:1.5;padding:.5rem 0}#details,#changes{overflow-wrap:anywhere}#summary{font-weight:bold}
+#changes,#legend{font:14px/1.5 monospace}#legend{margin-left:.6rem}
+@media(max-width:680px){nav{flex-wrap:wrap}#legend{display:block;margin:0}}
 </style>
 <small>ZONED &nbsp; / &nbsp; HISTORICAL ATLAS</small>
-<nav><output id="date"></output><button id="back">Previous</button><input type="range" min="0" value="0" id="slider" aria-label="Survey year"><button id="next">Next</button></nav>
-<img id="sheet" alt="Historical survey"><aside aria-live="polite"><strong id="counts"></strong><p id="period"></p><ul id="notes"></ul></aside>
+<nav><output id="date"></output><button id="back">Previous</button><input type="range" min="0" value="0" id="slider" aria-label="Survey year"><button id="next">Next</button><button id="theme">Light sheet</button></nav>
+<section hidden id="controls">
+<p id="summary"></p>
+<select aria-label="Layer" id="mode"><option value="off">Survey</option><option value="density" selected>Population</option><option value="occupied">Occupancy</option><option value="vacant">Vacancies</option><option value="jobs">Employees</option><option value="positions">Positions</option><option value="access">Grocery gaps</option><option value="displaced">Displacement</option></select>
+<input type="search" id="find" list="matches" aria-label="Resident name or entity ID" placeholder="Resident or entity ID"><datalist id="matches"></datalist><span id="legend"></span>
+<div aria-live="polite"><p id="details"></p><div id="changes"></div></div></section>
+<figure><img id="sheet" alt="Historical survey"><canvas width="1600" height="1040" id="layer"></canvas></figure><aside aria-live="polite"><strong id="counts"></strong><p id="period"></p><ul id="notes"></ul></aside>
 <script>
 const frames=FRAMES_JSON;
 const el=id=>document.getElementById(id), slider=el('slider');
 slider.max=frames.length-1;
+const people=frames.some(f=>f.life), canvas=el('layer'), pen=canvas.getContext('2d');
+let data={}, past=[], light=false;
+try{light=localStorage.getItem('survey-theme')==='light'}catch{}
+function theme(){
+ document.body.classList.toggle('light',light);
+ el('theme').textContent=light?'Dark sheet':'Light sheet';
+ el('sheet').src=(light?'light-':'')+frames[+slider.value].file;
+}
+el('theme').onclick=()=>{light=!light;try{localStorage.setItem('survey-theme',light?'light':'dark')}catch{}theme();paint()};
+const rows=prefix=>Object.keys(data).filter(k=>k.startsWith(prefix+'/')).map(k=>[k.slice(2),data[k]]);
+function life(i){
+ data={};past=[];
+ for(const f of frames.slice(0,i+1)){
+  if(!f.life)continue;
+  for(const [k,v] of Object.entries(f.life.delta))if(v)data[k]=v;else delete data[k];
+  past.push(...f.life.events);
+ }
+ el('controls').hidden=!people;
+ el('summary').textContent=frames[i].life?.summary||(people?'Census has not started':'');
+ const options=[...rows('p').map(([k,x])=>[k,x[0]]),...rows('j').map(([k,x])=>[k,x[2]]),...rows('b').map(([k,x])=>[k,x[3]||'Building'])];
+ el('matches').replaceChildren(...options.map(([k,x])=>new Option(x,k)));
+ paint();
+}
+function paint(){
+ pen.clearRect(0,0,canvas.width,canvas.height);
+ if(!people)return;
+ const red=light?'#ae3625':'#ff896b',blue=light?'#00746d':'#66efd5';
+ const mode=el('mode').value, query=el('find').value.trim().toLowerCase();
+ const citizens=rows('p'), homes=rows('h'), jobs=rows('j'), buildings=rows('b');
+ const selected=[...citizens,...jobs,...buildings].find(([k])=>k===query)||citizens.find(([k,x])=>query&&x[0].toLowerCase().includes(query));
+ const dot=(pos,n,color)=>{
+  if(!pos||!n)return;
+  pen.beginPath();pen.arc(...pos,Math.min(17,3+Math.sqrt(n)*2),0,2*Math.PI);
+  pen.fillStyle=color;pen.fill();pen.lineWidth=1.6;pen.strokeStyle=light?'#fff':'#14242b';pen.stroke();
+ };
+ const groups=id=>homes.filter(([,h])=>h[0]===id);
+ const atHome=id=>citizens.filter(([,x])=>data['h/'+x[2]]?.[0]===id);
+ const staff=id=>citizens.filter(([,x])=>x[3]===id);
+ const displaced=(frames[+slider.value].life?.events||[]).filter(e=>e[2]==='displaced');
+ for(const [id,[pt,units]] of buildings){
+  const groupsHere=groups(id);
+  if(mode==='occupied')dot(pt,groupsHere.length,blue);
+  if(mode==='vacant')dot(pt,units-groupsHere.length,red);
+  if(mode==='density')dot(pt,atHome(id).length,blue);
+  if(mode==='access')dot(pt,atHome(id).filter(([,x])=>!data['h/'+x[2]][1]).length,red);
+ }
+ if(mode==='jobs'||mode==='positions')for(const [id,[pt,n]] of jobs)dot(pt,mode==='jobs'?staff(id).length:n,blue);
+ if(mode==='displaced')for(const e of displaced)dot(data['b/'+e[3]]?.[0]||data['b/'+e[4]]?.[0],2,red);
+ el('legend').textContent=({off:'Base survey',occupied:'Occupied units',vacant:'Vacant units',density:'Residents per building',jobs:'Filled positions',positions:'Job capacity',access:'Residents without a grocery destination at known homes',displaced:displaced.length+' displacements since previous sheet · surviving sites'})[mode]+(mode==='off'?'':' · larger circles indicate more');
+ let info=query?'No active match this year.':'Select a resident or click a building to inspect this year.';
+ let history=[];
+ if(selected){
+  const [id,x]=selected;const business=k=>data['j/'+k]?.[2]||'none';
+  if(data['p/'+id]){
+   const [name,born,h,work,cafe,status,seconds]=x;
+   const [home,store,t,reason,food]=data['h/'+h];
+   info=name+' · age '+(frames[+slider.value].year-born)+' · '+h+' · '+(home||reason)+' · '+status+' · work '+business(work)+(work?' ('+seconds+' s)':'')+' · grocery '+(store?business(store)+' ('+t+' s)':food)+' · coffee '+business(cafe);
+   for(const k of [cafe,work,store]){
+    const route=data['r/'+home+'/'+k];if(!route)continue;
+    pen.beginPath();route.forEach(([a,b],i)=>i?pen.lineTo(a,b):pen.moveTo(a,b));
+    pen.strokeStyle=k===work?red:blue;pen.lineWidth=5;pen.stroke();dot(data['j/'+k][0],12,k===work?red:blue);
+   }
+   dot(data['b/'+home]?.[0],15,red);
+   el('legend').textContent+=' · coral home/work · teal services · walking routes';
+   let group=null;
+   for(const e of past){if(e[1]===id&&['arrived','born','membership'].includes(e[2]))group=e[4];if(e[1]===id||e[1]===group)history.push(e)}
+  }else{
+   const names=list=>list.map(([,v])=>v[0]).join(', ')||'none';
+   const tenants=groups(id);
+   info=data['b/'+id]?(x[3]||id)+' · '+tenants.length+'/'+x[1]+' units · '+x[2]+' places/unit · '+tenants.map(([h])=>h).join(', ')+' · residents '+names(atHome(id)):'';
+   for(const [k,v] of jobs)if(k===id||v[3]===id)info+=' '+v[2]+' · '+staff(k).length+'/'+v[1]+' positions · '+names(staff(k));
+   dot(x[0],14,red);history=past.filter(e=>e[3]===id||e[4]===id);
+  }
+ }
+ el('details').textContent=info;
+ el('changes').textContent=history.slice(-5).map(e=>e[0]+' '+e[1]+' '+e[2]+' '+e[5].join(', ')).join('  /  ');
+}
+canvas.onclick=e=>{
+ const r=canvas.getBoundingClientRect(),x=(e.clientX-r.left)*1600/r.width,y=(e.clientY-r.top)*canvas.height/r.height;
+ let key='',distance=26;
+ for(const [id,[pt]] of [...rows('b'),...rows('j')]){
+ const d=Math.hypot(pt[0]-x,pt[1]-y);if(d<distance){key=id;distance=d}
+ }
+ el('find').value=key;paint()
+};
+el('mode').onchange=paint;el('find').oninput=paint;
+
 function show(i){
  const f=frames[i];
- slider.value=i;el('date').textContent=f.year;el('sheet').src=f.file;
+ slider.value=i;el('date').textContent=f.year;canvas.height=Math.max(1040,590+45*f.businesses);theme();life(i);
  el('back').disabled=i===0;el('next').disabled=i===frames.length-1;
  const count=(n,unit,ending='s')=>n+' '+unit+(n===1?'':ending);
  el('counts').textContent=[count(f.buildings,'building'),count(f.businesses,'business','es'),count(f.districts,'district')].join(' · ');
@@ -28,5 +126,5 @@ function show(i){
 slider.oninput=()=>show(+slider.value);
 el('back').onclick=()=>show(+slider.value-1);
 el('next').onclick=()=>show(+slider.value+1);
-show(0);
+show(people?frames.length-1:0);
 </script></html>

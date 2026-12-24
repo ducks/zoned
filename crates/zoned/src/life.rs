@@ -172,7 +172,7 @@ fn run(cli: &Cli) -> Output {
                 .unwrap_or_default();
             let trace = if matches!(cli.command, Command::Explain { .. }) {
                 Some(
-                    obj!({"job":"Keep eligible jobs first. Otherwise minimize seconds + excess seconds - floor(annual_cents/10000) × income_weight. Break ties by ID.","housing":"Incumbents, orders, displaced, then seeded priority and smallest fit.","disruption":"See history for previous assignments","priority_draw":life::draw(p.frame.seed,&c.city.id,&id,y,"employment")}),
+                    obj!({"job":"Keep eligible jobs first. Otherwise minimize seconds + excess seconds - floor(annual_cents/10000) × income_weight. Break ties by ID.","housing":"Incumbents, orders, displaced, then seeded priority and smallest fit.","disruption":"See history for previous assignments","employment_queue_key":life::draw(p.frame.seed,&c.city.id,&id,y,"employment"),"housing_queue_key":x.household.as_ref().map(|h|life::draw(p.frame.seed,&c.city.id,h,home.and_then(|v|v.since).unwrap_or(y),"housing"))}),
                 )
             } else {
                 None

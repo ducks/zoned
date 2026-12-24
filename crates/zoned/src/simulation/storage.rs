@@ -254,6 +254,13 @@ impl Archive {
         let mut city = self.genesis.clone();
         for batch in self.log.chunk_by(|a, b| a.year == b.year) {
             engine::forward(&mut city, batch)?;
+            if let Some(p) = &city.population {
+                let batch_year = batch[0].year;
+                if p.frame.year != batch_year || batch.last().is_none_or(|e| e.population.is_none())
+                {
+                    return Err(Failure::Corrupt(format!("missing Life tick {batch_year}")));
+                }
+            }
             population::verify(&city)?;
         }
         let hash = fingerprint(self.current(), &city);

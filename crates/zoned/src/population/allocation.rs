@@ -45,18 +45,21 @@ impl<'a> Routes<'a> {
             return fail("no_origin");
         };
         let mut reason = "no_provider";
+        let mut screened = Screening::default();
         let mut best = None;
         for (id, job) in options {
             if pin.is_some_and(|p| p != id) {
                 continue;
             }
             if job.positions == 0 {
+                screened.full += 1;
                 if reason == "no_provider" {
                     reason = "full"
                 }
                 continue;
             }
             let Some(seconds) = self.time(home, id) else {
+                screened.disconnected += 1;
                 if reason != "mandatory_limit" {
                     reason = "unreachable"
                 }
@@ -64,9 +67,11 @@ impl<'a> Routes<'a> {
             };
             let over = (seconds - i64::from(pref.minutes) * 60).max(0);
             if pref.strict && over > 0 {
+                screened.over_limit += 1;
                 reason = "mandatory_limit";
                 continue;
             }
+            screened.eligible += 1;
             let same = previous.destination.as_ref() == Some(id);
             let score = seconds + over
                 - i64::from(job.annual_cents / 10000) * i64::from(pref.income_weight)
@@ -81,9 +86,13 @@ impl<'a> Routes<'a> {
             }
         }
         let Some((score, id, seconds, same, over)) = best else {
-            return fail(reason);
+            return Choice {
+                screened,
+                ..fail(reason)
+            };
         };
         Choice {
+            screened,
             destination: Some(id.clone()),
             seconds: Some(seconds),
             since: if same { previous.since } else { Some(year) },

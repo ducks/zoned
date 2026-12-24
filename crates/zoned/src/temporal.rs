@@ -99,7 +99,12 @@ fn run(cli: &Cli) -> Output {
                     r.policies
                         .iter()
                         .filter(|p| p.status != policy::Status::Pass)
-                        .count(),
+                        .count()
+                        + r.census.as_ref().map_or(0, |s| s
+                            .findings
+                            .iter()
+                            .filter(|f| f.status == "fail")
+                            .count()),
                     "final policy finding"
                 ),
                 r.fingerprint

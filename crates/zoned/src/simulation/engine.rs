@@ -27,6 +27,8 @@ pub struct Report {
     /// Blocking or warning findings on years where state changed.
     pub findings: BTreeMap<Year, Vec<Id>>,
     pub policies: Vec<policy::Report>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub census: Option<population::Stats>,
     pub fingerprint: String,
 }
 pub fn fingerprint(year: Year, city: &City) -> String {
@@ -227,6 +229,15 @@ impl Simulation {
                     refresh(&mut next).map_err(|e| batch[count - 1].error(e))?;
                 }
                 if let Some(spec) = spec {
+                    if self.settings.end_year == Some(year) {
+                        for id in spec.homes.keys().chain(spec.jobs.keys()) {
+                            if !self.used.contains(id) && !created.contains(id) {
+                                return Err(Invalid(format!(
+                                    "unknown population capacity target {id} through {year}"
+                                )));
+                            }
+                        }
+                    }
                     let delta = population::advance(&next, spec, year, &records)?;
                     delta.apply(&mut next)?;
                     records.push(Applied {
@@ -301,6 +312,7 @@ impl Simulation {
             snapshots,
             findings,
             policies: policy::evaluate(&self.city),
+            census: self.city.population.as_ref().map(population::State::stats),
             fingerprint: fingerprint(target, &self.city),
         })
     }

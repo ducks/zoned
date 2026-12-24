@@ -251,7 +251,15 @@ pub enum Labor {
     Retired,
 }
 #[derive(Clone, Debug, Deserialize, Serialize, PartialEq, Default)]
+pub struct Screening {
+    pub full: u32,
+    pub disconnected: u32,
+    pub over_limit: u32,
+    pub eligible: u32,
+}
+#[derive(Clone, Debug, Deserialize, Serialize, PartialEq, Default)]
 pub struct Choice {
+    pub screened: Screening,
     pub destination: Option<Id>,
     pub seconds: Option<i64>,
     pub since: Option<Year>,
@@ -316,6 +324,7 @@ pub struct Flow {
 #[derive(Clone, Debug, Deserialize, Serialize, PartialEq)]
 pub struct Frame {
     pub model: u16,
+    pub retirement: u16,
     pub year: Year,
     pub seed: u64,
     pub walking_minutes: u16,
@@ -338,6 +347,7 @@ pub struct Delta {
 }
 #[derive(Clone, Debug, Deserialize, Serialize)]
 pub struct Event {
+    pub id: Id,
     pub year: Year,
     pub subject: Id,
     pub kind: String,

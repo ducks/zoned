@@ -269,18 +269,27 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
                     before
                         .iter()
                         .chain(&after)
-                        .any(|id| e.affected.contains(id))
+                        .any(|id| e.changes.contains_key(id) && e.kind != "entity.rename")
                         || matches!(
                             e.kind.as_str(),
                             "street.construct"
                                 | "street.remove"
                                 | "street.modify"
                                 | "district.establish"
-                        ) && kind.contains("route")
+                        ) && matches!(
+                            kind,
+                            "coffee"
+                                | "employment"
+                                | "grocery"
+                                | "grocery_route"
+                                | "commute_route"
+                                | "coffee_route"
+                        )
                 })
                 .map(|e| e.id.clone())
                 .collect();
             events.push(Event {
+                id: Id(format!("life:{y}:{kind}:{subject}")),
                 year: y,
                 subject: subject.clone(),
                 kind: kind.into(),
@@ -342,13 +351,23 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
                 emit(
                     id,
                     if before == now.destination {
-                        "route"
+                        if kind == "employment" {
+                            "commute_route"
+                        } else {
+                            "coffee_route"
+                        }
                     } else {
                         kind
                     },
                     before,
                     now.destination.clone(),
-                    &now.reason,
+                    if x.status != Status::Resident {
+                        "inactive"
+                    } else if x.labor == Labor::Retired && kind == "employment" {
+                        "retirement_age"
+                    } else {
+                        &now.reason
+                    },
                 );
             }
         }
@@ -436,6 +455,7 @@ pub fn advance(c: &City, s: &Spec, y: Year, records: &[simulation::Applied]) -> 
     }
     let frame = Frame {
         model: MODEL,
+        retirement: s.assumptions.retirement,
         year: y,
         seed: s.seed.unwrap_or(c.city.seed),
         walking_minutes: s.assumptions.walking_minutes,

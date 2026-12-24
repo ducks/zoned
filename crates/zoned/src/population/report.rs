@@ -251,6 +251,9 @@ pub fn verify(c: &City) -> Result<()> {
 }
 pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
     let y = p.frame.year;
+    if c.walking_mm_s <= 0 {
+        return Err(Invalid("invalid walking speed".into()));
+    }
     let fail = |id: &Id, reason: &str| Invalid(format!("Life {y} · {id} · {reason}"));
     let mut used = BTreeSet::new();
     let mut jobs = BTreeMap::new();
@@ -312,6 +315,22 @@ pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
         check(id, h, &h.grocery, Some("grocery"))?;
     }
     for (id, x) in &p.citizens {
+        if x.status == Status::Resident {
+            let age = x.age(y);
+            let appropriate = if age >= p.frame.retirement {
+                x.labor == Labor::Retired
+            } else if age < 18 || !x.preferences.participates {
+                x.labor == Labor::Outside
+            } else {
+                matches!(x.labor, Labor::Seeking | Labor::Employed)
+            };
+            if !appropriate {
+                return Err(fail(
+                    id,
+                    "employment inconsistent with age or participation",
+                ));
+            }
+        }
         if c.entities.contains_key(id)
             || x.born > x.arrived
             || x.arrived > y
