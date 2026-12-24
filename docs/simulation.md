@@ -46,7 +46,7 @@ Archive opening verifies the manifest, genesis, every committed log checksum, sc
 
 On resume, normalized initial inputs, start, effective seed and the entire schedule through the last completed year must match. Comments, whitespace, unordered declarations and sorted service sets are immaterial. Moving an event between files, editing its notes, deleting a past event or inserting one in a previously empty year changes history. The end bound can change if it still covers committed time and all scheduled events. Future additions and edits are allowed. Read-only queries require no current source files.
 
-build, inspect without a year, validate, plan and apply still concern the declarative design. plan and apply use .zoned/state.json. They never reconcile a simulated world or replace its log. Simulation starts from the compiled definition, never from accepted state. A demolished genesis building stays absent. Changing desired geometry requires an explicit rebuild before advancing that history.
+For projects without population, build, inspect without a year, validate, plan and apply still concern the declarative design. plan and apply use .zoned/state.json. They never reconcile a simulated world or replace its log. Simulation starts from the compiled definition, never from accepted state. A demolished genesis building stays absent. Changing desired geometry requires an explicit rebuild before advancing that history.
 
 ## Embedding
 
@@ -60,3 +60,9 @@ let earlier = sim.state_at(Year::try_from(1950)?)?;
 ~~~
 
 Simulation::initialize also takes a compiled City, Settings and typed Scheduled values from a caller. Use simulate(root, Run) for durable advancement and Archive::open for queries. Archive::series streams frames in one pass. The in-memory engine needs no files and reconstructs from its log. The durable adapter supplies checkpoint storage. Keep future system proposals upstream of resolution and persist all choices before replay.
+
+## Life v1
+
+The initial definition fingerprint includes the normalized population specification when present. Changes to it, including future biography edits, require deliberate simulate --rebuild. Future municipal schedule entries can still change independently. A committed census never rereads that definition. A bad snapshot can be skipped, a bad journal cannot. A model mismatch requires rebuilding with a compatible binary or restoring a compatible archive. Keep the original archive if you need the old history. Unreferenced content-addressed objects may remain on disk after a rebuild.
+
+Within schema 1 the optional population field in City and Applied adds Life model 1. Existing disabled projects omit it. Use current binaries for populated archives. build writes population-report.json beside city.json. The report can be derived from the active state. There is no second mutable household file. The plan token binds accepted bytes and the source preview, population inputs, simulation settings, schedule and existing manifest when planning with a temporal population. apply rechecks under cooperating locks, honors blocking findings and leaves the simulation untouched. See docs/population.md for annual ordering.

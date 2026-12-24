@@ -26,4 +26,8 @@ An unknown ID is an error. A known ID created later in committed history reports
 
 Use timeline --from 1951 --to 2026 for **activity after** the end of 1950. A business that opened in 1954 and closed in 1968 appears twice in this timeline and nowhere in the net 1950–2026 diff. The net diff reports policies under accessibility. Counts of physical additions differ from event counts because a single district event can create many entities.
 
-Street counts include grid centerlines, with railways counted separately. Edges count undirected walking links after splitting. Walking reports use that year's service entrances and network. Services at a building use the point on its horizontal frontage. Residential origins still include the walk from their doors. See docs/accessibility.md for distance assumptions. No population, patronage or economic inference is included.
+Street counts include grid centerlines, with railways counted separately. Edges count undirected walking links after splitting. Walking reports use that year's service entrances and network. Services at a building use the point on its horizontal frontage. Residential origins still include the walk from their doors. See docs/accessibility.md for distance assumptions. Use population separately for synthetic residents. No patronage or economic inference is included.
+
+## Historical residents
+
+history ID follows individuals through the household they belonged to each year, including former and deceased residents. Inspect a building or business with --year to see its occupancy roll. history ID --json includes related population events when available. The population and routine commands use committed year-end views. The atlas in dist/life uses sparse row changes, including route coordinates from descending shortest-path distances on the active graph. See docs/population.md and examples/placeville-life/README.md.

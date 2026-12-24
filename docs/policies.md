@@ -6,3 +6,5 @@ No origins yields unevaluated with null coverage. No reachable destination yield
 For a new rule add a typed payload and dispatch in policy, document its denominator and units, and test missing data and threshold equality.
 
 Temporal policy events enact, replace and repeal these rules. Historical analysis evaluates only the policies active at the requested year end. Nonresidential buildings are excluded from the denominator. Structural failures stop a tick. An unmet access target is recorded without changing history.
+
+Life adds separate [[population.policies]] limits on unhoused households, vacancy, job seeking and resident grocery coverage. Use docs/population.md for denominators, rounding and the no-data case. validate --json includes spatial and population sections when a census exists. Historical findings alone never reject an annual transaction.

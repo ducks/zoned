@@ -16,6 +16,15 @@ Work in order. Each checkpoint requires a build, observable example or test, and
 
 The baseline passed 16 tests with no pre-existing failures. See docs/placeville-history.md for the reproducibility record and docs/performance.md for workloads.
 
+## Milestone 02 · Life
+
+- [x] Resolve authored and synthetic biographies, housing, employment, service choices, demographic changes and weekly intentions.
+- [x] Verify annual population patches, reconstruct past lives and compare proposed or historical impacts.
+- [x] Exercise the inhabited atlas, six reference scenarios and a 10000-citizen benchmark. See docs/milestones/02-life.md.
+- [ ] Extend sensitivity testing and shared routing caches before introducing larger workloads.
+
+The prospective sequence is 03 Commerce, 04 Government, 05 Alternatives, 06 Placeville and 07 Emergence. These remain separate investigations.
+
 ## Next investigations
 
 - [ ] Test artifact hashes across OS and CPU targets. Add schema migration fixtures before v2.
@@ -25,7 +34,7 @@ The baseline passed 16 tests with no pre-existing failures. See docs/placeville-
 - [ ] Import OpenStreetMap with real projections, then export GeoPackage, RFC 7946 GeoJSON and CityJSON.
 - [ ] Prototype interactive web maps, WebAssembly and 3D rendering.
 - [ ] Evaluate configuration composition, Nix-based configuration, constraint solving and optimization.
-- [ ] Research agent-based populations, economic models, infrastructure capacity and interconnected municipalities.
+- [ ] Research more detailed behavior, economic models, infrastructure capacity and interconnected municipalities.
 - [ ] Explore public development proposals, Git-based municipal governance, public participation and collaborative worldbuilding.
 
 ## Verification record

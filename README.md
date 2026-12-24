@@ -2,7 +2,7 @@
 
 **Terraform for the meatspace.** Deterministic cities. Nondeterministic people.
 
-Zoned is a Rust library and CLI for describing cities in TOML. Generate a street network, draw a map, measure walking access, and replay a city's history year by year. The compiler and historical atlas run offline.
+Zoned is a Rust library and CLI for describing cities in TOML. Generate a street network, draw a map, measure walking access, and replay a city's history through the lives of synthetic residents. The compiler and historical atlas run offline.
 
 ## Try Placeville
 
@@ -15,6 +15,7 @@ nix develop
 make check
 make placeville
 make placeville-history
+make placeville-life
 ~~~
 
 If flakes are disabled, use `nix --extra-experimental-features 'nix-command flakes' develop`. Alternatively, install rustup and GNU Make and skip the Nix step. The first build needs access to dependencies.
@@ -23,6 +24,7 @@ If flakes are disabled, use `nix --extra-experimental-features 'nix-command flak
 | --- | --- |
 | `examples/placeville/.zoned/build/map.svg` | A municipal survey with parcels, homes, plazas, railways and named businesses |
 | `examples/placeville/.zoned/build/report.json` | Walking distances to the nearest grocery and the six homes outside the ten-minute target |
+| dist/life/index.html | An inhabited atlas with searchable residents, walking routes, housing, workplaces and two themes |
 | `dist/history/index.html` | An offline atlas with 29 dated maps, a timeline slider, event summaries and building counts |
 
 ![Placeville municipal survey showing the railway, General Purpose Circle and six establishments](examples/placeville/map.svg)
@@ -30,6 +32,24 @@ If flakes are disabled, use `nix --extra-experimental-features 'nix-command flak
 **The two examples use different town plans.** The static design in `examples/placeville` has 518 homes. All have a route to Circle Market, and 512 are within ten minutes. Move the market and compare results using `examples/placeville/README.md`. A light map is in `examples/placeville/map-light.svg`.
 
 The fictional chronology in `examples/placeville-history` starts with two buildings in 1890. By 2026 it has 315 buildings, including 303 homes, across ten districts. Its 86 recorded events span 137 years.
+
+## Who lost a home in 2022?
+
+The populated example shares the fictional chronology. Its first census takes place in 1897 when twelve cottages open. By 2026, 556 synthetic residents live in 208 households. Fourteen households cannot find a suitable unit despite 109 vacancies.
+
+~~~sh
+z=target/release/zoned
+p=examples/placeville-life
+"$z" -C "$p" population
+"$z" -C "$p" inspect citizen margaret-holloway --year 1975
+"$z" -C "$p" history margaret-holloway
+"$z" -C "$p" impact --event reuse-home --json
+"$z" -C "$p" population --from 1897 --to 2026 --csv
+"$z" -C "$p" replay --verify
+make scenarios
+~~~
+
+Search for Margaret in dist/life/index.html. In 1975 she walks to Mainline Coffee. In 2022 her household loses its home to a commercial conversion. Follow the evidence in examples/placeville-life/README.md, including six repeatable experiments. See docs/population.md to populate your own town.
 
 ## Ask the municipal archive
 
@@ -100,6 +120,11 @@ Edit `my-town/Zoned.toml` to change the starter town, Ford. The default project 
 | `analyze --year YEAR` | Measure historical buildings, businesses, streets and policy outcomes |
 | `diff before.json after.json` | Compare two snapshots. Use --from YEAR --to YEAR instead for historical endpoints |
 | `replay --verify` | Reconstruct the latest city from the initial state and log, then verify its fingerprint |
+| population | Show census statistics, add citizens or households to list active records, or use --from and --to for a series |
+| explain ID | Show a citizen's choices, scores and selection rules |
+| routine ID | Expand weekly intentions, optionally with --day 1 through 7 |
+| activity --day 1 --at 08:55 | Count scheduled activities and unknown locations |
+| impact --event ID | Show annual changes. Use --json for linked records or --from and --to for an interval |
 | `version` | Print the compiler version |
 
 `plan` and `apply` manage the declarative design in `.zoned/state.json`. Only `simulate` advances history in `.zoned/simulation/`. Add a `[simulation]` table to opt in. Future events can change. Editing committed events requires an explicit rebuild.
@@ -108,7 +133,7 @@ Exit codes are 0 for success, 1 for input or execution errors, 2 for argument er
 
 ## Model and limits
 
-Zoned subdivides rectangular grids, reserves land, splits walking links by level and calculates shortest paths from residential entrances. Each home contributes one origin. Walking coverage measures access for buildings. Zoned does not model individual residents, economic viability or regulatory compliance.
+Zoned subdivides rectangular grids, reserves land, splits walking links by level and calculates shortest paths from residential entrances. Spatial walking coverage counts buildings. An optional [population] section adds separate resident-weighted reports and policies. With both population and simulation enabled, build and plan preview the declared end year. A census from the archive can therefore be earlier than a proposed build. Seeded assumptions make fictional choices reproducible. They provide no evidence of predictive accuracy, economic viability or regulatory compliance.
 
 Start with `docs/configuration.md`, `docs/architecture.md` and `docs/architecture/determinism.md`. See `docs/generation.md`, `docs/accessibility.md`, `docs/policies.md` and `docs/limitations.md` for assumptions. Local state recovery is in `docs/decisions/002-state.md`.
 

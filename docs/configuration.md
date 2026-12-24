@@ -14,3 +14,7 @@ See examples/minimal/Zoned.toml. Unknown keys fail. Use globally unique ASCII ID
 Optional district zoning accepts residential, commercial, industrial or mixed-use. A static grid still generates its initial homes. Subsequent development follows docs/events.md. Static business tables use a named street. Building occupancy uses business.open in a schedule.
 
 See docs/simulation.md for the optional simulation table, time ranges and relative file resolution. All dates must be explicit. No simulation table means the project has no historical clock.
+
+## Optional synthetic census
+
+Use [population] with reference_year and optional initial_residents. Omit the table to disable. Settings, biographies, household orders, jobs, limits and the full worked example are in docs/population.md. check validates syntax and configured ranges. Occupancy and eligibility errors need the actual city, so use build or simulate --dry-run as well.
