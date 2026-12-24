@@ -197,6 +197,15 @@ impl Archive {
         {
             return Err(Failure::Corrupt("incompatible snapshot".into()));
         }
+        if cp
+            .city
+            .population
+            .as_ref()
+            .is_some_and(|p| p.frame.year != cp.year)
+        {
+            return Err(Failure::Corrupt("wrong census year".into()));
+        }
+        population::verify(&cp.city)?;
         Ok(cp.city)
     }
     pub fn state_at(&self, y: Year) -> SimResult<City> {

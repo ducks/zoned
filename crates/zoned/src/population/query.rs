@@ -193,7 +193,21 @@ pub fn impact(before: Option<&State>, after: Option<&State>) -> Impact {
 impl Impact {
     pub fn summary(&self) -> String {
         let line = |v: &Option<Stats>| {
-            v.as_ref().map_or_else(||"no census".into(),|s|format!("{} · {} residents · {} households · {} vacant · {} unhoused · {} employed · {} seeking · {} within grocery target · {} blocking policies",s.year,s.residents,s.households,s.vacant,s.unhoused,s.employed,s.seeking,s.within_target,s.findings.iter().filter(|f|f.blocks).count()))
+            let Some(s) = v else {
+                return "no census".into();
+            };
+            format!(
+                "{} · {} residents · {} households · {} vacant · {} unhoused · {} employed · {} seeking · {} within grocery target · {} blocking policies",
+                s.year,
+                s.residents,
+                s.households,
+                s.vacant,
+                s.unhoused,
+                s.employed,
+                s.seeking,
+                s.within_target,
+                s.findings.iter().filter(|f| f.blocks).count()
+            )
         };
         format!(
             "{}\n{}\n{} jobs lost, {} replacements · {} displaced, {} rehoused · {} grocery changes, {} newly unmet",
@@ -207,4 +221,70 @@ impl Impact {
             self.newly_unmet.len()
         )
     }
+}
+
+/// Modeled intentions, with unknown locations counted separately from at-home time.
+impl State {
+    pub fn activity(&self, day: u8, seconds: u32) -> Result<BTreeMap<&'static str, u32>> {
+        if !(1..=7).contains(&day) || seconds >= 86400 {
+            return Err(Invalid("expected day 1..7 and seconds 0..86399".into()));
+        }
+        let mut counts = BTreeMap::new();
+        for (id, _) in self.residents() {
+            let kind = self
+                .week(id)
+                .ok()
+                .and_then(|rows| {
+                    rows.into_iter().find(|v| {
+                        v.day == day
+                            && (v.start_seconds..v.end_seconds).contains(&i64::from(seconds))
+                    })
+                })
+                .map_or("unknown", |v| v.kind);
+            *counts.entry(kind).or_default() += 1;
+        }
+        Ok(counts)
+    }
+    /// Join building occupants to employment at all establishments in that building.
+    pub fn occupancy(&self, city: &City, id: &Id) -> Occupancy {
+        let households: Vec<_> = self
+            .active()
+            .filter(|(_, h)| h.home.as_ref().is_some_and(|u| &u.building == id))
+            .map(|(k, _)| k.clone())
+            .collect();
+        let residents = households
+            .iter()
+            .flat_map(|k| self.households[k].members.iter().cloned())
+            .collect();
+        let workplaces:BTreeMap<_,_>=self.frame.jobs.iter().filter(|(k,_)|{
+ *k==id||matches!(city.entities.get(k),Some(Entity::Business(b)) if b.building.as_ref()==Some(id))
+}).map(|(k,v)|(k.clone(),*v)).collect();
+        let employees = self
+            .residents()
+            .filter(|(_, x)| {
+                x.job
+                    .destination
+                    .as_ref()
+                    .is_some_and(|d| workplaces.contains_key(d))
+            })
+            .map(|(k, _)| k.clone())
+            .collect();
+        Occupancy {
+            year: self.frame.year,
+            housing: self.frame.housing.get(id).copied(),
+            households,
+            residents,
+            workplaces,
+            employees,
+        }
+    }
+}
+#[derive(Serialize)]
+pub struct Occupancy {
+    pub year: Year,
+    pub housing: Option<Housing>,
+    pub households: Vec<Id>,
+    pub residents: Vec<Id>,
+    pub workplaces: BTreeMap<Id, Jobs>,
+    pub employees: Vec<Id>,
 }

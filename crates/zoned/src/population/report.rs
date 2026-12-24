@@ -276,6 +276,11 @@ pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
         Ok(())
     };
     if p.frame.model != MODEL
+        || p.frame.housing.len()
+            != c.entities
+                .values()
+                .filter(|e| allocation::residential(e))
+                .count()
         || p.frame
             .housing
             .keys()

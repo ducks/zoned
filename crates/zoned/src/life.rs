@@ -36,14 +36,21 @@ fn census(v: &[Stats], csv: bool) -> String {
         lines.push("year,residents,households,unhoused,employed,seeking,within_target,births,deaths,immigration,emigration".into())
     }
     for s in v {
-        lines.push(if csv{format!("{},{},{},{},{},{},{},{},{},{},{}",s.year,s.residents,s.households,s.unhoused,s.employed,s.seeking,s.within_target,s.flow.births,s.flow.deaths,s.flow.immigration,s.flow.emigration)}
- else{format!("{} · {} residents · {} households · {} unhoused · {} employed · {} seeking · {} within grocery target",s.year,s.residents,s.households,s.unhoused,s.employed,s.seeking,s.within_target)})
+        lines.push(if csv {
+            format!("{},{},{},{},{},{},{},{},{},{},{}",
+                s.year,s.residents,s.households,s.unhoused,s.employed,s.seeking,
+                s.within_target,s.flow.births,s.flow.deaths,s.flow.immigration,s.flow.emigration)
+        }else{
+            format!("{} · {} residents · {} households · {} unhoused · {} employed · {} seeking · {} within grocery target",
+                s.year,s.residents,s.households,s.unhoused,s.employed,s.seeking,s.within_target)
+        })
     }
     lines.join("\n")
 }
 pub fn dispatch(cli: &Cli) -> Option<Output> {
     match &cli.command {
-        Command::Population(_)
+        Command::Activity { .. }
+        | Command::Population(_)
         | Command::Routine { .. }
         | Command::Explain { .. }
         | Command::Impact { .. } => Some(run(cli)),
@@ -57,7 +64,8 @@ fn run(cli: &Cli) -> Output {
     let root = &cli.project;
     let year = match &cli.command {
         Command::Population(q) => q.range.year,
-        Command::Explain { year, .. }
+        Command::Activity { year, .. }
+        | Command::Explain { year, .. }
         | Command::Routine { year, .. }
         | Command::Inspect { year, .. } => *year,
         Command::Impact { event, from, to } => {
@@ -88,8 +96,20 @@ fn run(cli: &Cli) -> Output {
                 .filter(|e| e.year > start && e.year <= end && e.population.is_none())
                 .map(|e| &e.id)
                 .collect();
+            let linked: Vec<_> = a
+                .timeline()
+                .iter()
+                .filter(|e| e.year > start && e.year <= end)
+                .filter_map(|e| e.population.as_ref())
+                .flat_map(|d| &d.events)
+                .filter(|e| {
+                    event
+                        .as_ref()
+                        .is_some_and(|key| e.cause.iter().any(|id| id.0 == *key))
+                })
+                .collect();
             return Ok(if cli.json {
-                json(&obj!({"batch":causes,"impact":report}))
+                json(&obj!({"batch":causes,"linked":linked,"impact":report}))
             } else {
                 format!(
                     "Annual changes ({start}, {end}] · {} municipal events\n{}",
@@ -143,6 +163,16 @@ fn run(cli: &Cli) -> Output {
     let y = p.frame.year;
     match &cli.command {
         Command::Population(q) => list(cli, q, p),
+        Command::Activity { at, day, .. } => {
+            let (hh, mm) = at.split_once(':').ok_or("expected HH:MM")?;
+            let hour = hh.parse::<u32>()?;
+            let minute = mm.parse::<u32>()?;
+            if hour >= 24 || minute >= 60 || mm.len() != 2 {
+                return Err("expected HH:MM".into());
+            }
+            let counts = p.activity(*day, hour * 3600 + minute * 60)?;
+            Ok(json(&obj!({"year":y,"day":day,"at":at,"scheduled":counts})))
+        }
         Command::Routine { citizen, day, .. } => {
             let mut week = p.week(&Id(citizen.clone()))?;
             week.retain(|v| day.is_none_or(|d| v.day == d));
@@ -171,12 +201,64 @@ fn run(cli: &Cli) -> Output {
                 .map(|a| life::history(a.timeline(), &id, y))
                 .unwrap_or_default();
             let trace = if matches!(cli.command, Command::Explain { .. }) {
-                Some(
-                    obj!({"job":"Keep eligible jobs first. Otherwise minimize seconds + excess seconds - floor(annual_cents/10000) × income_weight. Break ties by ID.","housing":"Incumbents, orders, displaced, then seeded priority and smallest fit.","disruption":"See history for previous assignments","employment_queue_key":life::draw(p.frame.seed,&c.city.id,&id,y,"employment"),"housing_queue_key":x.household.as_ref().map(|h|life::draw(p.frame.seed,&c.city.id,h,home.and_then(|v|v.since).unwrap_or(y),"housing"))}),
-                )
+                Some(obj!({
+                    "job":"Keep eligible jobs first. Minimize seconds + excess seconds - floor(annual_cents/10000) × income_weight for new jobs.",
+                    "housing":"Incumbents, orders, displaced, then ascending seeded priority and smallest fit. Break ties by ID.",
+                    "disruption":"See history for previous assignments",
+                    "employment_queue_key":life::draw(p.frame.seed,&c.city.id,&id,y,"employment"),
+                    "housing_queue_key":x.household.as_ref().map(|h|life::draw(
+                        p.frame.seed,&c.city.id,h,home.and_then(|v|v.since).unwrap_or(y),"housing"))
+                }))
             } else {
                 None
             };
+            if !cli.json && trace.is_none() {
+                let site = |d: &life::Choice| {
+                    d.destination.as_ref().map_or_else(
+                        || d.reason.clone(),
+                        |k| format!("{k} · {} s walking", d.seconds.unwrap_or_default()),
+                    )
+                };
+                let residence = home.map_or_else(
+                    || "inactive".into(),
+                    |h| {
+                        h.home.as_ref().map_or_else(
+                            || h.housing_reason.clone(),
+                            |u| format!("{} unit {}", u.building, u.slot),
+                        )
+                    },
+                );
+                let mut lines = vec![
+                    format!("{} · {id} · {y}", x.name),
+                    format!("Born {} · age {} · {:?}", x.born, x.age(y), x.status),
+                    format!(
+                        "Household {} · {residence}",
+                        x.household.as_ref().map_or("–", |k| &k.0)
+                    ),
+                    format!("{:?} {}", x.labor, site(&x.job)),
+                ];
+                if let Some(h) = home {
+                    lines.push(format!(
+                        "Groceries {} · coffee {}",
+                        site(&h.grocery),
+                        site(&x.coffee)
+                    ))
+                }
+                for e in &events[events.len().saturating_sub(4)..] {
+                    lines.push(format!(
+                        "{} {} {} {}",
+                        e.year,
+                        e.kind,
+                        e.reason,
+                        e.cause
+                            .iter()
+                            .map(ToString::to_string)
+                            .collect::<Vec<_>>()
+                            .join(", ")
+                    ))
+                }
+                return Ok(lines.join("\n"));
+            }
             Ok(json(
                 &obj!({"id":id,"year":y,"age":x.age(y),"citizen":x,"household":home,"rules":trace,"recent":&events[events.len().saturating_sub(8)..]}),
             ))
@@ -196,7 +278,14 @@ fn list(cli: &Cli, q: &Census, p: &State) -> Output {
         (!q.unhoused || h.home.is_none()) && (!q.unreachable || h.grocery.destination.is_none())
     };
     let rows: Vec<_> = if kind == "citizens" {
-        p.residents().filter(|(_,x)|(!q.unemployed||x.labor==Labor::Seeking)&&q.workplace.as_ref().is_none_or(|w|x.job.destination.as_ref().is_some_and(|d|d.0==*w))&&x.household.as_ref().is_some_and(|h|matches(&p.households[h]))).skip(q.offset).take(q.limit).map(|(id,x)|obj!({"id":id,"name":x.name,"household":x.household,"labor":x.labor,"workplace":x.job.destination})).collect()
+        p.residents()
+            .filter(|(_,x)|{
+                (!q.unemployed||x.labor==Labor::Seeking)
+                &&q.workplace.as_ref().is_none_or(|w|x.job.destination.as_ref().is_some_and(|d|d.0==*w))
+                &&x.household.as_ref().is_some_and(|h|matches(&p.households[h]))
+            })
+            .skip(q.offset).take(q.limit)
+            .map(|(id,x)|obj!({"id":id,"name":x.name,"household":x.household,"labor":x.labor,"workplace":x.job.destination})).collect()
     } else {
         if q.unemployed || q.workplace.is_some() {
             return Err("use population citizens for employment filters".into());
@@ -204,4 +293,16 @@ fn list(cli: &Cli, q: &Census, p: &State) -> Output {
         p.active().filter(|(_,h)|matches(h)).skip(q.offset).take(q.limit).map(|(id,h)|obj!({"id":id,"members":h.members,"home":h.home,"grocery":h.grocery.destination})).collect()
     };
     Ok(json(&rows))
+}
+
+pub fn inspection(c: &City, id: &Id, mut v: serde_json::Value) -> String {
+    if let Some(p) = &c.population
+        && matches!(
+            c.entities.get(id),
+            Some(Entity::Building { .. } | Entity::Business(_))
+        )
+    {
+        v["occupancy"] = obj!(p.occupancy(c, id));
+    }
+    json(&v)
 }

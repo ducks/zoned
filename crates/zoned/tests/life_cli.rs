@@ -121,6 +121,16 @@ fn archive_and_cli() {
         2
     );
     p.run("inspect citizen two --year 1999", 1);
+    assert_eq!(
+        p.get("activity --day 1 --at 08:30")["scheduled"]["unknown"],
+        1
+    );
+    p.run("activity --day 1 --at 24:00", 1);
+    assert_eq!(
+        p.get("inspect building court:block:0:0:lot:0:0:home --year 2004")["occupancy"]["households"]
+            [0],
+        "blue"
+    );
     let h = Archive::open(&p.0).unwrap();
     for year in 1999..=2010 {
         let y = year.try_into().unwrap();

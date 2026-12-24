@@ -119,6 +119,15 @@ struct Request<'a> {
 pub(super) fn assign(c: &City, p: &mut State, s: &Spec) -> Result<()> {
     let y = p.frame.year;
     let mut vacant: BTreeMap<u16, BTreeSet<Unit>> = BTreeMap::new();
+    if p.frame
+        .housing
+        .values()
+        .map(|h| u64::from(h.units))
+        .sum::<u64>()
+        > 500000
+    {
+        return Err(Invalid("Life supports up to 500000 units".into()));
+    }
     for (id, h) in &p.frame.housing {
         for slot in 1..=h.units {
             vacant.entry(h.capacity).or_default().insert(Unit {

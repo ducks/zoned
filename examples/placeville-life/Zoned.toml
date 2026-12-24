@@ -81,7 +81,8 @@ severity = "warning"
 [[population.policies]]
 id = "seeking-work"
 kind = "unemployment"
-threshold = 1500
+# Baseline plus a small buffer to flag major closures in this job-poor fixture.
+threshold = 5700
 severity = "warning"
 
 [[population.people]]

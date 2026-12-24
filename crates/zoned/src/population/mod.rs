@@ -57,7 +57,28 @@ pub struct Assumptions {
 }
 impl Default for Assumptions {
     fn default() -> Self {
-        Self{size_weights:vec![3,4,2,1],age_weights:[2,7,1],given:"Jo Kit Sky Lee Bea Mo Nell Sid Finn Ida Rue Tam Ash Jan Hollis Dana".split_whitespace().map(str::to_owned).collect(),family:"Brook Vale Reed Moss Stone Hill Ford North Dale Crane Field Bell Park Frost Lane Pike".split_whitespace().map(str::to_owned).collect(),participation:850,retirement:65,birth:0,death:0,senior_death:0,immigration:0,emigration:0,walking_minutes:15,strict:100,default_home:Housing{units:1,capacity:5}}
+        let names = |pool: &str| pool.split_whitespace().map(str::to_owned).collect();
+        Self {
+            size_weights: vec![3, 4, 2, 1],
+            age_weights: [2, 7, 1],
+            given: names("Jo Kit Sky Lee Bea Mo Nell Sid Finn Ida Rue Tam Ash Jan Hollis Dana"),
+            family: names(
+                "Brook Vale Reed Moss Stone Hill Ford North Dale Crane Field Bell Park Frost Lane Pike",
+            ),
+            participation: 850,
+            retirement: 65,
+            birth: 0,
+            death: 0,
+            senior_death: 0,
+            immigration: 0,
+            emigration: 0,
+            walking_minutes: 15,
+            strict: 100,
+            default_home: Housing {
+                units: 1,
+                capacity: 5,
+            },
+        }
     }
 }
 #[derive(Clone, Copy, Debug, Deserialize, Serialize, PartialEq)]
@@ -367,6 +388,62 @@ impl Delta {
             return Err(Invalid(
                 "incompatible Life version or duplicate year. Rebuild history".into(),
             ));
+        }
+        let previous = c.population.as_ref();
+        let opening = previous.map_or(0, |s| s.residents().count());
+        if opening != u.frame.flow.opening as usize {
+            return Err(Invalid(format!(
+                "{} opening population differs from previous census",
+                u.frame.year
+            )));
+        }
+        let mut ids = BTreeSet::new();
+        for event in &self.events {
+            if event.year != u.frame.year || !ids.insert(&event.id) {
+                return Err(Invalid(format!("invalid Life event {}", event.id)));
+            }
+        }
+        for (id, x) in &u.citizens {
+            if let Some(before) = previous.and_then(|s| s.citizens.get(id)) {
+                if before.status != Status::Resident
+                    || before.born != x.born
+                    || before.arrived != x.arrived
+                    || (before.job.destination == x.job.destination
+                        && before.job.since != x.job.since)
+                    || (before.job.destination != x.job.destination
+                        && x.job.destination.is_some()
+                        && x.job.since != Some(u.frame.year))
+                {
+                    return Err(Invalid(format!(
+                        "{} inconsistent lifecycle for {id}",
+                        u.frame.year
+                    )));
+                }
+            } else if x.arrived != u.frame.year || x.status != Status::Resident {
+                return Err(Invalid(format!(
+                    "{} invalid arrival for {id}",
+                    u.frame.year
+                )));
+            }
+        }
+        for (id, h) in &u.households {
+            if let Some(before) = previous.and_then(|s| s.households.get(id)) {
+                if before.dissolved.is_some()
+                    || before.formed != h.formed
+                    || (before.home == h.home && before.since != h.since)
+                    || (before.home != h.home && h.home.is_some() && h.since != Some(u.frame.year))
+                {
+                    return Err(Invalid(format!(
+                        "{} inconsistent household for {id}",
+                        u.frame.year
+                    )));
+                }
+            } else if h.formed != u.frame.year {
+                return Err(Invalid(format!(
+                    "{} invalid household formation for {id}",
+                    u.frame.year
+                )));
+            }
         }
         if let Some(p) = &mut c.population {
             p.frame = u.frame.clone();

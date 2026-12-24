@@ -308,7 +308,9 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
         if prev.is_none() {
             emit(
                 id,
-                if x.born == y && x.source != "initial" {
+                if x.source == "birth"
+                    || x.source == "authored" && x.born == y && p.frame.flow.initial == 0
+                {
                     "born"
                 } else {
                     "arrived"
@@ -327,7 +329,13 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
                 },
                 prior,
                 None,
-                &x.source,
+                if x.source == "authored" {
+                    "authored"
+                } else if x.status == Status::Former {
+                    "emigration_draw"
+                } else {
+                    "mortality_draw"
+                },
             )
         } else if prior != x.household {
             emit(id, "membership", prior, x.household.clone(), "authored")
@@ -426,6 +434,25 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
                 h.grocery.destination.clone(),
                 &h.grocery.reason,
             )
+        }
+    }
+    // Preserve the link to the specific residence change when a provider
+    // remains open but a household loses its origin or changes its route.
+    let moves: BTreeMap<_, _> = events
+        .iter()
+        .filter(|e| matches!(e.kind.as_str(), "displaced" | "residence"))
+        .map(|e| (e.subject.clone(), e.id.clone()))
+        .collect();
+    for e in &mut events {
+        let group = match e.kind.as_str() {
+            "grocery" | "grocery_route" => Some(&e.subject),
+            "employment" | "coffee" | "coffee_route" | "commute_route" => {
+                p.citizens[&e.subject].household.as_ref()
+            }
+            _ => None,
+        };
+        if let Some(link) = group.and_then(|h| moves.get(h)) {
+            e.cause.push(link.clone());
         }
     }
     events

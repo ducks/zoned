@@ -196,7 +196,23 @@ fn run(cli: &Cli) -> Output {
                         .join("\n")
                 });
             }
-            let v = h.history(&Id(entity.clone()), year.unwrap_or(h.current()))?;
+            let v = h.history(&id, y)?;
+            let relationships = population::history(h.timeline(), &id, y);
+            if !relationships.is_empty() {
+                if cli.json {
+                    let mut record = serde_json::to_value(&v)?;
+                    record["relationships"] = serde_json::to_value(relationships)?;
+                    return Ok(json(&record));
+                }
+                return Ok(format!(
+                    "{} · {:?} at end of {}\n{}\n{} population events · use --json for relationships",
+                    v.id,
+                    v.status,
+                    v.as_of,
+                    lines(v.events),
+                    relationships.len()
+                ));
+            }
             Ok(if cli.json {
                 json(&v)
             } else {
@@ -223,7 +239,11 @@ fn run(cli: &Cli) -> Output {
                 if serde_json::to_value(e)?["type"] != k.as_str() {
                     return Err("wrong entity kind".into());
                 }
-                Ok(json(e))
+                Ok(super::life::inspection(
+                    &city,
+                    &Id(id.clone()),
+                    serde_json::to_value(e)?,
+                ))
             } else {
                 Ok(snapshot(&city))
             }

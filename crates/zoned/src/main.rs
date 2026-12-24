@@ -40,6 +40,15 @@ enum Command {
         #[arg(long,value_parser=clap::value_parser!(u8).range(1..=7))]
         day: Option<u8>,
     },
+    /// Count scheduled intentions at HH:MM on a representative weekday (Monday is 1)
+    Activity {
+        #[arg(long)]
+        year: Option<Year>,
+        #[arg(long)]
+        day: u8,
+        #[arg(long)]
+        at: String,
+    },
     /// Compare two censuses or the complete annual batch containing a named event
     Impact {
         #[arg(long,conflicts_with_all=["from","to"],required_unless_present="from")]
@@ -209,7 +218,7 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         if v["type"] != kind.as_str() {
             return Err("wrong entity kind".into());
         }
-        return Ok(json(&v));
+        return Ok(life::inspection(&c, &zoned::Id(id.clone()), v));
     }
     if matches!(cli.command, Command::Plan) {
         let p = planning::plan(root, &c)?;
@@ -263,11 +272,12 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
                 .collect();
             lines.extend(population.iter().map(|v| {
                 format!(
-                    "{} {} · {:?} actual {:?} threshold {} · {} applicable · blocking {}",
+                    "{} {} · {:?} actual {} threshold {} · {} applicable · blocking {}",
                     v.policy.id,
                     v.status,
                     v.policy.kind,
-                    v.actual,
+                    v.actual
+                        .map_or_else(|| "n/a".to_string(), |n| n.to_string()),
                     v.policy.threshold,
                     v.applicable,
                     v.blocks
