@@ -11,6 +11,7 @@ pub struct Simulation {
     pub(super) log: Vec<Applied>,
     schedule: Vec<Scheduled>,
     used: BTreeSet<Id>,
+    reserved: BTreeSet<Id>,
 }
 #[derive(Debug, Serialize)]
 pub struct Report {
@@ -91,7 +92,7 @@ impl Simulation {
         let spec = config.0.population.clone();
         let genesis = compile(config)?;
         let mut sim = Self::initialize(genesis, settings, events)?;
-        sim.population = spec;
+        sim.attach_population(spec);
         Ok(sim)
     }
     pub fn initialize(
@@ -111,8 +112,15 @@ impl Simulation {
             schedule: events,
             current: None,
             used,
+            reserved: BTreeSet::new(),
             log: vec![],
         })
+    }
+    pub(super) fn attach_population(&mut self, population: Option<population::Spec>) {
+        if let Some(spec) = &population {
+            self.reserved = spec.reserved().cloned().collect();
+        }
+        self.population = population;
     }
     pub fn current(&self) -> Option<Year> {
         self.current
@@ -202,7 +210,9 @@ impl Simulation {
                     )
                     .map_err(|e| s.error(e))?;
                     for (id, ch) in &record.changes {
-                        if ch.creates() && !created.insert(id.clone()) {
+                        if ch.creates()
+                            && (self.reserved.contains(id) || !created.insert(id.clone()))
+                        {
                             return Err(s.error(format!("duplicate or retired entity {id}")));
                         }
                     }
@@ -230,13 +240,16 @@ impl Simulation {
                 }
                 if let Some(spec) = spec {
                     if self.settings.end_year == Some(year) {
-                        for id in spec.homes.keys().chain(spec.jobs.keys()) {
-                            if !self.used.contains(id) && !created.contains(id) {
-                                return Err(Invalid(format!(
-                                    "unknown population capacity target {id} through {year}"
-                                )));
-                            }
-                        }
+                        let additions = self
+                            .log
+                            .iter()
+                            .chain(&records)
+                            .flat_map(|r| &r.changes)
+                            .filter_map(|(id, op)| match op {
+                                Change::Create { entity } => Some((id, entity)),
+                                _ => None,
+                            });
+                        spec.check_targets(self.genesis.entities.iter().chain(additions))?;
                     }
                     let delta = population::advance(&next, spec, year, &records)?;
                     delta.apply(&mut next)?;

@@ -95,16 +95,7 @@ pub fn compile(config: Config) -> Result<City> {
     if input.simulation.is_none()
         && let Some(spec) = input.population
     {
-        for id in spec.homes.keys() {
-            if !matches!(city.entities.get(id), Some(Entity::Building { .. })) {
-                return Err(Error::Invalid(format!("unknown home {id}")));
-            }
-        }
-        for id in spec.jobs.keys() {
-            if !matches!(city.entities.get(id), Some(Entity::Business(_))) {
-                return Err(Error::Invalid(format!("unknown workplace {id}")));
-            }
-        }
+        spec.check_targets(city.entities.iter())?;
         population::advance(&city, &spec, spec.reference_year, &[])?.apply(&mut city)?;
     }
     Ok(city)

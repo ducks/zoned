@@ -295,3 +295,74 @@ proptest! {
  prop_assert_eq!(json(&s.timeline()),json(&resumed.timeline()));prop_assert_eq!(state(&s),state(&resumed));
  }
 }
+
+#[test]
+fn reserve_names_and_validate_capacity_kind() {
+    for duplicate in ["landing", "shelter", "court"] {
+        assert!(
+            parse(&LAST.replace(
+                "household = \"red\"",
+                &format!("household = \"{duplicate}\"")
+            ))
+            .is_err()
+        );
+    }
+    let mut s = sim(&source(1).replace("jobs.market", "jobs.pier"), "");
+    assert!(s.advance_to(y(2005)).is_err());
+    assert_eq!(s.current(), Some(y(2004)));
+}
+
+#[test]
+fn strict_preferences_and_scored_replacements() {
+    let src = format!(
+        "{BAY}{CLOCK}
+[[businesses]]
+id='backup'
+name='Backup'
+street='pier'
+at=[140,0]
+services=['grocery']
+[population]
+reference_year=2000
+[population.jobs]
+market={{positions=1,annual_cents=100000}}
+backup={{positions=1}}
+[[population.people]]
+id='kit'
+name='Kit'
+household='lake'
+born=1982
+arrived=2000
+preferences={{minutes=1,strict=false}}"
+    );
+    let mut s = sim(
+        &src,
+        "[[events]]\nyear=2001\nid='close'\n[events.action]\ntype='business.close'\nbusiness='market'",
+    );
+    s.advance_to(y(2000)).unwrap();
+    let p = state(&s);
+    let job = &p.citizens[&id("kit")].job;
+    assert_eq!(job.destination, Some(id("market")));
+    let t = job.seconds.unwrap();
+    assert!(t > 60);
+    assert_eq!(job.score, Some(2 * t - 60 - 10));
+    assert_eq!(
+        p.households[&id("lake")].grocery.destination,
+        Some(id("backup"))
+    );
+    s.advance_one_year().unwrap();
+    assert_eq!(
+        state(&s).citizens[&id("kit")].job.destination,
+        Some(id("backup"))
+    );
+    let mut strict = sim(&src.replace("strict=false", "strict=true"), "");
+    strict.advance_to(y(2000)).unwrap();
+    assert_eq!(
+        state(&strict).citizens[&id("kit")].job.screened.over_limit,
+        2
+    );
+    assert_eq!(
+        state(&strict).households[&id("lake")].grocery.reason,
+        "mandatory_limit"
+    );
+}

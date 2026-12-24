@@ -342,7 +342,7 @@ pub fn simulate(root: &Path, run: Run) -> SimResult<Report> {
             return Err(Failure::Corrupt("current fingerprint differs".into()));
         }
         let mut sim = Simulation::initialize(archive.genesis, settings, events)?;
-        sim.population = config.0.population;
+        sim.attach_population(config.0.population);
         sim.resume(city, m.current, archive.log)?;
         let prefix = archive.prefixes[m.sequence].clone();
         (sim, archive.meta, prefix)

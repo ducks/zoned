@@ -12,7 +12,7 @@ mod report;
 pub use query::*;
 mod tick;
 pub use report::*;
-pub use tick::advance;
+pub(crate) use tick::advance;
 pub const MODEL: u16 = 1;
 
 #[derive(Clone, Debug, Deserialize, Serialize)]
@@ -138,6 +138,45 @@ impl Default for Preferences {
 }
 
 impl Spec {
+    /// Validate against all known creations, including long-closed providers.
+    pub(crate) fn check_targets<'a>(
+        &self,
+        entities: impl Iterator<Item = (&'a Id, &'a Entity)>,
+    ) -> Result<()> {
+        let mut homes: BTreeSet<_> = self.homes.keys().collect();
+        let mut jobs: BTreeSet<_> = self.jobs.keys().collect();
+        for (id, entity) in entities {
+            match entity {
+                Entity::Building { .. } => {
+                    homes.remove(id);
+                }
+                Entity::Business(_) => {
+                    jobs.remove(id);
+                }
+                _ => (),
+            }
+        }
+        if let Some(id) = homes.first().or_else(|| jobs.first()) {
+            return Err(Invalid(format!(
+                "unknown population capacity target or wrong kind {id}"
+            )));
+        }
+        Ok(())
+    }
+    /// Claim authored IDs before construction, even when people arrive later.
+    pub(crate) fn reserved(&self) -> impl Iterator<Item = &Id> {
+        self.people
+            .iter()
+            .map(|p| &p.id)
+            .chain(self.policies.iter().map(|p| &p.id))
+            .chain(
+                self.people
+                    .iter()
+                    .map(|p| &p.household)
+                    .chain(self.orders.iter().filter_map(|o| o.join.as_ref()))
+                    .collect::<BTreeSet<_>>(),
+            )
+    }
     pub(crate) fn validate(&mut self, sim: Option<&Settings>) -> Result<()> {
         let a = &self.assumptions;
         let in_range = |y: Year| {

@@ -150,6 +150,11 @@ pub(crate) fn validate(mut c: Input) -> Result<Config> {
         Ok(())
     };
     register(&c.city.id, &c.city.name)?;
+    if let Some(spec) = &c.population {
+        for id in spec.reserved() {
+            register(id, "population")?
+        }
+    }
     c.streets.sort_by_key(|s| s.id.clone());
     for s in &mut c.streets {
         register(&s.id, &s.name)?;
