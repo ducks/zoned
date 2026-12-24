@@ -19,12 +19,12 @@ fn escape(s: &str) -> String {
         .replace('<', "&lt;")
         .replace('>', "&gt;")
 }
-struct View {
+pub struct View {
     center: Point,
     scale: f64,
 }
 impl View {
-    fn new(b: Rect) -> Self {
+    pub fn new(b: Rect) -> Self {
         let w = b.max.0 - b.min.0;
         let h = b.max.1 - b.min.1;
         Self {
@@ -32,7 +32,7 @@ impl View {
             scale: (1152. / w as f64).min(850. / h as f64),
         }
     }
-    fn xy(&self, p: Point) -> (f64, f64) {
+    pub fn xy(&self, p: Point) -> (f64, f64) {
         (
             620. + (p.0 - self.center.0) as f64 * self.scale,
             555. - (p.1 - self.center.1) as f64 * self.scale,

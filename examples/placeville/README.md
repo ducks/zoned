@@ -56,3 +56,5 @@ Only grocery access is configured. Other targets need actual destinations and ac
 ## Updating the printed sheets
 
 Run make placeville and `target/debug/zoned -C examples/placeville render --theme light`. Inspect both sheets under .zoned/build before copying map.svg and map-light.svg here and running make check. The theme uses Municipal Slate, Document Ivory, Concrete, Location Red and After Hours. Install Inter and DejaVu Sans Mono for preferred typography.
+
+For synthetic residents, use make placeville-life and open dist/life/index.html. The separate example shares the historical town plan. See examples/placeville-life/README.md for the household affected by the 2022 conversion.

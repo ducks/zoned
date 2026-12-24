@@ -35,6 +35,10 @@ See architecture/determinism.md and decisions/ for invariants and storage.
 
 The simulation module adds an optional path through the same compiler. simulation/mod.rs defines the calendar, schedule, typed actions, errors and ingestion. transition.rs resolves actions against the live City, validates relationships and produces typed writes. engine.rs stages a year, updates routing and evaluates policies. storage.rs owns local publication and verification. query.rs provides statistics, lifecycles and endpoint comparisons. temporal.rs adapts CLI options without parsing source files for historical reads.
 
-City remains the only spatial registry. Buildings may carry a profile, businesses may reference buildings and districts may carry zoning. Optional fields are omitted when unused, preserving the original survey bytes. A city at a given date goes through the same network, policy, planning and render modules. Time does not become part of undated accepted state.
+City remains the only spatial registry. Buildings may carry a profile, businesses may reference buildings and districts may carry zoning. Optional fields are omitted when unused, preserving the original survey bytes. A city at a given date goes through the same network, policy, planning and render modules. Undated designs remain supported.
 
-Before introducing households, decide how residences expose capacity, how displacement affects dependents and how identities survive a move. Model each outcome as an explicit typed event. Preserve referential checks and add replay tests before introducing behavioral decisions.
+## Life
+
+population/mod.rs defines biographies, resource relationships, choice summaries and versioned patches. tick.rs processes demographics, records transitions and stages sparse writes. allocation.rs shares provider trees for the annual round. report.rs checks invariants and evaluates population limits. query.rs derives representative schedules, histories, occupancy and endpoint impacts. The life.rs binary adapter presents them. See docs/decisions/005-life.md for the contract.
+
+Use compile for a static census. With a schedule, pass parsed configuration and events to Simulation::new and read simulation.city().population after advance_to. Call State::stats, State::week, State::occupancy, population::history, population::impact and population::verify directly. Use planning::preview for filesystem-backed design proposals. The low-level Simulation::initialize has no population configuration argument. Use Simulation::new to enable annual generation.

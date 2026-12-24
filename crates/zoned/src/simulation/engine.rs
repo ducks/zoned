@@ -2,6 +2,7 @@ use super::*;
 
 /// A clock before its first tick has no committed year.
 pub struct Simulation {
+    pub(super) population: Option<population::Spec>,
     pub(super) genesis: City,
     pub(super) city: City,
     pub(super) settings: Settings,
@@ -10,6 +11,7 @@ pub struct Simulation {
     pub(super) log: Vec<Applied>,
     schedule: Vec<Scheduled>,
     used: BTreeSet<Id>,
+    reserved: BTreeSet<Id>,
 }
 #[derive(Debug, Serialize)]
 pub struct Report {
@@ -26,6 +28,8 @@ pub struct Report {
     /// Blocking or warning findings on years where state changed.
     pub findings: BTreeMap<Year, Vec<Id>>,
     pub policies: Vec<policy::Report>,
+    #[serde(skip_serializing_if = "Option::is_none")]
+    pub census: Option<population::Stats>,
     pub fingerprint: String,
 }
 pub fn fingerprint(year: Year, city: &City) -> String {
@@ -85,8 +89,11 @@ impl Simulation {
             .simulation
             .clone()
             .ok_or_else(|| Invalid("add [simulation] with start_year to Zoned.toml".into()))?;
+        let spec = config.0.population.clone();
         let genesis = compile(config)?;
-        Self::initialize(genesis, settings, events)
+        let mut sim = Self::initialize(genesis, settings, events)?;
+        sim.attach_population(spec);
+        Ok(sim)
     }
     pub fn initialize(
         genesis: City,
@@ -97,6 +104,7 @@ impl Simulation {
         let seed = settings.seed.unwrap_or(genesis.city.seed);
         let used = known(&genesis);
         Ok(Self {
+            population: None,
             city: genesis.clone(),
             genesis,
             seed,
@@ -104,8 +112,15 @@ impl Simulation {
             schedule: events,
             current: None,
             used,
+            reserved: BTreeSet::new(),
             log: vec![],
         })
+    }
+    pub(super) fn attach_population(&mut self, population: Option<population::Spec>) {
+        if let Some(spec) = &population {
+            self.reserved = spec.reserved().cloned().collect();
+        }
+        self.population = population;
     }
     pub fn current(&self) -> Option<Year> {
         self.current
@@ -127,10 +142,11 @@ impl Simulation {
     }
     pub(super) fn resume(&mut self, city: City, current: Year, log: Vec<Applied>) -> SimResult<()> {
         let prefix = &self.schedule[..self.schedule.partition_point(|s| s.event.year <= current)];
-        if prefix.len() != log.len() {
+        let authored = log.iter().filter(|e| e.population.is_none());
+        if prefix.len() != authored.clone().count() {
             return Err(Failure::Drift(format!("event count through {current}")));
         }
-        for (s, e) in prefix.iter().zip(&log) {
+        for (s, e) in prefix.iter().zip(authored) {
             if digest(s) != e.definition {
                 return Err(Failure::Drift(format!("event {} in {}", e.id, e.year)));
             }
@@ -172,9 +188,13 @@ impl Simulation {
                 None => self.settings.start_year,
             };
             let start = self.log.len();
-            let batch = &self.schedule[start..];
+            let batch = &self.schedule[self.schedule.partition_point(|s| s.event.year < year)..];
             let count = batch.partition_point(|s| s.event.year == year);
-            if count > 0 {
+            let spec = self
+                .population
+                .as_ref()
+                .filter(|s| s.reference_year <= year);
+            if count > 0 || spec.is_some() {
                 // Stage just the live city, never the accumulated log. Commit only after all events succeed.
                 let mut next = self.city.clone();
                 let mut records = Vec::with_capacity(count);
@@ -190,7 +210,9 @@ impl Simulation {
                     )
                     .map_err(|e| s.error(e))?;
                     for (id, ch) in &record.changes {
-                        if ch.creates() && !created.insert(id.clone()) {
+                        if ch.creates()
+                            && (self.reserved.contains(id) || !created.insert(id.clone()))
+                        {
                             return Err(s.error(format!("duplicate or retired entity {id}")));
                         }
                     }
@@ -216,11 +238,51 @@ impl Simulation {
                 if dirty {
                     refresh(&mut next).map_err(|e| batch[count - 1].error(e))?;
                 }
-                let failed: Vec<_> = policy::evaluate(&next)
+                if let Some(spec) = spec {
+                    if self.settings.end_year == Some(year) {
+                        let additions = self
+                            .log
+                            .iter()
+                            .chain(&records)
+                            .flat_map(|r| &r.changes)
+                            .filter_map(|(id, op)| match op {
+                                Change::Create { entity } => Some((id, entity)),
+                                _ => None,
+                            });
+                        spec.check_targets(self.genesis.entities.iter().chain(additions))?;
+                    }
+                    let delta = population::advance(&next, spec, year, &records)?;
+                    delta.apply(&mut next)?;
+                    records.push(Applied {
+                        schema: SCHEMA,
+                        sequence: (start + records.len() + 1) as u64,
+                        year,
+                        priority: i32::MAX,
+                        id: Id(format!("~life:{year}")),
+                        source: "life-v1".into(),
+                        kind: "population.year".into(),
+                        description: None,
+                        summary: format!("{} life events", delta.events.len()),
+                        definition: digest(&(population::MODEL, spec, year)),
+                        affected: delta.events.iter().map(|e| e.subject.clone()).collect(),
+                        changes: BTreeMap::new(),
+                        population: Some(Box::new(delta)),
+                    });
+                }
+                let mut failed: Vec<_> = policy::evaluate(&next)
                     .into_iter()
                     .filter(|r| r.status != policy::Status::Pass)
                     .map(|r| r.policy.id)
                     .collect();
+                if let Some(p) = &next.population {
+                    failed.extend(
+                        p.stats()
+                            .findings
+                            .into_iter()
+                            .filter(|f| f.status == "fail")
+                            .map(|f| f.policy.id),
+                    );
+                }
                 if !failed.is_empty() {
                     findings.insert(year, failed);
                 }
@@ -263,6 +325,7 @@ impl Simulation {
             snapshots,
             findings,
             policies: policy::evaluate(&self.city),
+            census: self.city.population.as_ref().map(population::State::stats),
             fingerprint: fingerprint(target, &self.city),
         })
     }

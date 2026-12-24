@@ -1,0 +1,199 @@
+schema_version = 1
+walking_mm_s = 1450
+
+[city]
+id = "placeville"
+name = "Placeville"
+seed = 42
+
+[boundary]
+min = [-650, -480]
+max = [650, 480]
+
+[simulation]
+start_year = 1890
+end_year = 2026
+tick = "year"
+snapshot_interval = 10
+event_files = [
+  "history/1890-founding.toml",
+  "history/1910-industry.toml",
+  "history/1940-expansion.toml",
+  "history/1970-reuse.toml",
+  "history/1990-renewal.toml",
+  "history/2010-modern.toml",
+]
+
+# Twelve cottages appear in 1897. The census begins at that point.
+[population]
+reference_year = 1897
+initial_residents = 18
+seed = 1907
+
+[population.assumptions]
+birth = 65
+death = 3
+senior_death = 75
+immigration = 9
+emigration = 6
+strict = 230
+walking_minutes = 10
+
+[population.cohorts]
+1910 = 85
+1929 = 42
+1946 = 40
+1950 = 65
+1995 = 30
+2010 = 35
+2024 = 40
+
+# Positions and annual compensation in synthetic cents.
+[population.jobs]
+general-store = { positions=8, annual_cents=2400000 }
+station-news = { positions=5, annual_cents=2200000 }
+timber = { positions=24, annual_cents=3100000 }
+freight = { positions=22, annual_cents=3000000 }
+reading-room = { positions=12, annual_cents=2900000 }
+lunch = { positions=8, annual_cents=2200000 }
+cooperative = { positions=24, annual_cents=2600000 }
+mainline-coffee = { positions=9, annual_cents=2800000 }
+live-noods = { positions=12, annual_cents=2900000 }
+arts = { positions=20, annual_cents=2700000 }
+grounds-crew = { positions=15, annual_cents=3000000 }
+runner-up = { positions=6, annual_cents=2500000 }
+general-purpose = { positions=16, annual_cents=4200000 }
+grocer = { positions=12, annual_cents=3000000 }
+testing-in-production = { positions=5, annual_cents=3600000 }
+
+[[population.policies]]
+id = "available-space"
+kind = "unhoused"
+threshold = 10
+severity = "warning"
+
+[[population.policies]]
+id = "ten-minute-market"
+kind = "grocery_coverage"
+threshold = 3500
+severity = "warning"
+
+[[population.policies]]
+id = "seeking-work"
+kind = "unemployment"
+# Baseline plus a small buffer to flag major closures in this job-poor fixture.
+threshold = 5700
+severity = "warning"
+
+[[population.people]]
+id = "ida"
+name = "Ida Holloway"
+born = 1871
+arrived = 1897
+household = "mill-family"
+died = 1951
+
+[[population.people]]
+id = "les"
+name = "Les Bell"
+born = 1870
+arrived = 1897
+household = "mill-family"
+died = 1940
+
+[[population.people]]
+id = "lee"
+name = "Lee Holloway"
+born = 1906
+arrived = 1906
+household = "mill-family"
+died = 1983
+
+[[population.people]]
+id = "pax"
+name = "Pax Reed"
+born = 1910
+arrived = 1931
+household = "mill-family"
+died = 1988
+
+[[population.people]]
+id = "margaret-holloway"
+name = "Margaret Holloway"
+born = 1948
+arrived = 1948
+household = "mill-family"
+preferences = { minutes = 8 }
+
+[[population.people]]
+id = "ev"
+name = "Ev Vale"
+born = 1945
+arrived = 1975
+household = "mill-family"
+departed = 1995
+
+[[population.people]]
+id = "sid"
+name = "Sid Holloway"
+born = 1977
+arrived = 1977
+household = "mill-family"
+
+[[population.people]]
+id = "lou"
+name = "Lou Moss"
+born = 1972
+arrived = 1992
+household = "noodle-house"
+
+[[population.people]]
+id = "bea"
+name = "Bea Ford"
+born = 1991
+arrived = 2020
+household = "market-house"
+
+[[population.people]]
+id = "river"
+name = "River Vale"
+born = 2011
+arrived = 2025
+household = "new-arrivals"
+
+[[population.people]]
+id = "wren"
+name = "Wren Vale"
+born = 1982
+arrived = 2025
+household = "new-arrivals"
+
+[[population.orders]]
+year = 1897
+citizen = "ida"
+home = "cottages:block:0:0:lot:0:0:home"
+workplace = "general-store"
+
+[[population.orders]]
+year = 1950
+citizen = "lee"
+home = "garden:block:3:0:lot:1:0:home"
+
+[[population.orders]]
+year = 1974
+citizen = "margaret-holloway"
+workplace = "mainline-coffee"
+
+[[population.orders]]
+year = 1994
+citizen = "lou"
+workplace = "live-noods"
+
+[[population.orders]]
+year = 2020
+citizen = "bea"
+workplace = "grocer"
+
+[population.homes]
+"garden:block:3:0:lot:1:0:home" = { units=1, capacity=12 }
+"cottages:block:0:0:lot:0:0:home" = { units=1, capacity=12 }

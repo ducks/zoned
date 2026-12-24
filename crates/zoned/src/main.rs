@@ -1,10 +1,11 @@
+mod life;
 mod temporal;
 use clap::{Parser, Subcommand};
 use std::{fs, path::PathBuf, process::ExitCode};
 use temporal::Range;
 use zoned::planning;
 use zoned::simulation::Year;
-use zoned::{VERSION, artifacts, compile, json, parse};
+use zoned::{VERSION, artifacts, json, parse};
 #[derive(Parser)]
 #[command(
     version,
@@ -23,6 +24,40 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Command {
+    /// Report a census or list matching residents and households
+    Population(life::Census),
+    /// Show a citizen's scored choices and allocation rules
+    Explain {
+        citizen: String,
+        #[arg(long)]
+        year: Option<Year>,
+    },
+    /// Expand a typical week, optionally filtering to Monday (1) through Sunday (7)
+    Routine {
+        citizen: String,
+        #[arg(long)]
+        year: Option<Year>,
+        #[arg(long,value_parser=clap::value_parser!(u8).range(1..=7))]
+        day: Option<u8>,
+    },
+    /// Count scheduled intentions at HH:MM on a representative weekday (Monday is 1)
+    Activity {
+        #[arg(long)]
+        year: Option<Year>,
+        #[arg(long)]
+        day: u8,
+        #[arg(long)]
+        at: String,
+    },
+    /// Compare two censuses or the complete annual batch containing a named event
+    Impact {
+        #[arg(long,conflicts_with_all=["from","to"],required_unless_present="from")]
+        event: Option<String>,
+        #[arg(long, requires = "to")]
+        from: Option<Year>,
+        #[arg(long, requires = "from")]
+        to: Option<Year>,
+    },
     /// Advance annual history through an inclusive year or the configured end
     Simulate {
         #[arg(long, conflicts_with = "years")]
@@ -150,7 +185,7 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         zoned::simulation::load_schedule(root, &input)?;
         return Ok("configuration valid".into());
     }
-    let c = compile(input)?;
+    let c = planning::preview(root, input)?;
     if let Command::Render { theme, .. } = &cli.command {
         use zoned::render::{Theme, sheet};
         let file = root.join(".zoned/build");
@@ -183,7 +218,7 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
         if v["type"] != kind.as_str() {
             return Err("wrong entity kind".into());
         }
-        return Ok(json(&v));
+        return Ok(life::inspection(&c, &zoned::Id(id.clone()), v));
     }
     if matches!(cli.command, Command::Plan) {
         let p = planning::plan(root, &c)?;
@@ -191,11 +226,14 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
             return Ok(json(&p));
         }
         let ch = p.changes;
-        let results = ch
+        let mut results = ch
             .accessibility
             .iter()
             .map(|(id, r)| format!("\n{id} {}", r["trend"]))
             .collect::<String>();
+        if let Some(pop) = ch.population {
+            results.push_str(&format!("\n{}", pop.summary()));
+        }
         return Ok(format!(
             "+{} -{} ~{}{}\nPlan {}",
             ch.added.len(),
@@ -207,7 +245,12 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
     }
     if matches!(cli.command, Command::Validate | Command::Apply { .. }) {
         let reports = zoned::policy::evaluate(&c);
-        if reports.iter().any(|r| r.blocks()) {
+        let findings = c.population.as_ref().map(|p| p.stats().findings);
+        if findings
+            .as_ref()
+            .is_some_and(|v| v.iter().any(|f| f.blocks))
+            || reports.iter().any(|r| r.blocks())
+        {
             *code = ExitCode::from(3);
         } else if let Command::Apply { plan } = &cli.command {
             planning::apply(root, plan)?;
@@ -216,6 +259,31 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
             } else {
                 "Accepted local state".into()
             });
+        }
+        if let Some(population) = findings {
+            if cli.json {
+                return Ok(json(
+                    &serde_json::json!({"spatial":reports,"population":population}),
+                ));
+            }
+            let mut lines: Vec<_> = reports
+                .iter()
+                .map(|r| format!("{} {:?} · {}", r.policy.id, r.status, r.explanation))
+                .collect();
+            lines.extend(population.iter().map(|v| {
+                format!(
+                    "{} {} · {:?} actual {} threshold {} · {} applicable · blocking {}",
+                    v.policy.id,
+                    v.status,
+                    v.policy.kind,
+                    v.actual
+                        .map_or_else(|| "n/a".to_string(), |n| n.to_string()),
+                    v.policy.threshold,
+                    v.applicable,
+                    v.blocks
+                )
+            }));
+            return Ok(lines.join("\n"));
         }
         return Ok(if cli.json {
             json(&reports)
@@ -239,7 +307,7 @@ fn run(cli: &Cli, code: &mut ExitCode) -> Result<String, Box<dyn std::error::Err
 fn main() -> ExitCode {
     let cli = Cli::parse();
     let mut code = ExitCode::SUCCESS;
-    let temporal = temporal::dispatch(&cli);
+    let temporal = life::dispatch(&cli).or_else(|| temporal::dispatch(&cli));
     let raw = temporal.is_some();
     match temporal.unwrap_or_else(|| run(&cli, &mut code)) {
         Ok(msg) => {

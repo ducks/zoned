@@ -1,0 +1,7 @@
+[[events]]
+year = 2026
+id = "clear-cottage"
+priority = 100
+[events.action]
+type = "building.demolish"
+building = "cottages:block:0:0:lot:2:1:home"

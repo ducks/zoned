@@ -1,0 +1,43 @@
+schema_version = 1
+[city]
+id = "landing"
+name = "Landing"
+seed = 7
+[boundary]
+min = [-100,-100]
+max = [100,100]
+[[districts]]
+id = "court"
+name = "Court"
+min = [-50,-50]
+max = [50,50]
+columns = 1
+rows = 1
+
+[population]
+reference_year = 2000
+
+[population.assumptions]
+default_home = { units=0, capacity=2 }
+
+[population.homes]
+"court:block:0:0:lot:0:0:home" = { units=1, capacity=2 }
+
+[[population.policies]]
+id = "shelter"
+kind = "unhoused"
+threshold = 0
+
+[[population.people]]
+id = "one"
+name = "Ash Vale"
+born = 1970
+arrived = 2000
+household = "red"
+
+[[population.people]]
+id = "two"
+name = "Ash Vale"
+born = 1970
+arrived = 2000
+household = "blue"

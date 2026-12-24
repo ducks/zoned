@@ -133,7 +133,9 @@ impl Archive {
             last = Some(obj.year);
             let mut previous = None;
             for e in batch {
-                if e.schema != SCHEMA
+                if e.population.as_ref().is_some_and(|d| {
+                    d.updates.frame.model != population::MODEL || d.updates.frame.year != e.year
+                }) || e.schema != SCHEMA
                     || e.year != obj.year
                     || e.sequence != log.len() as u64 + 1
                     || !ids.insert(e.id.clone())
@@ -195,6 +197,15 @@ impl Archive {
         {
             return Err(Failure::Corrupt("incompatible snapshot".into()));
         }
+        if cp
+            .city
+            .population
+            .as_ref()
+            .is_some_and(|p| p.frame.year != cp.year)
+        {
+            return Err(Failure::Corrupt("wrong census year".into()));
+        }
+        population::verify(&cp.city)?;
         Ok(cp.city)
     }
     pub fn state_at(&self, y: Year) -> SimResult<City> {
@@ -249,7 +260,19 @@ impl Archive {
     }
     /// Verify independent replay, without relying on any cached state.
     pub fn verify(&self) -> SimResult<String> {
-        let hash = fingerprint(self.current(), &self.replay(self.current())?);
+        let mut city = self.genesis.clone();
+        for batch in self.log.chunk_by(|a, b| a.year == b.year) {
+            engine::forward(&mut city, batch)?;
+            if let Some(p) = &city.population {
+                let batch_year = batch[0].year;
+                if p.frame.year != batch_year || batch.last().is_none_or(|e| e.population.is_none())
+                {
+                    return Err(Failure::Corrupt(format!("missing Life tick {batch_year}")));
+                }
+            }
+            population::verify(&city)?;
+        }
+        let hash = fingerprint(self.current(), &city);
         if hash != self.meta.fingerprint {
             return Err(Failure::Corrupt(
                 "replayed state fingerprint differs from manifest".into(),
@@ -319,6 +342,7 @@ pub fn simulate(root: &Path, run: Run) -> SimResult<Report> {
             return Err(Failure::Corrupt("current fingerprint differs".into()));
         }
         let mut sim = Simulation::initialize(archive.genesis, settings, events)?;
+        sim.attach_population(config.0.population);
         sim.resume(city, m.current, archive.log)?;
         let prefix = archive.prefixes[m.sequence].clone();
         (sim, archive.meta, prefix)

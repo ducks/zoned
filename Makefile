@@ -1,4 +1,4 @@
-targets := help build release test check fmt lint bench docs examples placeville clean dist simulate placeville-history verify-history test-simulation bench-simulation
+targets := help build release test check fmt lint bench docs examples placeville clean dist simulate placeville-history verify-history test-simulation bench-simulation placeville-life population-bench scenarios
 .PHONY: $(targets)
 help:
 	@echo $(targets)
@@ -41,3 +41,15 @@ test-simulation:
 	cargo test --locked --lib --test simulation --test history_cli
 bench-simulation:
 	cargo bench --locked --bench history
+
+LIFE := examples/placeville-life
+placeville-life:
+	cargo run --release --locked -- -C $(LIFE) simulate
+	cargo run --release --locked -- -C $(LIFE) replay --verify
+	cargo run --release --locked -- -C $(LIFE) build
+	cargo run --release --locked -- -C $(LIFE) population
+	cargo run --release --locked --example atlas -- $(LIFE) dist/life
+scenarios:
+	cargo run --release --locked --example scenarios
+population-bench: placeville-life
+	cargo bench --locked --bench life
