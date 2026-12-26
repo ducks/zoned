@@ -1,155 +1,117 @@
 # Zoned
 
-**Terraform for the meatspace.** Deterministic cities. Nondeterministic people.
+**Terraform for the meatspace.**<br>
+Deterministic cities. Nondeterministic people.
 
-Zoned is a Rust library and CLI for describing cities in TOML. Generate a street network, draw a map, measure walking access, and replay a city's history through the lives of synthetic residents. The compiler and historical atlas run offline.
+Zoned is a Rust library and command-line tool for building cities from TOML. Describe a town, generate its streets and buildings, then replay its history to see how a planning decision changes someone's life.
 
-## Try Placeville
+<img src="docs/maps/placeville-1890.svg" width="49%" alt="Placeville in 1890, two buildings beside the railway"> <img src="docs/maps/placeville-2026.svg" width="49%" alt="Placeville in 2026, ten districts around General Purpose Circle">
 
-With Nix and flakes enabled, run the following from a terminal.
+*Placeville, 1890 and 2026. Same scale, 137 years of municipal decisions.*
+
+**Try it locally** — Run `make placeville-life` and open dist/life/index.html in your browser.
+
+## What happened to Margaret's house?
+
+In 1975, Margaret Holloway lives in Garden Terrace. Her walk to work at Mainline Coffee takes **10 minutes and 31 seconds**.
+
+In 2022, the town approves a change of use.
+
+~~~toml
+[[events]]
+id = "reuse-home"
+year = 2022
+[events.action]
+type = "building.change_use"
+building = "garden:block:3:0:lot:1:0:home"
+use = "commercial"
+~~~
+
+That's Margaret's building. Seven people live in her household. Zoned checks the vacant homes and finds none large enough for all seven. The following year, Circle Market moves into their former home.
+
+The event says nothing about Margaret. Zoned connects the building to its occupants, checks the available housing, and records why the household could not relocate.
+
+## Explore Placeville
+
+Use Rust via rustup and GNU Make, or run `nix develop` inside the checkout before the Make step.
 
 ~~~sh
 git clone https://github.com/ducks/zoned.git
 cd zoned
-nix develop
-make check
-make placeville
-make placeville-history
 make placeville-life
 ~~~
 
-If flakes are disabled, use `nix --extra-experimental-features 'nix-command flakes' develop`. Alternatively, install rustup and GNU Make and skip the Nix step. The first build needs access to dependencies.
+The first build downloads dependencies. After that, the simulation and atlas work offline.
 
-| Open locally | What you'll see |
-| --- | --- |
-| `examples/placeville/.zoned/build/map.svg` | A municipal survey with parcels, homes, plazas, railways and named businesses |
-| `examples/placeville/.zoned/build/report.json` | Walking distances to the nearest grocery and the six homes outside the ten-minute target |
-| dist/life/index.html | An inhabited atlas with searchable residents, walking routes, housing, workplaces and two themes |
-| `dist/history/index.html` | An offline atlas with 29 dated maps, a timeline slider, event summaries and building counts |
+**Open dist/life/index.html in a browser.** Search for Margaret, move the slider to 1975, and follow her walk to work. Advance to 2022 and select the displacement layer. No server required.
 
-![Placeville municipal survey showing the railway, General Purpose Circle and six establishments](examples/placeville/map.svg)
-
-**The two examples use different town plans.** The static design in `examples/placeville` has 518 homes. All have a route to Circle Market, and 512 are within ten minutes. Move the market and compare results using `examples/placeville/README.md`. A light map is in `examples/placeville/map-light.svg`.
-
-The fictional chronology in `examples/placeville-history` starts with two buildings in 1890. By 2026 it has 315 buildings, including 303 homes, across ten districts. Its 86 recorded events span 137 years.
-
-## Who lost a home in 2022?
-
-The populated example shares the fictional chronology. Its first census takes place in 1897 when twelve cottages open. By 2026, 556 synthetic residents live in 208 households. Fourteen households cannot find a suitable unit despite 109 vacancies.
+To see the records behind the map, run these commands from the repository root.
 
 ~~~sh
 z=target/release/zoned
 p=examples/placeville-life
-"$z" -C "$p" population
+
 "$z" -C "$p" inspect citizen margaret-holloway --year 1975
 "$z" -C "$p" history margaret-holloway
 "$z" -C "$p" impact --event reuse-home --json
-"$z" -C "$p" population --from 1897 --to 2026 --csv
 "$z" -C "$p" replay --verify
+~~~
+
+In the impact report, `linked` identifies the displacement of `mill-family`. The annual totals include a second household displaced for a different reason.
+
+## What if the town built bigger homes?
+
+By 2026 Placeville has **556 residents, 109 vacant units and 14 households without a home**. Those households are too large for the available units.
+
+~~~sh
 make scenarios
 ~~~
 
-Search for Margaret in dist/life/index.html. In 1975 she walks to Mainline Coffee. In 2022 her household loses its home to a commercial conversion. Follow the evidence in examples/placeville-life/README.md, including six repeatable experiments. See docs/population.md to populate your own town.
+The experiments compare independent versions of Placeville at the end of 2026.
 
-## Ask the municipal archive
+| Change | What the model records |
+| --- | --- |
+| Add 27 units, including larger homes | All 14 unhoused households find accommodation |
+| Close Circle Market | 12 workers lose jobs. Of 97 households that shopped there, 93 find another store and four lose access |
+| Demolish an occupied cottage | Four residents move together into a replacement home |
+| Close Hill Steps during railway works | 59 households lose grocery access |
 
-After the quickstart, run these commands from the repository root.
+Open dist/scenarios/housing-impact.json for the before and after counts and affected IDs. The experiment files and walkthrough are in examples/placeville-life/README.md.
 
-~~~sh
-z=target/debug/zoned
-p=examples/placeville-history
-"$z" -C "$p" history mainline-station
-"$z" -C "$p" inspect building mainline-station --year 1930
-"$z" -C "$p" timeline --from 1970 --to 1989
-"$z" -C "$p" history warehouse
-"$z" -C "$p" render --year 1890
-"$z" -C "$p" render --year 2026
-"$z" -C "$p" diff --from 1950 --to 2026
-"$z" -C "$p" analyze --from 1890 --to 2026 --step 10 --csv
-"$z" -C "$p" replay --verify
-~~~
+## Build your own town
 
-The warehouse was built in 1914, lost its freight tenant in 1971 and was demolished in 1979. Its history remains available after it disappears from the map. The dated sheets go to `examples/placeville-history/.zoned/build/history/`.
-
-A year means the state after all events in that year. Compare two dates with `diff` for net changes. Use `timeline` to find a shop that opened and closed between those dates.
-
-### Start a history from scratch
-
-The following example copies just the authored files into a temporary directory. It works even if the atlas has already advanced the original project to 2026.
-
-~~~sh
-z=target/debug/zoned
-trial=$(mktemp -d)
-cp examples/placeville-history/Zoned.toml "$trial/"
-cp -R examples/placeville-history/history "$trial/"
-"$z" -C "$trial" simulate --until 1950
-"$z" -C "$trial" simulate --until 2026 --dry-run
-"$z" -C "$trial" simulate --until 2026
-"$z" -C "$trial" replay --verify
-~~~
-
-The first run commits 38 events. Resuming adds 48. A dry run evaluates the same transitions without writing files. Historical reads use the saved initial city and event log independently of current source edits.
-
-See `docs/placeville-history.md` for the full walkthrough, `docs/events.md` for the event catalog, `docs/simulation.md` for persistence and recovery, and `docs/history.md` for query options.
-
-## Create a town
+You can start with just a street plan. Population and history are optional.
 
 ~~~sh
 make build
 target/debug/zoned init my-town
-target/debug/zoned -C my-town check
 target/debug/zoned -C my-town build
-target/debug/zoned -C my-town plan --json
 ~~~
 
-Edit `my-town/Zoned.toml` to change the starter town, Ford. The default project is the current directory. Use `-C` to select another project and `--json` for structured output.
+Open my-town/.zoned/build/map.svg. Edit a street in my-town/Zoned.toml, run the build command again, and compare the map. When you're ready to keep a baseline, `plan` previews changes and `apply` accepts a reviewed plan locally.
 
-| Command | Effect |
+## How it works
+
+- **Space.** Zoned generates rectangular blocks, parcels and buildings. It splits walkable streets at connected intersections and measures routes along the network.
+- **Time.** An annual event log records construction, demolition, business moves and policy changes. Query any committed year or replay the archive to verify its fingerprint.
+- **Life.** Synthetic residents compete for finite homes and jobs. Their preferences influence which destinations they choose. Seeded decisions and recorded outcomes make a run reproducible.
+
+Placeville is fictional. The results describe the assumptions in its configuration. They do not predict real behavior or establish regulatory compliance.
+
+## Field guide
+
+| I want to… | Start here |
 | --- | --- |
-| `init DIRECTORY` | Create a new directory with a starter configuration |
-| `check` | Check configuration and scheduled event definitions without generating land |
-| `build` | Write city.json, map.svg, report.json and manifest.json under .zoned/build, even with policy violations |
-| `validate` | Evaluate the design's policies and return their enforcement result |
-| `plan --json` | Compare the design with accepted state and issue a review token |
-| `apply --plan TOKEN` | Recheck and accept a passing plan locally, retaining prior state |
-| `simulate --until YEAR` | Advance an opted-in project through the target year |
-| `timeline` | List committed events, optionally filtered by year, type or entity |
-| `history ID` | Show an entity's lifecycle and related events |
-| `inspect KIND ID` | Inspect a design entity. Add --year YEAR for historical state |
-| `render --theme light` | Render a separate SVG. Dark is the default. Add --year YEAR or a range for historical sheets |
-| `analyze --year YEAR` | Measure historical buildings, businesses, streets and policy outcomes |
-| `diff before.json after.json` | Compare two snapshots. Use --from YEAR --to YEAR instead for historical endpoints |
-| `replay --verify` | Reconstruct the latest city from the initial state and log, then verify its fingerprint |
-| population | Show census statistics, add citizens or households to list active records, or use --from and --to for a series |
-| explain ID | Show a citizen's choices, scores and selection rules |
-| routine ID | Expand weekly intentions, optionally with --day 1 through 7 |
-| activity --day 1 --at 08:55 | Count scheduled activities and unknown locations |
-| impact --event ID | Show annual changes. Use --json for linked records or --from and --to for an interval |
-| `version` | Print the compiler version |
+| Write a town plan | docs/configuration.md |
+| Find a command or understand local state | docs/cli.md |
+| Move a grocery store on a separate, static town plan | examples/placeville/README.md |
+| Author events and replay a century | docs/placeville-history.md and docs/events.md |
+| Add residents or understand the census | docs/population.md |
+| Check what the model leaves out | docs/limitations.md |
+| Embed or extend the Rust library | docs/architecture.md and CONTRIBUTING.md |
 
-`plan` and `apply` manage the declarative design in `.zoned/state.json`. Only `simulate` advances history in `.zoned/simulation/`. Add a `[simulation]` table to opt in. Future events can change. Editing committed events requires an explicit rebuild.
-
-Exit codes are 0 for success, 1 for input or execution errors, 2 for argument errors and 3 for blocking policy results from `validate` or `apply`. Historical policy failures remain recorded observations.
-
-## Model and limits
-
-Zoned subdivides rectangular grids, reserves land, splits walking links by level and calculates shortest paths from residential entrances. Spatial walking coverage counts buildings. An optional [population] section adds separate resident-weighted reports and policies. With both population and simulation enabled, build and plan preview the declared end year. A census from the archive can therefore be earlier than a proposed build. Seeded assumptions make fictional choices reproducible. They provide no evidence of predictive accuracy, economic viability or regulatory compliance.
-
-Start with `docs/configuration.md`, `docs/architecture.md` and `docs/architecture/determinism.md`. See `docs/generation.md`, `docs/accessibility.md`, `docs/policies.md` and `docs/limitations.md` for assumptions. Local state recovery is in `docs/decisions/002-state.md`.
-
-## Development
-
-Run `make help` for all targets. Use `make test-simulation` for history tests and `make bench-simulation` for timings. `nix build` produces `result/bin/zoned`. `make dist` creates a local host archive.
-
-~~~sh
-docker build -t zoned:local .
-docker run --rm --network none -v "$PWD/examples/placeville:/project:ro" zoned:local check
-~~~
-
-For writes use a writable mount and `--user` matching its owner.
-
-Add policies with threshold tests, generators with locality tests, and renderers with inspected snapshots. New municipalities belong under `examples/`. See `CONTRIBUTING.md` and `docs/roadmap.md`.
+Run `make help` for development targets and `make check` for formatting, linting and tests.
 
 ## License
 
-This repository is public. An open-source license has yet to be selected.
+The repository is public. An open-source license has yet to be selected.
