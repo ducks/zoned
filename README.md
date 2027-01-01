@@ -72,11 +72,22 @@ The experiments compare independent versions of Placeville at the end of 2026.
 | Change | What the model records |
 | --- | --- |
 | Add 27 units, including larger homes | All 14 unhoused households find accommodation |
-| Close Circle Market | 12 workers lose jobs. Of 97 households that shopped there, 93 find another store and four lose access |
+| Close Circle Market | 12 workers lose jobs. Of 97 households that preferred it, 93 find another store and four lose access |
 | Demolish an occupied cottage | Four residents move together into a replacement home |
 | Close Hill Steps during railway works | 59 households lose grocery access |
 
 Open dist/scenarios/housing-impact.json for the before and after counts and affected IDs. The experiment files and walkthrough are in examples/placeville-life/README.md.
+
+## Can a household afford its preferred store?
+
+In the Commerce example, three residents have 560,000 cents left after other annual expenses. Their preferred store charges 630,000. They spend 510,000 at Depot Cooperative instead.
+
+~~~sh
+make placeville-commerce commerce-scenarios
+target/release/zoned -C examples/placeville-commerce inspect household house:citizen:1929:24 --year 2026
+~~~
+
+Open dist/commerce/index.html and select Grocery purchases. Follow the household to the store, then compare the [four experiments](examples/placeville-commerce/README.md). A cheaper basket brings one family back to Circle Market. Closing the market leaves nine fewer households buying groceries.
 
 ## Build your own town
 
@@ -95,6 +106,7 @@ Open my-town/.zoned/build/map.svg. Edit a street in my-town/Zoned.toml, run the 
 - **Space.** Zoned generates rectangular blocks, parcels and buildings. It splits walkable streets at connected intersections and measures routes along the network.
 - **Time.** An annual event log records construction, demolition, business moves and policy changes. Query any committed year or replay the archive to verify its fingerprint.
 - **Life.** Synthetic residents compete for finite homes and jobs. Their preferences influence which destinations they choose. Seeded decisions and recorded outcomes make a run reproducible.
+- **Commerce.** An optional annual statement follows wages into household budgets and grocery sales. Each store accounts for payroll, supplies and fixed costs.
 
 Placeville is fictional. The results describe the assumptions in its configuration. They do not predict real behavior or establish regulatory compliance.
 
@@ -107,6 +119,7 @@ Placeville is fictional. The results describe the assumptions in its configurati
 | Move a grocery store on a separate, static town plan | examples/placeville/README.md |
 | Author events and replay a century | docs/placeville-history.md and docs/events.md |
 | Add residents or understand the census | docs/population.md |
+| Configure groceries, costs and affordability | [Commerce model 1](docs/milestones/03-commerce.md) |
 | Check what the model leaves out | docs/limitations.md |
 | Embed or extend the Rust library | docs/architecture.md and CONTRIBUTING.md |
 

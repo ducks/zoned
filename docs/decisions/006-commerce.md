@@ -1,6 +1,6 @@
 # 006 · Annual grocery purchases and operating results
 
-Proposed for [Commerce model 1](../milestones/03-commerce.md). Builds on [annual population resolution](005-life.md).
+Accepted for [Commerce model 1](../milestones/03-commerce.md). Builds on [annual population resolution](005-life.md).
 
 ## Context
 
@@ -19,3 +19,7 @@ Report a grocer's operating result without enforcing solvency. A shop can serve 
 Commerce reads Life and never changes its decisions. A purchase can differ from a scheduled visit. Explain that distinction in both views. Reuse route trees within the census and retain only bounded decision evidence. Avoid a second clock, journal or routing pass over the graph.
 
 Version the optional Commerce payload independently. A change to affordability, allocation or settlement semantics requires a new Commerce model version and replay fixtures. A change to Life choices also requires review of the Life version. Omitted Commerce must leave old artifacts identical.
+
+## Implementation
+
+Keep the Commerce model number on each accounts payload. Normalize policy limits into the existing census findings so validate and apply use one acceptance path. Share the current year's routing trees and filter eligible quotes with the same preference order as Life. Store explicit removals alongside changed maps. Reject duplicate keys and inconsistent removals. Opening an enabled archive audits annual accounting without route construction. Independent replay also checks physical eligibility using the existing Life verifier. This costs an additional linear traversal on archive open.

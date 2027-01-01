@@ -26,6 +26,13 @@ struct Cli {
 enum Command {
     /// Report a census or list matching residents and households
     Population(life::Census),
+    /// Report annual household purchases and grocery accounts in cents
+    Commerce {
+        #[command(flatten)]
+        range: Range,
+        #[arg(long, conflicts_with = "json")]
+        csv: bool,
+    },
     /// Show a citizen's scored choices and allocation rules
     Explain {
         citizen: String,

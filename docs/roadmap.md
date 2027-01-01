@@ -23,18 +23,18 @@ The baseline passed 16 tests with no pre-existing failures. See docs/placeville-
 - [x] Exercise the inhabited atlas, six reference scenarios and a 10000-citizen benchmark. See docs/milestones/02-life.md.
 - [ ] Extend sensitivity testing and shared routing caches before introducing larger workloads.
 
-## Milestone 03 · Commerce · proposed
+## Milestone 03 · Commerce · complete
 
-Can a household buy groceries at a store it can reach, and can that store cover its costs? See the [specification and worked example](milestones/03-commerce.md) and [decision 006](decisions/006-commerce.md). Implementation has yet to start.
+Can a household buy groceries at a store it can reach, and can that store cover its costs? See the [specification and worked example](milestones/03-commerce.md) and [decision 006](decisions/006-commerce.md).
 
-- [ ] C0 Measure the Life baseline, including many providers and sensitivity to walking limits and pay. Verify existing route sharing.
-- [ ] C1 Turn filled jobs into payroll and calculate household budgets.
-- [ ] C2 Resolve affordable grocery purchases and reconcile household spending with sales and operating results.
-- [ ] C3 Persist versioned annual accounts and verify historical reconstruction, resume and disabled compatibility.
-- [ ] C4 Expose statements, purchase explanations, impact reports, an affordability policy and offline atlas layers.
-- [ ] C5 Run independent price, wage, closure and street experiments in a separate Placeville example. Record performance and review artifacts.
+- [x] C0 Measure the Life baseline, including many providers and sensitivity to walking limits and pay. Verify existing route sharing.
+- [x] C1 Turn filled jobs into payroll and calculate household budgets.
+- [x] C2 Resolve affordable grocery purchases and reconcile household spending with sales and operating results.
+- [x] C3 Persist versioned annual accounts and verify historical reconstruction, resume and disabled compatibility.
+- [x] C4 Expose statements, purchase explanations, impact reports, an affordability policy and offline atlas layers.
+- [x] C5 Run independent price, wage, closure and street experiments in a separate Placeville example. Record performance and review artifacts.
 
-Finish when a single purchase can be traced from wages through a household budget to a store's result, and all three statements reconcile after replay. Review the evidence before introducing automatic closures.
+The [Placeville walkthrough](../examples/placeville-commerce/README.md) traces a purchase from wages through a household budget to Depot Cooperative. All three statements reconcile after replay. See [benchmarks](performance.md) for the cost of adding providers. Before automatic closures, investigate funding and external demand.
 
 The prospective sequence continues with 04 Government, 05 Alternatives, 06 Placeville and 07 Emergence. These remain separate investigations.
 

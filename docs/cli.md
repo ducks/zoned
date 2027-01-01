@@ -100,3 +100,11 @@ docker run --rm --network none -v "$PWD/examples/placeville:/project:ro" zoned:l
 For writes use a writable mount and `--user` matching its owner.
 
 Add policies with threshold tests, generators with locality tests, and renderers with inspected snapshots. New municipalities belong under `examples/`. See `CONTRIBUTING.md` and `docs/roadmap.md`.
+
+## Commerce
+
+Run `make placeville-commerce`, then try `target/release/zoned -C examples/placeville-commerce commerce --year 2026 --json`. Use `commerce --from 1897 --to 2026 --csv` for annual statements. Ranges skip pre-census years. Historical dates require committed history. Without a date or archive, Commerce previews source.
+
+Inspect a household for wage contributors, preferred quote, actual purchase and unmet needs. Inspect a business for payroll, customers and grocery results. The commerce field of a population impact lists changes between endpoints for continuing households and stores. Closures are separate from loss transitions. A purchase event records a changed store, spend or outcome. Event associations can include same-year street edits.
+
+See [Commerce model 1](milestones/03-commerce.md) for inputs, annual cents and reconciliation. The optional unaffordable_households limit appears with the population findings. Always read it alongside no_access in the Commerce report.

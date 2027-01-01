@@ -1,0 +1,99 @@
+schema_version = 1
+[city]
+id = "alder"
+name = "Alder Bay"
+seed = 9
+[boundary]
+min = [-300,-200]
+max = [300,200]
+[[districts]]
+id = "east"
+name = "East Wharf"
+min = [40,-120]
+max = [240,120]
+columns = 2
+rows = 3
+[[districts]]
+id = "west"
+name = "West Wharf"
+min = [-240,-120]
+max = [-40,120]
+columns = 2
+rows = 3
+
+[[streets]]
+id = "pier"
+name = "Pier Walk"
+from = [-240,0]
+to = [240,0]
+
+[[businesses]]
+id = "market"
+name = "Pier Market"
+street = "pier"
+at = [140,0]
+services = ["grocery"]
+
+[[businesses]]
+id = "far"
+name = "Far Market"
+street = "pier"
+at = [-220,0]
+services = ["grocery"]
+
+[[businesses]]
+id = "mill"
+name = "Mill"
+street = "pier"
+at = [130,0]
+
+[population]
+reference_year = 2000
+
+[population.jobs]
+market = { positions=1, annual_cents=150 }
+mill = { positions=1, annual_cents=100 }
+
+[[population.people]]
+id = "lee"
+name = "Lee"
+born = 1970
+arrived = 2000
+household = "pair"
+
+[[population.people]]
+id = "sam"
+name = "Sam"
+born = 1995
+arrived = 2000
+household = "pair"
+
+[[population.people]]
+id = "kim"
+name = "Kim"
+born = 1970
+arrived = 2000
+household = "solo"
+
+[[population.orders]]
+year = 2000
+citizen = "lee"
+workplace = "market"
+
+[[population.orders]]
+year = 2000
+citizen = "kim"
+workplace = "mill"
+
+[commerce]
+outside_income_per_resident_cents = 0
+other_cost_per_resident_cents = 0
+
+[commerce.grocers]
+market = { basket_cents=100, unit_cost_cents=40, fixed_cost_cents=10 }
+far = { basket_cents=60, unit_cost_cents=40, fixed_cost_cents=10 }
+
+[[commerce.policies]]
+id = "food-budget"
+kind = "unaffordable_households"
+threshold = 0

@@ -281,6 +281,7 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
                             "coffee"
                                 | "employment"
                                 | "grocery"
+                                | "purchase"
                                 | "grocery_route"
                                 | "commute_route"
                                 | "coffee_route"
@@ -436,6 +437,22 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
             )
         }
     }
+    if let Some(a) = &p.commerce {
+        for (id, b) in &a.households {
+            let prior = old.and_then(|p| p.commerce.as_ref()?.households.get(id));
+            if prior.is_none_or(|v| {
+                v.store != b.store || v.spend_cents != b.spend_cents || v.reason != b.reason
+            }) {
+                emit(
+                    id,
+                    "purchase",
+                    prior.and_then(|v| v.store.clone()),
+                    b.store.clone(),
+                    &b.reason,
+                );
+            }
+        }
+    }
     // Preserve the link to the specific residence change when a provider
     // remains open but a household loses its origin or changes its route.
     let moves: BTreeMap<_, _> = events
@@ -445,7 +462,7 @@ fn changes(p: &mut State, old: Option<&State>, records: &[simulation::Applied]) 
         .collect();
     for e in &mut events {
         let group = match e.kind.as_str() {
-            "grocery" | "grocery_route" => Some(&e.subject),
+            "purchase" | "grocery" | "grocery_route" => Some(&e.subject),
             "employment" | "coffee" | "coffee_route" | "commute_route" => {
                 p.citizens[&e.subject].household.as_ref()
             }
@@ -492,6 +509,7 @@ pub fn advance(c: &City, s: &Spec, y: Year, records: &[simulation::Applied]) -> 
         policies: s.policies.clone(),
     };
     let mut p = State {
+        commerce: None,
         frame,
         citizens: old.map(|p| p.citizens.clone()).unwrap_or_default(),
         households: old.map(|p| p.households.clone()).unwrap_or_default(),
@@ -501,6 +519,9 @@ pub fn advance(c: &City, s: &Spec, y: Year, records: &[simulation::Applied]) -> 
     let events = changes(&mut p, old, records);
     verify_state(c, &p, false)?;
     if let Some(old) = old {
+        if let (Some(a), Some(before)) = (&mut p.commerce, &old.commerce) {
+            a.sparsify(before);
+        }
         p.citizens.retain(|id, x| old.citizens.get(id) != Some(x));
         p.households
             .retain(|id, x| old.households.get(id) != Some(x))

@@ -19,7 +19,7 @@ select,#find{padding:.5rem;font:inherit;max-width:100%;background:#f2efe5;color:
 <nav><output id="date"></output><button id="back">Previous</button><input type="range" min="0" value="0" id="slider" aria-label="Survey year"><button id="next">Next</button><button id="theme">Light sheet</button></nav>
 <section hidden id="controls">
 <p id="summary"></p>
-<select aria-label="Layer" id="mode"><option value="off">Survey</option><option value="density" selected>Population</option><option value="occupied">Occupancy</option><option value="vacant">Vacancies</option><option value="jobs">Employees</option><option value="positions">Positions</option><option value="access">Grocery gaps</option><option value="displaced">Displacement</option></select>
+<select aria-label="Layer" id="mode"><option value="off">Survey</option><option value="density" selected>Population</option><option value="occupied">Occupancy</option><option value="vacant">Vacancies</option><option value="jobs">Employees</option><option value="positions">Positions</option><option value="access">Grocery gaps</option><option value="displaced">Displacement</option>COMMERCE_OPTIONS</select>
 <input type="search" id="find" list="matches" aria-label="Resident name or entity ID" placeholder="Resident or entity ID"><datalist id="matches"></datalist><span id="legend"></span>
 <div aria-live="polite"><p id="details"></p><div id="changes"></div></div></section>
 <figure><img id="sheet" alt="Historical survey"><canvas width="1600" height="1040" id="layer"></canvas></figure><aside aria-live="polite"><strong id="counts"></strong><p id="period"></p><ul id="notes"></ul></aside>
@@ -47,7 +47,7 @@ function life(i){
  el('controls').hidden=!people;
  el('summary').textContent=frames[i].life?.summary||(people?'Census has not started':'');
  const options=[...rows('p').map(([k,x])=>[k,x[0]]),...rows('j').map(([k,x])=>[k,x[2]]),...rows('b').map(([k,x])=>[k,x[3]||'Building'])];
- el('matches').replaceChildren(...options.map(([k,x])=>new Option(x,k)));
+COMMERCE_SEARCH el('matches').replaceChildren(...options.map(([k,x])=>new Option(x,k)));
  paint();
 }
 function paint(){
@@ -101,7 +101,7 @@ function paint(){
    dot(x[0],14,red);history=past.filter(e=>e[3]===id||e[4]===id);
   }
  }
- el('details').textContent=info;
+COMMERCE_LAYER el('details').textContent=info;
  el('changes').textContent=history.slice(-5).map(e=>e[0]+' '+e[1]+' '+e[2]+' '+e[5].join(', ')).join('  /  ');
 }
 canvas.onclick=e=>{

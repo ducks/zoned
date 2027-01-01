@@ -1,4 +1,4 @@
-targets := help build release test check fmt lint bench docs examples placeville clean dist simulate placeville-history verify-history test-simulation bench-simulation placeville-life population-bench scenarios
+targets := help build release test check fmt lint bench docs examples placeville clean dist simulate placeville-history verify-history test-simulation bench-simulation placeville-life population-bench scenarios placeville-commerce commerce-scenarios commerce-bench
 .PHONY: $(targets)
 help:
 	@echo $(targets)
@@ -53,3 +53,16 @@ scenarios:
 	cargo run --release --locked --example scenarios
 population-bench: placeville-life
 	cargo bench --locked --bench life
+
+COMMERCE := examples/placeville-commerce
+placeville-commerce:
+	cargo run --release --locked -- -C $(COMMERCE) simulate
+	cargo run --release --locked -- -C $(COMMERCE) replay --verify
+	cargo run --release --locked -- -C $(COMMERCE) build
+	cargo run --release --locked -- -C $(COMMERCE) commerce
+	cargo run --release --locked --example atlas -- $(COMMERCE) dist/commerce
+commerce-scenarios:
+	cargo run --release --locked --example commerce_scenarios
+commerce-bench:
+	cargo build --release --locked --example commerce_bench
+	@set -e; for n in 100 1000 10000; do for k in 1 16; do for model in life commerce; do target/release/examples/commerce_bench $$n $$k $$model; done; done; done

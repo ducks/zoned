@@ -165,3 +165,61 @@ fn failed_annual_transaction() {
         "green"
     );
 }
+
+#[test]
+fn commerce_history_and_acceptance() {
+    let fixture = include_str!("../../../examples/two-stores/Zoned.toml");
+    let source =
+        format!("{fixture}\n[simulation]\nstart_year=1999\nend_year=2004\nsnapshot_interval=2\n");
+    let p = Project::new("commerce", &source);
+    let direct = Project::new("commerce-direct", &source);
+    let expected = direct.get("simulate");
+    p.get("simulate --until 2001");
+    assert_eq!(p.get("simulate")["fingerprint"], expected["fingerprint"]);
+    assert_eq!(
+        p.get("replay --verify")["fingerprint"],
+        expected["fingerprint"]
+    );
+    assert_eq!(p.get("commerce --year 2000")["sales"], 220);
+    p.run("commerce --year 1999", 1);
+    assert_eq!(
+        p.get("inspect household pair --year 2000")["commerce"]["store"],
+        "far"
+    );
+    assert_eq!(
+        p.get("inspect business far --year 2001")["commerce"]["customers"][0],
+        "pair"
+    );
+    let csv = Command::new(env!("CARGO_BIN_EXE_zoned"))
+        .arg("-C")
+        .arg(&p.0)
+        .args(["commerce", "--from", "1999", "--to", "2004", "--csv"])
+        .output()
+        .unwrap();
+    assert!(csv.status.success());
+    let text = String::from_utf8(csv.stdout).unwrap();
+    let mut lines = text.lines();
+    let column = lines
+        .next()
+        .unwrap()
+        .split(',')
+        .position(|s| s == "sales")
+        .unwrap();
+    assert_eq!(
+        lines
+            .map(|l| l.split(',').nth(column).unwrap())
+            .collect::<Vec<_>>(),
+        vec!["220"; 5]
+    );
+    let manifest = p.0.join(".zoned/simulation/manifest.json");
+    let before = fs::read(&manifest).unwrap();
+    p.write(&source.replace("basket_cents=60", "basket_cents=76"));
+    p.run("simulate", 1);
+    assert_eq!(fs::read(manifest).unwrap(), before);
+    assert_eq!(p.run("validate", 3)["population"][0]["affected"][0], "pair");
+    let plan = p.get("plan");
+    p.run(
+        &format!("apply --plan {}", plan["token"].as_str().unwrap()),
+        3,
+    );
+}

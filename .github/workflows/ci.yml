@@ -7,5 +7,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: make check examples docs placeville-history scenarios
+      - run: make check examples docs placeville-history scenarios placeville-commerce commerce-scenarios
       - run: git diff --exit-code

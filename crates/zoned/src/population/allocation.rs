@@ -30,6 +30,14 @@ impl<'a> Routes<'a> {
         Some((mm + self.city.walking_mm_s - 1) / self.city.walking_mm_s)
     }
     fn choose(&self, request: Request<'_>, options: &BTreeMap<Id, Jobs>) -> Choice {
+        self.select(request, options, |_| true)
+    }
+    fn select(
+        &self,
+        request: Request<'_>,
+        options: &BTreeMap<Id, Jobs>,
+        mut accept: impl FnMut(&Id) -> bool,
+    ) -> Choice {
         let Request {
             home,
             pref,
@@ -72,6 +80,9 @@ impl<'a> Routes<'a> {
                 continue;
             }
             screened.eligible += 1;
+            if !accept(id) {
+                continue;
+            }
             let same = previous.destination.as_ref() == Some(id);
             let score = seconds + over
                 - i64::from(job.annual_cents / 10000) * i64::from(pref.income_weight)
@@ -339,6 +350,28 @@ pub(super) fn assign(c: &City, p: &mut State, s: &Spec) -> Result<()> {
                 x.job.reason
             )));
         }
+    }
+    if let Some(terms) = &s.commerce {
+        p.commerce = Some(commerce::settle(c, p, terms, &grocery, |id, h, accept| {
+            let pref = shopping_preferences(h.members.iter().map(|m| &p.citizens[m]));
+            let empty = Choice::default();
+            let previous = c
+                .population
+                .as_ref()
+                .and_then(|old| old.households.get(id))
+                .map_or(&empty, |v| &v.grocery);
+            r.select(
+                Request {
+                    home: h.home.as_ref(),
+                    pref: &pref,
+                    previous,
+                    year: y,
+                    pin: None,
+                },
+                &grocery,
+                accept,
+            )
+        })?);
     }
     Ok(())
 }

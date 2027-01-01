@@ -3,6 +3,7 @@ use super::*;
 #[serde(rename_all = "snake_case")]
 pub enum Metric {
     Unhoused,
+    UnaffordableHouseholds,
     Unemployment,
     GroceryCoverage,
     Vacancy,
@@ -150,6 +151,21 @@ impl State {
         let mut findings = vec![];
         for policy in &self.frame.policies {
             let (actual, applicable, minimum, affected) = match policy.kind {
+                Metric::UnaffordableHouseholds => {
+                    let ids: Vec<_> = self
+                        .commerce
+                        .iter()
+                        .flat_map(|a| &a.households)
+                        .filter(|(_, b)| b.reason == "unaffordable")
+                        .map(|(id, _)| id.clone())
+                        .collect();
+                    (
+                        (households > 0).then_some(ids.len() as u32),
+                        households,
+                        false,
+                        ids,
+                    )
+                }
                 Metric::Unhoused => (
                     (households > 0).then_some(unhoused),
                     households,
@@ -249,7 +265,7 @@ pub fn verify(c: &City) -> Result<()> {
     }
     Ok(())
 }
-pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
+pub(crate) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
     let y = p.frame.year;
     if c.walking_mm_s <= 0 {
         return Err(Invalid("invalid walking speed".into()));
@@ -276,6 +292,11 @@ pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
         Ok(())
     };
     if p.frame.model != MODEL
+        || (p.commerce.is_none()
+            && p.frame
+                .policies
+                .iter()
+                .any(|v| v.kind == Metric::UnaffordableHouseholds))
         || p.frame.housing.len()
             != c.entities
                 .values()
@@ -367,6 +388,9 @@ pub(super) fn verify_state(c: &City, p: &State, deep: bool) -> Result<()> {
         } else if x.ended.is_none() || x.labor != Labor::Outside || x.coffee.destination.is_some() {
             return Err(fail(id, "inactive citizen holding resources"));
         }
+    }
+    if let Some(a) = &p.commerce {
+        a.verify(c, p, routes.as_ref())?;
     }
     let f = &p.frame.flow;
     if u64::from(f.opening) + u64::from(f.initial) + u64::from(f.births) + u64::from(f.immigration)

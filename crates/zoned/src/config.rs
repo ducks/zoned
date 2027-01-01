@@ -91,6 +91,8 @@ pub(crate) struct Input {
     #[serde(default, skip_serializing_if = "Option::is_none")]
     pub(crate) population: Option<crate::population::Spec>,
     #[serde(skip_serializing)]
+    pub(crate) commerce: Option<crate::population::commerce::Spec>,
+    #[serde(skip_serializing)]
     pub(crate) simulation: Option<crate::simulation::Settings>,
     #[serde(default = "speed")]
     pub(crate) walking_mm_s: i64,
@@ -129,6 +131,24 @@ pub fn parse(source: &str) -> Result<Config> {
 pub(crate) fn validate(mut c: Input) -> Result<Config> {
     if let Some(sim) = &c.simulation {
         sim.validate()?;
+    }
+    if c.population.as_ref().is_some_and(|p| {
+        p.policies
+            .iter()
+            .any(|v| v.kind == crate::population::Metric::UnaffordableHouseholds)
+    }) {
+        return Err(Error::Invalid(
+            "put unaffordable_households under [[commerce.policies]]".into(),
+        ));
+    }
+    if let Some(mut terms) = c.commerce.take() {
+        let p = c
+            .population
+            .as_mut()
+            .ok_or_else(|| Error::Invalid("commerce requires [population]".into()))?;
+        terms.validate()?;
+        p.policies.append(&mut terms.policies);
+        p.commerce = Some(terms);
     }
     if let Some(p) = &mut c.population {
         p.validate(c.simulation.as_ref())?;

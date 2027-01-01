@@ -54,6 +54,31 @@ impl Layer {
                 }
             }
         }
+        if let Some(a) = &p.commerce {
+            for (id, b) in &a.households {
+                rows.insert(
+                    format!("q/{id}"),
+                    json!([
+                        b.store,
+                        b.reason,
+                        b.budget_cents.to_string(),
+                        b.spend_cents.to_string(),
+                        b.shortfall_cents.map(|v| v.to_string()),
+                        b.seconds
+                    ]),
+                );
+            }
+            for (id, g) in &a.grocers {
+                rows.insert(
+                    format!("g/{id}"),
+                    json!([
+                        g.result_cents.to_string(),
+                        g.sales_cents.to_string(),
+                        g.baskets
+                    ]),
+                );
+            }
+        }
         let mut adj: BTreeMap<Node, Vec<_>> = BTreeMap::new();
         for e in &c.edges {
             for (a, b) in [(e.from, e.to), (e.to, e.from)] {

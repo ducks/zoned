@@ -96,6 +96,17 @@ pub fn compile(config: Config) -> Result<City> {
         && let Some(spec) = input.population
     {
         spec.check_targets(city.entities.iter())?;
+        if let Some(terms) = &spec.commerce {
+            let ids = city
+                .entities
+                .iter()
+                .filter_map(|(id, e)| match e {
+                    Entity::Business(b) if b.services.iter().any(|s| s.0 == "grocery") => Some(id),
+                    _ => None,
+                })
+                .collect();
+            terms.check_targets(&ids, &ids)?;
+        }
         population::advance(&city, &spec, spec.reference_year, &[])?.apply(&mut city)?;
     }
     Ok(city)
@@ -126,6 +137,9 @@ pub fn artifacts(city: &City) -> BTreeMap<&'static str, String> {
     ]);
     files.insert("report.json", json(&reports));
     if let Some(p) = &city.population {
+        if let Some(a) = &p.commerce {
+            files.insert("commerce-report.json", json(&a.report(p.frame.year)));
+        }
         files.insert("population-report.json", json(&p.stats()));
     }
     let hashes: BTreeMap<_, _> = files

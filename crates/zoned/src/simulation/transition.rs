@@ -157,6 +157,7 @@ fn related(e: &Entity, ids: &mut BTreeSet<Id>) {
 fn normalize(c: &City, action: &Action) -> SimResult<config::Input> {
     let meters = |p: Point| Point(p.0 / 1000, p.1 / 1000);
     let mut raw = config::Input {
+        commerce: None,
         schema_version: 1,
         simulation: None,
         population: None,
