@@ -7,10 +7,12 @@ use crate::{
 use Error::Invalid;
 use std::collections::BTreeSet;
 mod allocation;
+pub mod commerce;
 mod query;
 mod report;
 pub use query::*;
 mod tick;
+pub(crate) use report::verify_state;
 pub use report::*;
 pub(crate) use tick::advance;
 pub const MODEL: u16 = 1;
@@ -18,6 +20,8 @@ pub const MODEL: u16 = 1;
 #[derive(Clone, Debug, Deserialize, Serialize)]
 #[serde(deny_unknown_fields)]
 pub struct Spec {
+    #[serde(skip_deserializing, skip_serializing_if = "Option::is_none")]
+    pub commerce: Option<commerce::Spec>,
     pub reference_year: Year,
     pub seed: Option<u64>,
     #[serde(default)]
@@ -278,7 +282,9 @@ impl Spec {
         for p in &self.policies {
             if !config::valid(&p.id)
                 || !ids.insert(&p.id)
-                || p.threshold > 10000 && p.kind != Metric::Unhoused
+                || p.threshold > 10000
+                    && !matches!(p.kind, Metric::Unhoused | Metric::UnaffordableHouseholds)
+                || p.kind == Metric::UnaffordableHouseholds && self.commerce.is_none()
             {
                 return Err(Invalid(format!("invalid population policy {}", p.id)));
             }
@@ -395,6 +401,8 @@ pub struct Frame {
 }
 #[derive(Clone, Debug, Deserialize, Serialize, PartialEq)]
 pub struct State {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub commerce: Option<commerce::Accounts>,
     pub frame: Frame,
     pub citizens: BTreeMap<Id, Citizen>,
     pub households: BTreeMap<Id, Household>,
@@ -485,10 +493,18 @@ impl Delta {
             }
         }
         if let Some(p) = &mut c.population {
+            match (&mut p.commerce, &u.commerce) {
+                (Some(a), Some(delta)) => a.merge(delta)?,
+                (None, None) => (),
+                _ => return Err(Invalid("Commerce changed during replay".into())),
+            }
             p.frame = u.frame.clone();
             p.citizens.extend(u.citizens.clone());
             p.households.extend(u.households.clone())
         } else {
+            if let Some(a) = &u.commerce {
+                a.check_initial()?;
+            }
             c.population = Some(u.clone())
         }
         Ok(())

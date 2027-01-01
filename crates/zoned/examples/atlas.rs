@@ -31,10 +31,20 @@ fn main() -> Result<(), Box<dyn std::error::Error>> {
         frames.push(json!({"year":year,"file":file,"events":events,"buildings":stats.buildings,"businesses":stats.businesses,"districts":stats.districts,"life":life}));
         Ok(())
     })?;
+    let commerce = h.timeline().iter().any(|e| {
+        e.population
+            .as_ref()
+            .is_some_and(|d| d.updates.commerce.is_some())
+    });
+    let extra = |text| if commerce { text } else { "" };
+    let template=include_str!("atlas.html")
+        .replace("COMMERCE_OPTIONS",extra(r#"<option value="purchases">Grocery purchases</option><option value="results">Grocer results</option>"#))
+        .replace("COMMERCE_SEARCH",extra(" options.push(...rows('q').map(([id])=>[id,'Household']));\n"))
+        .replace("COMMERCE_LAYER",extra(include_str!("atlas/commerce.js")));
     let data = serde_json::to_string(&frames)?.replace('<', "\\u003c");
     fs::write(
         out.join("index.html"),
-        include_str!("atlas.html").replace("FRAMES_JSON", &data),
+        template.replace("FRAMES_JSON", &data),
     )?;
     println!(
         "{} sheets · {}",

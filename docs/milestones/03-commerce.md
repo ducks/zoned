@@ -1,6 +1,6 @@
 # 03 · Commerce
 
-**Proposed specification for model 1.** No Commerce commands or configuration are implemented yet. See [decision 006](../decisions/006-commerce.md) and the [roadmap](../roadmap.md).
+**Model 1 · implemented.** Start with the [Placeville walkthrough](../../examples/placeville-commerce/README.md). See [decision 006](../decisions/006-commerce.md) and the [roadmap](../roadmap.md).
 
 ## Can the neighborhood keep its grocer?
 
@@ -12,7 +12,7 @@ Deliver an annual statement that answers those questions for one household, one 
 
 Enable with an optional top-level `[commerce]` table. Require `[population]`. Resolve once at the reference census for static builds and once per census for simulations. Earlier years have no accounts. Omission preserves existing behavior, serialized bytes and fingerprints. Use the existing Life job terms and household membership.
 
-Proposed minimal addition to the [population walkthrough](../population.md), with illustrative annual amounts.
+Minimal addition to the [population walkthrough](../population.md), with illustrative annual amounts.
 
 ~~~toml
 [commerce]
@@ -73,7 +73,7 @@ Only Far's access changes in the third run. Both households retain Near as their
 
 Extend the resolved annual population batch with an optional versioned Commerce section. Keep Life model 1 unchanged. Store effective terms, employer payroll, household statements and grocer statements by ID. Include first-year rows, changes and explicit removals. Store current values in checkpoints. Derive totals from rows. Replay applies recorded writes without running choice or routing. Check arithmetic, active identities, service type, worker attribution and reconciliation on load. Reject unsupported versions, stale references and duplicate postings atomically. Keep compilation pure and all archive, report and atlas writes in adapters.
 
-Proposed CLI surface follows existing preview and committed-year rules.
+The CLI follows existing preview and committed-year rules.
 
 ~~~sh
 zoned commerce --year 2026 --json
@@ -91,7 +91,7 @@ zoned impact --event EVENT --json
 
 ## Delivery and evidence
 
-Each checkpoint includes tests, a working example and updated reference documentation. Commands and paths below are targets for implementation.
+Each checkpoint includes tests, a working example and updated reference documentation.
 
 | Stage | Deliverable | Exit evidence |
 | --- | --- | --- |
@@ -104,7 +104,22 @@ Each checkpoint includes tests, a working example and updated reference document
 
 For C5 reuse Life's chronology and census inputs. Keep all municipal terms under examples. Compare baseline against independent changes to one price, one payroll rate, one closure and one walking connection. A wage edit can change job selection under Life. Report assignment changes separately from pay changes. Run a fixed-assignments microfixture to isolate the wage effect. Record who gained or lost purchasing access, where sales moved and how payroll and results changed. Do not tune assumptions to force a profitable town.
 
-Run `make check`, `make examples`, existing history and Life targets, and proposed `make placeville-commerce` and `make commerce-scenarios`. Compare disabled artifacts against the recorded baseline, including the Life replay fingerprint. Measure 100, 1,000 and 10,000 residents with one and many providers, annual time, peak memory, archive size and replay cost. Check that Commerce builds no additional shortest-path trees. Document platform limits.
+Run `make check`, `make examples`, existing history and Life targets, and `make placeville-commerce` and `make commerce-scenarios`. Compare disabled artifacts against the recorded baseline, including the Life replay fingerprint. Measure 100, 1,000 and 10,000 residents with one and many providers, annual time, peak memory, archive size and replay cost. Check that Commerce builds no additional shortest-path trees. Document platform limits.
+
+## Implementation record
+
+The pure resolver lives in crates/zoned/src/population/commerce.rs. Accounts are available at City.population.commerce and the annual summary is in .zoned/build/commerce-report.json. An enabled archive checks posting arithmetic on open. Full verification checks walks and strict access. Settlement reuses the existing provider trees and scans eligible offers again after job allocation. Commerce adds no dependencies.
+
+~~~sh
+make build
+target/debug/zoned -C examples/two-stores commerce --json
+target/debug/zoned -C examples/two-stores inspect household pair
+target/debug/zoned -C examples/two-stores inspect business far
+~~~
+
+The [two-store fixture](../../examples/two-stores/Zoned.toml) uses market for Near and far for Far. The pair earns 150 cents and pays 120 at Far. The solo household spends all 100 cents at Near. In the integration tests, changing the pair's wage to 200 moves its purchase to Near while both jobs stay fixed. A two-minute strict limit excludes Far. One minute excludes both.
+
+The [Placeville run](../../examples/placeville-commerce/README.md) verified 216 events through 2026 with fingerprint `0650f588b5c9f9bcfa7278f2a647dd57047fe3783b94b42bd5fbfb2a92a6e7df`. Life and History retained their recorded fingerprints. The Life build, atlas and scenario files matched the pre-Commerce baseline byte for byte on x86_64 Linux. See [performance](../performance.md) for measured costs.
 
 ## After model 1
 

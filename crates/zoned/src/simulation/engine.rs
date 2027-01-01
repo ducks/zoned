@@ -92,7 +92,7 @@ impl Simulation {
         let spec = config.0.population.clone();
         let genesis = compile(config)?;
         let mut sim = Self::initialize(genesis, settings, events)?;
-        sim.attach_population(spec);
+        sim.attach_population(spec)?;
         Ok(sim)
     }
     pub fn initialize(
@@ -116,11 +116,51 @@ impl Simulation {
             log: vec![],
         })
     }
-    pub(super) fn attach_population(&mut self, population: Option<population::Spec>) {
+    pub(super) fn attach_population(
+        &mut self,
+        population: Option<population::Spec>,
+    ) -> SimResult<()> {
         if let Some(spec) = &population {
+            if let Some(terms) = &spec.commerce {
+                let mut known: BTreeSet<_> = self
+                    .genesis
+                    .entities
+                    .iter()
+                    .filter_map(|(id, e)| match e {
+                        Entity::Business(b) if b.services.iter().any(|s| s.0 == "grocery") => {
+                            Some(id)
+                        }
+                        _ => None,
+                    })
+                    .collect();
+                let mut active = known.clone();
+                let mut required = BTreeSet::new();
+                let mut year = spec.reference_year;
+                for entry in &self.schedule {
+                    if entry.event.year > year {
+                        required.extend(active.iter().copied());
+                        year = entry.event.year;
+                    }
+                    match &entry.event.action {
+                        Action::Open { id, services, .. }
+                            if services.iter().any(|s| s.0 == "grocery") =>
+                        {
+                            known.insert(id);
+                            active.insert(id);
+                        }
+                        Action::Close { business } => {
+                            active.remove(business);
+                        }
+                        _ => (),
+                    }
+                }
+                required.extend(active);
+                terms.check_targets(&known, &required)?;
+            }
             self.reserved = spec.reserved().cloned().collect();
         }
         self.population = population;
+        Ok(())
     }
     pub fn current(&self) -> Option<Year> {
         self.current

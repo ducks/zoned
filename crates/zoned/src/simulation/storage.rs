@@ -156,6 +156,27 @@ impl Archive {
         if log.len() != m.sequence {
             return Err(Failure::Corrupt("committed sequence mismatch".into()));
         }
+        // Audit each Commerce posting before making the archive available.
+        // Structural and census deltas suffice here. Deep route checks belong to verify.
+        if log.iter().any(|e| {
+            e.population
+                .as_ref()
+                .is_some_and(|d| d.updates.commerce.is_some())
+        }) {
+            let mut city = genesis.clone();
+            for e in &log {
+                e.apply(&mut city)?;
+                if let Some(d) = &e.population {
+                    population::verify_state(
+                        &city,
+                        city.population.as_ref().ok_or_else(|| {
+                            Failure::Corrupt(format!("missing census {}", d.updates.frame.year))
+                        })?,
+                        false,
+                    )?;
+                }
+            }
+        }
         Ok(Self {
             dir,
             meta: m,
@@ -342,7 +363,7 @@ pub fn simulate(root: &Path, run: Run) -> SimResult<Report> {
             return Err(Failure::Corrupt("current fingerprint differs".into()));
         }
         let mut sim = Simulation::initialize(archive.genesis, settings, events)?;
-        sim.attach_population(config.0.population);
+        sim.attach_population(config.0.population)?;
         sim.resume(city, m.current, archive.log)?;
         let prefix = archive.prefixes[m.sequence].clone();
         (sim, archive.meta, prefix)

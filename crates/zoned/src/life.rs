@@ -50,6 +50,7 @@ fn census(v: &[Stats], csv: bool) -> String {
 pub fn dispatch(cli: &Cli) -> Option<Output> {
     match &cli.command {
         Command::Activity { .. }
+        | Command::Commerce { .. }
         | Command::Population(_)
         | Command::Routine { .. }
         | Command::Explain { .. }
@@ -63,6 +64,7 @@ pub fn dispatch(cli: &Cli) -> Option<Output> {
 fn run(cli: &Cli) -> Output {
     let root = &cli.project;
     let year = match &cli.command {
+        Command::Commerce { range, .. } => range.year,
         Command::Population(q) => q.range.year,
         Command::Activity { year, .. }
         | Command::Explain { year, .. }
@@ -125,6 +127,23 @@ fn run(cli: &Cli) -> Output {
     } else {
         None
     };
+    if let Command::Commerce { range, csv } = &cli.command
+        && range.from.is_some()
+    {
+        let a = archive.as_ref().ok_or("run simulate first")?;
+        let (from, to, step) = range.limits(a);
+        let mut rows = vec![];
+        a.series(from, to, step, |y, c| {
+            if let Some(v) = c.population.as_ref().and_then(|p| p.commerce.as_ref()) {
+                rows.push(v.report(y));
+            }
+            Ok(())
+        })?;
+        if rows.is_empty() {
+            return Err("no Commerce accounts in range".into());
+        }
+        return Ok(commerce(&rows, *csv, cli.json, true));
+    }
     if let Command::Population(q) = &cli.command
         && q.range.from.is_some()
     {
@@ -162,6 +181,13 @@ fn run(cli: &Cli) -> Output {
     )?;
     let y = p.frame.year;
     match &cli.command {
+        Command::Commerce { csv, .. } => {
+            let a = p
+                .commerce
+                .as_ref()
+                .ok_or("Commerce disabled. Add [commerce]")?;
+            Ok(commerce(&[a.report(y)], *csv, cli.json, false))
+        }
         Command::Population(q) => list(cli, q, p),
         Command::Activity { at, day, .. } => {
             let (hh, mm) = at.split_once(':').ok_or("expected HH:MM")?;
@@ -187,7 +213,20 @@ fn run(cli: &Cli) -> Output {
                 .households
                 .get(&Id(h.clone()))
                 .ok_or("household unknown or not formed yet")?;
-            Ok(json(&obj!({"year":y,"id":h,"household":group})))
+            let mut v = obj!({"year":y,"id":h,"household":group});
+            if let Some(a) = &p.commerce {
+                let wages: Vec<_> = group
+                    .members
+                    .iter()
+                    .filter_map(|m| {
+                        let id = p.citizens[m].job.destination.as_ref()?;
+                        Some(obj!({"worker":m,"employer":id,"cents":p.frame.jobs[id].annual_cents}))
+                    })
+                    .collect();
+                v["commerce"] = obj!(a.households.get(&Id(h.clone())));
+                v["wage_contributors"] = obj!(wages);
+            }
+            Ok(json(&v))
         }
         Command::Inspect { id: Some(id), .. } | Command::Explain { citizen: id, .. } => {
             let id = Id(id.clone());
@@ -303,6 +342,43 @@ pub fn inspection(c: &City, id: &Id, mut v: serde_json::Value) -> String {
         )
     {
         v["occupancy"] = obj!(p.occupancy(c, id));
+        if let Some(a) = &p.commerce
+            && matches!(c.entities.get(id), Some(Entity::Business(_)))
+        {
+            let customers: Vec<_> = a
+                .households
+                .iter()
+                .filter(|(_, b)| b.store.as_ref() == Some(id))
+                .map(|(id, _)| id)
+                .collect();
+            v["commerce"] = obj!({"payroll_cents":a.payroll.get(id).unwrap_or(&0),"grocer":a.grocers.get(id),"customers":customers});
+        }
     }
     json(&v)
+}
+
+fn commerce(rows: &[life::commerce::Report], csv: bool, machine: bool, range: bool) -> String {
+    if machine {
+        return if range { json(&rows) } else { json(&rows[0]) };
+    }
+    if csv {
+        // Reports contain only scalar counts, annual cents and a fixed units label.
+        let mut lines = vec![];
+        for r in rows {
+            let row = obj!(r);
+            let fields = row.as_object().expect("statement");
+            if lines.is_empty() {
+                lines.push(fields.keys().cloned().collect::<Vec<_>>().join(","));
+            }
+            lines.push(
+                fields
+                    .values()
+                    .map(|v| v.to_string())
+                    .collect::<Vec<_>>()
+                    .join(","),
+            );
+        }
+        return lines.join("\n");
+    }
+    rows.iter().map(|r|format!("{} · {} buying households · {} unaffordable · {} without access · {} baskets · {} cents payroll · {} cents sales · {:+} cents grocery result · {} losses",r.year,r.buying,r.unaffordable,r.no_access,r.baskets,r.payroll,r.sales,r.result,r.losses)).collect::<Vec<_>>().join("\n")
 }

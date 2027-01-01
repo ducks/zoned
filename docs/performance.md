@@ -44,3 +44,22 @@ The first census includes generation, unit and job matching, walks, validation a
 For inhabited Placeville the median 137-year in-memory advance took 281.148 ms, full replay 8.570 ms, archive open 45.373 ms and reconstruction of 1975 from an open archive 4.734 ms. One separate release atlas run, including archive load, wrote 31 dates in two themes in 677 ms. du -sb measured 6293323 bytes including the 1365853-byte index. A clean archive used 14043237 bytes and the build directory 2120160 bytes. Rebuilds retain prior immutable objects and can consume more space.
 
 Each census clones the active city and stages population rows including terminal biographies. Resolution scans historical rows and rebuilds ordered vacancies. Typical unit selection is logarithmic in vacancies within each capacity band. With P providers and graph V,E, routing builds P shortest-path trees each year, storing up to P × V distances. Worker and service selection can still scan all providers per applicant. Census percentiles sort finite resident samples. Each journal entry carries capacity maps plus changed rows. Replay merges ordered updates. An open archive holds the entire resolved log. The synthetic benchmark varies residents while keeping provider count fixed. Measure many-provider cities before extrapolating these timings.
+
+## Commerce model 1
+
+Run `make commerce-bench`. The release example adds one strict authored resident to N generated people in Alder Bay. It varies active grocery providers while holding market positions at floor(N/3). After the first census it advances ten years, reconstructs the last year from genesis and serializes eleven annual batches as compact JSON. No arrivals or demographic trials after initialization. The figures below are medians of three local process runs per cell on x86_64 Linux. Each pair shows Life alone / Life with Commerce. Annual time is the ten-year mean in milliseconds. Peak process RSS includes log serialization and was collected with wait4. Timing varies with machine load.
+
+| Generated | Providers | Annual ms | Replay ms | Log bytes | Peak KiB |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 100 | 1 | 2.22 / 2.18 | 0.21 / 0.23 | 228191 / 260864 | 6016 / 6144 |
+| 100 | 16 | 2.93 / 2.90 | 0.23 / 0.24 | 228279 / 263613 | 6272 / 6656 |
+| 1000 | 1 | 5.16 / 9.05 | 1.86 / 2.09 | 2069722 / 2412406 | 15004 / 16756 |
+| 1000 | 16 | 6.20 / 8.15 | 1.93 / 3.29 | 2070687 / 2416332 | 15456 / 16956 |
+| 10000 | 1 | 50.32 / 66.13 | 26.33 / 30.01 | 20559060 / 24001925 | 104812 / 129824 |
+| 10000 | 16 | 66.52 / 101.10 | 29.52 / 37.00 | 20573098 / 24026525 | 104968 / 130972 |
+
+Before Commerce, the 10,000-person Life trial took 47.67 ms per year with one store and 58.26 ms with sixteen in a single run. At N = 100 with one provider, tightening the authored resident's walk from 30 minutes to one changed the grocery outcome to mandatory_limit. Independently setting pay to zero kept 33 positions filled. The two-store test isolates a wage change that moves a purchase between stores.
+
+Commerce reuses the current census's trees and adds a second scan of grocery providers per household with a destination. Sparse rows limit journal growth when accounts stay stable. Opening a Commerce archive also checks arithmetic and active references for each census. In-memory replay times above exclude disk reads and this archive audit.
+
+A clean Placeville Commerce simulation interrupted after 1975 and resumed through 2026 used 15,744,469 bytes under .zoned/simulation. Its build matched the uninterrupted run. The offline atlas occupied 6,531,078 bytes across 31 survey dates in two themes. Sizes use du -sb and exclude unreferenced objects from older rebuilds.

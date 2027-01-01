@@ -88,6 +88,8 @@ pub fn history<'a>(log: &'a [Applied], id: &Id, y: Year) -> Vec<&'a Event> {
 }
 #[derive(Debug, Serialize)]
 pub struct Impact {
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    pub commerce: Option<commerce::Impact>,
     pub before: Option<Stats>,
     pub after: Option<Stats>,
     pub lost_jobs: Vec<Id>,
@@ -107,6 +109,7 @@ pub struct Impact {
 /// Net consequences at two explicit endpoints. Ignore exits when measuring disruption.
 pub fn impact(before: Option<&State>, after: Option<&State>) -> Impact {
     let mut out = Impact {
+        commerce: commerce::impact(before, after),
         before: before.map(State::stats),
         after: after.map(State::stats),
         lost_jobs: vec![],
@@ -209,8 +212,9 @@ impl Impact {
                 s.findings.iter().filter(|f| f.blocks).count()
             )
         };
+        let budget=self.commerce.as_ref().and_then(|v|v.after.as_ref().map(|a|format!("\n{} changed buyers · {} buying · {} unaffordable · {} without access · {} cents sales",v.changed_buyers.len(),a.buying,a.unaffordable,a.no_access,a.sales))).unwrap_or_default();
         format!(
-            "{}\n{}\n{} jobs lost, {} replacements · {} displaced, {} rehoused · {} grocery changes, {} newly unmet",
+            "{}\n{}\n{} jobs lost, {} replacements · {} displaced, {} rehoused · {} grocery changes, {} newly unmet{budget}",
             line(&self.before),
             line(&self.after),
             self.lost_jobs.len(),
